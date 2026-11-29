@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-11-28",
-  "generated_at_local": "2026-11-28T16:20:58.086719+08:00",
+  "report_date_local": "2026-11-29",
+  "generated_at_local": "2026-11-29T15:52:42.039755+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -46,7 +46,7 @@
   "counts": {
     "arxiv_records_after_window_filter": 2717,
     "relevant_candidates": 725,
-    "candidates_updated_in_last_72h": 82
+    "candidates_updated_in_last_72h": 0
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -110,7 +110,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.30907",
-      "technical_analysis": "1) **研究问题与任务设定**：针对动作标注昂贵、世界模型受限于特定形态的问题，学习无动作标签、跨形态的统一3D潜在动作表示，用于点云场景未来预测与零样本操作规划。任务是以初始粒子场景和潜在动作序列为条件，预测未来粒子位移，并在潜在空间做MPC。\n\n2) **方法模块与信息流**：共享PTv3编码点云；逆动力学模型由相邻场景推断\\(z\\in\\mathbb{R}^{4\\times8}\\)的32维潜在动作；前向动力学模型以初始场景和\\(K=5\\)个潜在动作因果分horizon预测逐点位移。对比损失对齐人—机器人对应转移。部署时用CEM在潜在空间最小化几何代价，再依已知几何/运动学恢复夹爪目标或灵巧手姿态与关节目标，无需形态特定动作解码器。\n\n3) **训练数据与监督**：正文称使用H2O双手机器人操作子集，含MANO手、物体网格与位姿，重定向至8种机器人手，每实体采样1024粒子；损失为运动加权Huber位移损失加权重0.15的对比损失。优化器、训练轮数、学习率等摘录未覆盖。\n\n4) **实验与结果**：H2O验证集指标为Mover EPE(mm)；正确latent下手/物为7.94/13.59mm，优于零、打乱、固定条件。RoboSuite零样本夹爪任务成功率50%、80%、100%、100%（每任务10次）。RoboCasa的Reach/Grasp/Place为90%/92%/60%，对比DexWM报告72%/58%/28%；规划消融每任务20次。真实世界86%、50次试验仅见摘要与引言声称，5.7节摘录未覆盖。\n\n5) **优势、局限与复现**：优势是无动作标签、潜在空间规划、跨形态迁移及较低规划预算（正文称256候选对5,120，单H100对八H100）。局限是依赖H2O与重定向/几何重建，真实世界证据摘录不足；完整训练超参与资源未披露，源码仅称项目页可用。",
+      "technical_analysis": "仅依据摘要与正文摘录分析：\n\n1) **研究问题与任务**：从无动作标签的人类操作3D点云及重定向演示中，学习统一连续潜在动作与3D世界模型，支持跨具身预测、模型预测控制及未见夹爪/灵巧手的零样本操作。\n\n2) **方法模块与信息流**：共享PTv3编码器；逆动力学由相邻点云对推断32维潜在动作（4×8）；前向动力学以初始场景和K=5潜在动作因果分块预测粒子位移；跨具身对比学习对齐对应运动；部署时在潜在空间用CEM和滚动时域优化几何代价，再由预测粒子运动及已知几何/运动学恢复机器人目标，避免具身特定潜在动作解码器。\n\n3) **训练数据、监督与损失**：使用H2O双人操作数据、MANO手/物体网格与轨迹，重定向至8种机器人手；每实体1024粒子，序列级划分。损失为运动加权Huber位移损失加λ_con=0.15的对比损失；优化器、训练轮数、完整数据规模等摘录未覆盖。\n\n4) **实验与结果**：几何指标为Mover EPE（mm）。表1中正确潜在动作的手/物误差7.94/13.59，零、乱序、固定条件更差；跨具身跨解码接近同具身，潜在动作具身分类26.6%，编码器特征85.3%（随机9.1%）。RoboSuite零样本夹爪每任务10次：Reach+Push Puck 50%、Push Cube 80%、Milk Transport与Cube Stacking 100%。规划消融每任务20次，Latent-IK为Reach/Grasp/Place 100/90/60%。RoboCasa任务无关适配后为90/92/60%，作者对比DexWM报告72/58/28%；真实未见灵巧手50次五任务86%。基线含PointWorld、DexWM及动作/执行变体。\n\n5) **优势、局限与复现**：作者声称优势为几何统一潜在动作、免动作标签与解码器、跨具身零样本及较低规划预算（256对5120次候选评估，单H100对八H100）。局限：摘录未给真实任务逐项统计/方差及完整训练细节；依赖H2O重定向与已知几何运动学；部分观察需LoRA、CoTracker3、SAM3。复现需上述数据、仿真器、PTv3及GPU资源；项目页称材料可用，但摘录未验证。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -161,7 +161,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.24585",
-      "technical_analysis": "仅依据给定材料分析：\n\n1）研究问题与任务：利用廉价的自我中心人类录像预训练/直接学习双手灵巧操作，解决人类数据仅有重定向EEF动作、缺少机器人关节与执行器监督的问题；并决定部署时用关节流还是EEF流读出。\n\n2）方法：SHAPE为VLA。Qwen3-VL-4B骨干预测EEF chunk的离散FAST token作辅助任务；共享0.6B flow-matching专家并行输出55维EEF流和65维关节流，注意掩码隔离两流；部署可任选一流，EEF流经IK转关节。人类样本仅监督EEF流，关节流通过共享骨干/专家间接获益；FAST token不供专家读取以防抄捷径。\n\n3）训练数据与损失：预训练人类2,811小时、73.1k episodes、320任务；机器人遥操作228小时、10.5k episodes、105任务，1:1采样。损失为EEF FM + 掩码关节FM + λF FAST + λV视频 + λT子任务文本，λF=0.1、λV=1、λT=0.2；人类无关节标签，mJ屏蔽。人类-only微调时禁用FAST。算力、完整超参与代码复现细节摘录未覆盖。\n\n4）实验：真实双臂7-DoF臂+22-DoF手；六任务各20 trials，SHAPE关节流0.80，π0.5为0.63，GR00T N1.7为0.51；消融w/o human为0.64。三任务H2R零机器人数据：SHAPE EEF流21/60（35%），人类无FAST为7/60，机器人-only含FAST为4/60；关节流0/60。仿真RoboCasa 24任务：72.2%对π0.5 64.8%、GR00T 62.6%。另有离线3D误差与线性探针R²等证据。\n\n5）优势与局限：作者声称离散监督驱动骨干梯度、改善跨域动作表示，双流兼顾精细关节控制与人类迁移；直接证据支持上述分数和探针。局限包括毫米级连接器重插仍难、抓取失败、IK对22-DoF手欠约束、重定向关节姿态OOD；平台与数据规模特定。复现需大规模人类/机器人数据、双机械臂硬件、Qwen3-VL-4B与0.6B专家；具体资源未披露。",
+      "technical_analysis": "1) 研究问题与任务：作者指出，自采自我中心人类数据仅有重定向EEF动作，缺少机器人关节与执行器监督，故提出两问：人类数据如何监督策略、部署时灵巧手如何读出动作。任务为从人类数据预训练VLA，在双臂22-DoF手机器人上学习操作，并覆盖机器人演示微调与仅人类演示的零任务机器人数据迁移。\n\n2) 方法：主干为Qwen3-VL-4B，辅助自回归预测EEF片段的FAST离散token；共享0.6B流匹配专家并行输出55维EEF流与65维关节流，注意力掩码使两流独立，且专家不能读取FAST token。部署仅保留主干与专家，FAST及视频/文本辅助头省略；关节流直控，EEF流经IK。人类样本只监督EEF流，关节流通过共享参数受人类预训练影响。\n\n3) 数据与损失：摘录披露预训练人类数据2.8k小时、73.1k episodes、320任务；机器人遥操作228小时、10.5k episodes、105任务，按1:1采样。损失含两个流匹配项及FAST、未来帧视频、子任务文本项，λF=0.1、λV=1、λT=0.2；无关节标签样本以mJ屏蔽关节损失。完整超参、优化器与算力摘录未覆盖。\n\n4) 实验：真实平台为双7-DoF臂加22-DoF手，六任务各20试；基线π0.5、GR00T N1.7。SHAPE关节流六任务均值0.80，π0.5为0.63，GR00T为0.51；严格完成76/120对61/120、51/120。消融关节流：无人类数据0.64、无FAST 0.47、两者皆无0.42。人到机器人三任务零机器人演示：SHAPE的EEF流21/60（35%），无FAST 7/60，无人类数据4/60，两者皆无0/60；关节流0/60。仿真GR-1 24任务为72.2%对64.8%、62.6%。离线探针R²由0.089升至0.143，跨域r由0.205升至0.281；最近邻匹配任务57%对37%。\n\n5) 优势、局限与复现：作者声称离散监督驱动主干梯度并塑造跨域动作表征，双流共享支持按场景选流，人数据加离散token可仅凭人类演示学新任务；正文可核对上述消融、迁移与探针结果。局限包括毫米级连接器重插仍困难。复现需Qwen3-VL-4B、0.6B专家、Wan视频头、2.8k小时人类与228小时机器人数据及真实双臂22-DoF平台；训练算力、完整架构与超参摘录未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -223,7 +223,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2610.40349",
-      "technical_analysis": "1）**研究问题与任务设定**：作者针对接触丰富灵巧操作中人类演示跨具身迁移的传感与手形态差异，提出将人类演示直接转换为机器人域训练数据，用于微调预训练VLA；任务为四个真实世界接触丰富操作。作者声称无需物体网格、物体位姿估计或物理仿真即可重定向。\n\n2）**方法模块与信息流**：TouchBridge为软硬件协同框架。TouchBridge-Cap采集RGB、手部运动与指尖触觉；机器人接口对齐腕相机与指尖触觉布局。核心Tac-Retarget以触觉为条件：指尖位姿对齐、接触块对齐（响应加权接触中心及活跃taxel）、接触激活图保持手内与跨手接触空间关系；优化机器人双手基座位姿和关节，式(1)含姿态、接触、图与正则项。随后SAM 2分割人手/硬件、ProPainter修补、渲染机器人网格，并以相机锚定构造相对末端动作与绝对关节目标。\n\n3）**训练数据、监督信号与损失**：每任务采集60个人类演示和60个遥操作演示；触觉仅用于重定向，不作为策略输入。人类数据经上述管道转为机器人训练序列。重定向优化含\\(\\mathcal L_{pose}\\)、\\(\\mathcal L_{contact}\\)、\\(\\mathcal L_{graph}\\)、\\(\\mathcal L_{reg}\\)；策略训练的具体损失、超参数与算力摘录未覆盖。\n\n4）**实验与定量结果**：四任务为Flip Book、Screw Bulb、Apply Sauce、Grasp Egg Roll；平台Moz1双臂机器人+Wuji Hands，策略GR00T N1.7。指标含每任务20次真实试验成功率、20次回放成功率、采集时间及接触误差。转换数据策略平均成功率72.5%，遥操作数据77.5%；采集11.7s对81.7s，7.0×加速；回放87.5%。Tac-Retarget较DexPilot、UniDex分别高25.0、42.5个百分点；接触误差4.667mm，低于DexPilot 6.354mm、UniDex 7.715mm；消融无接触图6.659mm、无接触对齐7.071mm、仅运动学7.540mm。\n\n5）**优势、局限与复现资源**：优势为免物体模型/仿真、支持20 DoF手、采集快且性能接近遥操作；局限为仅四任务、单机器人平台，触觉未作策略输入，视觉转换依赖分割/修补与标定，接触误差仿真仅用于Grasp Egg Roll。复现需TouchBridge-Cap（D455、双侧Hikrobot、Manus手套、PaXini触觉阵列、AprilTag）、Moz1+Wuji Hands及PaXini传感器、SAM 2、ProPainter、Isaac Sim；训练细节与算力摘录未覆盖。",
+      "technical_analysis": "1) **研究问题与任务设定**：解决接触丰富灵巧操作中人类演示到机器人迁移的感知/手型差异问题；目标是将人类演示直接转成机器人域训练数据，微调VLA策略，减少对任务专用遥操作数据的依赖。作者声称无需物体网格、物体位姿估计或物理仿真即可重定向。\n\n2) **方法模块与信息流**：硬件为TouchBridge-Cap（RGB、手部运动、指尖触觉）与机器人接口（腕部相机和指尖触觉布局对应）。软件核心Tac-Retarget：指尖位姿对齐、触觉接触块对齐、接触激活图保持双手内/跨手接触空间关系；再加视觉合成（SAM 2分割、ProPainter修复、机器人网格渲染）和相机锚定动作转换，生成机器人域观测与动作。摘录给出重定向优化含pose/contact/graph/reg项，但权重与超参未披露。\n\n3) **训练数据、监督信号与损失**：每个任务采集60个人类演示和60个遥操作机器人演示；触觉仅用于重定向，不作为策略输入。策略微调监督信号为演示动作，具体策略训练损失、优化细节未披露；Tac-Retarget损失结构见正文，正则项细节未展开。\n\n4) **实验与结果**：四个真实接触丰富任务（翻书、拧灯泡、挤酱、抓蛋卷）；指标为策略成功率、重放成功率、收集时间、接触误差。基线DexPilot、UniDex及触觉消融。作者报告：仅用转换人类数据微调平均成功率72.5%，等量遥操作数据77.5%；收集快7.0×（11.7s vs 81.7s）；Tac-Retarget比DexPilot、UniDex高25.0、42.5个百分点；重放成功率87.5%；接触误差4.667mm，低于DexPilot 6.354、UniDex 7.715；预训练GR00T N1.7为72.5%，从头6.2%，π0.5为38.8%/3.8%，Diffusion Policy 13.8%。\n\n5) **优势、局限与复现资源**：优势是触觉约束重定向、无需任务专用机器人演示、采集快。局限：仅四任务；策略训练损失/超参/计算资源未披露；接触误差分析使用Isaac Sim和重建物体网格，与“重定向不需仿真/网格”的声称需区分。复现需Moz1双臂机器人、两个Wuji Hands、RealSense D455、Hikrobot相机、Manus手套、PaXini触觉阵列、AprilTag及SAM 2/ProPainter等；完整资源清单摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -268,7 +268,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.32101",
-      "technical_analysis": "1）研究问题与任务设定：从第一视角RGB-D与触觉手套演示中学习双臂灵巧操作，迁移至拟人机器人手；核心问题是视觉接触模糊，如何用实测触觉提升重定向与策略学习。任务为Bottle Handover、Box Rotation。\n\n2）方法模块与信息流：RGB-D+手套→SAM 3掩码、FoundationPose物体位姿、HaMeR/MANO手初始化→度量对齐→触觉引导手-物姿态优化→保持交互几何重定向至OmniHand 3→PPO残差RL→真实闭环部署。关键机制：触觉锚点约束接触距离/法向并保持持续接触；接触奖励含区域接触状态、力相似性和过早接触惩罚；actor不含触觉，critic含特权触觉。\n\n3）训练数据、监督与损失：摘录仅说明两任务、RealSense D435i 30Hz、手套125Hz及设备；演示数量、数据规模未披露。重建损失为L_visual+L_reg+λcL_contact+λnL_normal+λpL_pres；RL奖励rt=Δt(rtr+rcon+rreg)，rcon含λC接触状态、λF力相似、λP过早接触惩罚；具体权重与补充细节摘录未覆盖。\n\n4）实验与结果：仿真指标为成功率与对象关键点误差(mm)。表1：Ego2Real两任务均100%，误差4.73/2.29；REGRIND均100%，3.98/1.99；SPIDER均0%；MANIPTRANS为68.5%/49.6%。真实表2：Ego2Real+触觉细化12/15、15/15；REGRIND+细化2/15、15/15；无细化时Ego2Real为2/15、0/15；裸手基线1/15、4/15。\n\n5）优势、局限与复现资源：作者声称两阶段触觉监督互补，表1/2及消融可核对真实任务增益；部署不需机器人侧触觉。局限：仅两任务、真实每任务15次，摘录未覆盖统计细节与补充材料；依赖对象网格、固定第一视角及FoundationPose。资源：RTX 4090、D435i、触觉手套、Tianji Marvin Pro与OmniHand 3、mjlab/MuJoCo。",
+      "technical_analysis": "1）研究问题与任务：从自我中心RGB-D与触觉手套示范学习双手灵巧操作，弥补纯视觉对接触位置、力和时序的歧义；任务为Bottle Handover与Box Rotation。作者声称实现人到OmniHand 3的技能迁移。\n\n2）方法：先做触觉引导HOI重建：SAM 3分割、FoundationPose估物体、HaMeR/MANO初始化手，度量对齐；将手套读数池化为54个解剖区域并映射到MANO锚点，以视觉、正则、接触、法向、接触持续性损失联合优化手腕与手指。再将细化动作经交互网格拓扑重定向至机器人；最后用PPO非对称actor-critic训练残差策略，奖励含运动跟踪及区域接触状态、力相似、过早接触惩罚。actor不使用触觉，部署不需机器人触觉。\n\n3）训练数据与监督：摘录仅说明两任务同步采集RGB-D 30 Hz、手套125 Hz；监督来自重建损失与RL奖励。样本量、训练时长及完整奖励系数未披露/摘录未覆盖。\n\n4）实验：指标为仿真成功率与物体关键点误差、真实成功率与评分；基线含REGRIND、SPIDER、MANIPTRANS，重建另比GALATEA、Do as I Do。表1：Ego2Real两任务成功率均100%，误差4.73/2.29 mm；REGRIND为3.98/1.99 mm且均100%；SPIDER均0%；MANIPTRANS为68.5%/49.6%。表2：Bottle 12/15对REGRIND 2/15；Box均15/15；无触觉细化时Ego2Real为2/15、0/15；裸手基线1/15、4/15。\n\n5）优势与局限：作者声称两阶段触觉监督互补；表2支持接触知情RL在Bottle上的增益。局限是仅两任务、真实每任务15次，成功标准与超参在补充材料；复现需RTX 4090、RealSense D435i、触觉手套、Tianji Marvin Pro与OmniHand 3、mjlab仿真，数据规模未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -330,7 +330,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.30813",
-      "technical_analysis": "以下除“作者声称”外均为摘录可核对内容；未给出处标“未覆盖”。\n\n1) 问题/任务：作者称现有比较多用第三人称池化向量，而双臂策略读机载相机密集patch；HIVE-Bench在24个第一人称双臂任务上以共享策略比较20个编码器/7族，并研究token测量与闭环成功的关系（§1、§3.1）。\n\n2) 方法：各视角全部patch经交叉注意力入DiT flow-matching动作专家；32个learned queries+16个noisy action tokens，输出16步动作块；MT加冻结CLIP文本条件；做冻结/微调、ST/MT及数据/模型/层扫描；诊断含token统计、状态/物体探针、公开视觉分数、IDM（§3.2–3.4）。\n\n3) 数据/监督：RoboCasa-GR1 12任务、每任务1000 demos、头相机、29-D动作；RoboTwin 2.0 12任务、500 demos、头+双腕、14-D关节、16步chunk。监督为示范动作块，flow-matching速度回归，flow time Beta(1.5,1)、每样本8噪声；完整损失式与数据划分摘录未覆盖。训练100k AdamW步、batch128、4 GPU BF16（§3.3）。\n\n4) 实验：主指标闭环成功率；每任务3个评测seed×50 rollouts，主比较单训练seed。RoboCasa MT：VGGT-Ω 35.39%、C-RADIOv4 34.78%、DINOv2 32.28%；RoboTwin MT：VLM 51.44–53.67%。均值池化使DINOv2 32.28→9.94、DINOv3 31.22→6.44；微调10对全升（Casa ST +1.11–9.44，Twin MT +2.22–26.06）；MT均值26.94→23.62，保留87.7%。Twin MT两帧IDM与成功ρ=-0.75(q=.020)，但无统计量可替代rollout。\n\n5) 优势/局限/复现：优势为共享策略与优化器控制变量、patch级机载双臂覆盖、多诊断；局限为两套环境机器人/相机/数据同时不同，差异属观察性，主比较单种子，关联非因果，IDM亦漏最佳编码器（作者承认）。复现需4 GPU、BF16、每策略100k步、batch128；动作头约138.7–156.5M参数，完整配方在附录，摘录未覆盖。",
+      "technical_analysis": "1）研究问题与任务设定：比较预训练视觉编码器在真实机器人式自我中心双臂操作中的 patch 级表征价值；用同一 flow-matching 策略读取机载相机密集 patch token，在 24 个任务上评估适应、任务共享及数据/模型/层扫描。作者声称这是首个联合研究控制与诊断相关性的 patch 级基准。\n\n2）方法模块与信息流：编码器输出各视角全部 patch token（去 class/register token，无额外归一化），拼接为上下文；DiT 动作头以 32 个学习 query 和 16 个噪声动作 token 交叉/自注意力去噪 16 步动作块。多任务加入冻结 CLIP 文本特征；动作头和优化器固定，仅编码器接口/适应变化。\n\n3）数据、监督与损失：RoboCasa-GR1 12 任务、每任务 1000 演示；RoboTwin 2.0 12 任务、每任务 500 演示。监督为 16 步动作块，回归 flow-matching 速度；flow time 取 Beta(1.5,1)，每样本 8 次噪声采样。完整损失式及下游计数在附录，摘录未覆盖。\n\n4）实验与结果：指标为闭环成功率（SR）及诊断相关性。主比较含 20 个冻结编码器多任务、17 个单任务、5 个微调。RoboCasa MT：VGGT-Ω 35.39%、C-RADIOv4 34.78%、DINOv2 32.28%；RoboTwin MT：DepthVLM 53.67%、Xiaomi-Robotics-1 53.22%、Qwen3-VL 51.44%。均值池化使 DINOv2 32.28→9.94、DINOv3 31.22→6.44；微调增益 1.11–9.44（Casa ST）和 2.22–26.06（Twin MT）；ST 均值 26.94% vs MT 23.62%，保留 87.7%。两帧 IDM 与 RoboTwin MT 成功相关 ρ=-0.75，但不识别最佳编码器；视觉分数无稳定排序。\n\n5）优势、局限与复现：优势是统一策略与 patch 接口、多角度诊断和成本报告；局限是主比较单训练种子、两套件多因素同时变化、跨基准排名仅 ρ=0.43、诊断关联非因果且不稳定。复现需 4 GPU、每策略 100k AdamW steps、batch 128、BF16；动作头 138.669–156.478M 参数，训练约 49.7–195.3 TFLOPs/step，代码库与 Benchmark Zoo 及附录配方。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
