@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-05",
-  "generated_at_local": "2026-12-05T16:19:17.933347+08:00",
+  "report_date_local": "2026-12-06",
+  "generated_at_local": "2026-12-06T16:02:17.266801+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -46,7 +46,7 @@
   "counts": {
     "arxiv_records_after_window_filter": 2687,
     "relevant_candidates": 750,
-    "candidates_updated_in_last_72h": 249
+    "candidates_updated_in_last_72h": 92
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -85,10 +85,17 @@
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
           "stars": 1,
           "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "cakerdsp/geometry-vision-daily",
+          "url": "https://github.com/cakerdsp/geometry-vision-daily",
+          "description": "a repo for geometry-vision paper ",
+          "stars": 2,
+          "updated_at": "2026-11-11T21:11:32Z"
         }
       ],
       "full_text_source_url": "https://ar5iv.labs.arxiv.org/html/2612.03667",
-      "technical_analysis": "1) **研究问题与任务设定**：作者针对冗余机械臂的“全臂遥操作”问题：传统人手姿态映射到末端执行器的方法无法有效控制整臂关节，尤其在任务执行需要零空间控制时失效。任务包括遥操作灵巧操作、采集模仿学习数据，并训练自主操作策略。  \n2) **方法模块、信息流与关键机制**：作者声称 WARM-T 可直观控制完整机械臂关节；通过虚拟模型控制桥接人—机臂形态差异，使同一算法适用于不同机械臂；并强调方法固有的柔顺性与低延迟有助于任务表现。具体模块划分、信息流细节摘录未覆盖。  \n3) **训练数据、监督信号与损失**：摘录未覆盖，未披露具体数据集、监督信号或损失函数。仅可核对作者声称“采集数据可用于训练机器人策略”。  \n4) **实验数据集、指标、基线与定量结果**：摘录未覆盖。无可核对的数据集名称、评价指标、基线或定量数字；仅有“展示零空间控制关键任务”和“训练自主策略”的作者声称，不能据此补写结果。  \n5) **优势、局限与复现资源**：优势声称包括全臂关节控制、跨机器人单一算法、零空间任务适用、柔顺低延迟及开源。局限是摘录缺乏实验与实现细节，无法核验性能声称。可核对复现资源为开源软件链接；论文 8 页、10 图、3 表，投稿 IEEE RA-L；硬件与算力需求未披露。",
+      "technical_analysis": "1) 研究问题与任务设定：作者针对冗余机械臂的“全臂”遥操作，指出既有手到机器人末端执行器映射方法难以支持需要零空间控制的任务；目标是直观控制整条机械臂关节，并用于灵巧操作数据采集与机器人策略学习。该问题设定来自摘要，属作者陈述。\n\n2) 方法模块、信息流和关键机制：摘要仅披露核心为虚拟模型控制（virtual model control），用于桥接人臂与机器人臂的形态差异，使同一算法操作不同机械臂；并声称具备柔顺性和低延迟。具体模块组成、人臂输入如何映射到全臂关节、零空间控制的信息流及控制器细节，摘录未覆盖，无法核对。\n\n3) 训练数据、监督信号与损失：摘要称采集数据可训练自主操作策略，但数据集规模、采集协议、监督信号、策略类型及损失函数均未披露；摘录未覆盖正文实验部分。\n\n4) 实验数据集、指标、基线和定量结果：摘要仅称展示零空间控制关键任务、柔顺与低延迟提升表现，并证明数据可训练策略；未给出数据集、评价指标、基线名称或任何定量数字。页面元数据可核对：8页、10图、3表，投稿IEEE RA-L。不能据此推断实验结论强度。\n\n5) 优势、局限与复现资源：作者声称优势为全臂遥操作、支持零空间任务、单一算法跨机械臂、柔顺低延迟及开源。局限在摘录中未讨论；硬件配置、数据与计算资源未披露。可核对复现入口为项目网站/开源代码链接；具体软件依赖与许可需查全文。总体上，技术主张多为作者声称，摘录仅能核对研究动机、虚拟模型控制关键词、开源声明和篇幅信息。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -125,12 +132,12 @@
           "name": "AnirudhhRamesh/CounterStrike-Dataset",
           "url": "https://github.com/AnirudhhRamesh/CounterStrike-Dataset",
           "description": null,
-          "stars": 124,
-          "updated_at": "2026-12-04T15:20:45Z"
+          "stars": 128,
+          "updated_at": "2026-12-06T04:14:42Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.01376",
-      "technical_analysis": "1）研究问题与任务设定：作者指出动作/世界模型多基于单视角，而真实多智能体需同步观测；互联网视频难同步、脚本bot不体现人类行为、真人录制难扩展。故构建职业CS2回放数据集，支持多智能体模仿学习与共享世界建模。\n\n2）方法模块与信息流：从HLTV职业赛.dem回放文件出发，按轮提取每名玩家存活片段并加死后1.5秒；将64Hz回放数据对齐32FPS视频，用CS Demo Manager在CS2客户端回放捕获音视频，并同步动作、状态、事件、相机、掩码等。渲染管线在AWS GPU上并行解析过滤、捕获、校验并打包WebDataset；QA含预过滤（十人、胜者、掉线、时长、异常移动/不活跃）、后过滤（缺文件、解码、冻结、黑帧、重复视角）和人工审查。关键机制是同一轮十视角同步、控制来自回放而非视频估计。\n\n3）训练数据、监督信号与损失：数据集约25,000玩家视角小时、约7,000场、130,000轮、8图；约1,250小时十视角同步，约3,250小时至少两视角；含0.1K/1K/10K/25K子集。摘录未披露模型损失函数；OpenP2P以回放控制为动作标签，MIRA以记录动作为条件，具体损失未覆盖。\n\n4）实验：MIRA单视角用CounterStrike-1K，44.83M参数、168×308、8Hz；69个留出轮/690视角；记录动作光流端点误差0.0352，跨轮打乱动作0.0411，降低14.2%。同步训练三对十玩家模型平均损失降0.482%，但置信区间含零，作者不认定可靠。OpenP2P微调600M模型：201,762训练clips/4,017.34 POV-hours，25,698验证/510.42；640×360、16Hz；15个60秒试验仅移动射击，无伤害/击杀/下包，早期偶有伤害但无一致改善；未给出明确基线。\n\n5）优势、局限与资源：作者声称其为最大公开同步多视角人类游戏数据集；可核对规模支持其大。优势为同步多视角、多模态与公开管线；局限为同步重叠有限、深度/3D位姿仅子集且10K/25K省略、动作模型未学会目的玩法、同步训练收益不显著。复现需Hugging Face数据、GitHub代码、项目页及AWS GPU；作者估25,000 POV-hours渲染约$6,000（不含存储等），OpenP2P训练24小时/32 GH200。许可正文为CC BY-NC 4.0，页眉另标CC BY 4.0。",
+      "technical_analysis": "1) **研究问题与任务**：作者指出现有动作/世界模型多用单视角数据，而多智能体协作竞争需同步多视角观测，故构建CS2职业赛数据集，支撑多智能体模仿学习与共享世界建模。作者声称规模约25,000 POV小时、约7,000场、约130,000回合，含约1,250小时十视角同步、约3,250小时至少双视角。\n\n2) **方法模块与信息流**：以HLTV公开.dem回放为源，解析筛选后用CS Demo Manager在CS2客户端重放，GPU集群渲染各玩家存活段及死亡后1.5秒；32 FPS视频与64 Hz回放数据对齐，产出音频、回放控制、状态事件、相机/包围盒/玩家武器掩码，子集含深度和3D姿态；含自动QA、人工审查及WebDataset分片。实验适配MIRA并微调OpenP2P。\n\n3) **训练数据、监督与损失**：MIRA用CS-1K，168×308、8 Hz，以按钮和四帧鼠标角变化为条件；OpenP2P用CS-10K的201,762个T侧训练片段（4,017.34 POV小时），验证25,698片段（510.42小时），640×360、16 Hz预测、32 Hz执行，训练24小时/32 GH200。**损失函数及监督细节摘录未披露**。\n\n4) **实验与结果**：MIRA在69个留出回合/690视图比较记录动作与跨回合打乱动作，光流端点误差0.0352对0.0411，降14.2%（可核对）；三对十玩家模型中同步训练平均损失降0.482%，但置信区间含零，作者称不能确立可靠收益。OpenP2P十五个60秒试验中能移动射击，但无伤害/击杀/炸弹，早期偶有伤害而无一致提升；更多基线与指标摘录未覆盖。\n\n5) **优势、局限与复现**：作者声称其为最大公开同步多视角人类游戏数据之一；优势为十POV、模态丰富、代码/加载器/QA开放。局限：深度和3D姿态仅子集，10K/25K因存储省略3D姿态；同步收益未证实，动作模型未学会目标性玩法。复现需HLTV源链接、CS2及社区工具、AWS GPU渲染（约6,000美元算力，不含存储/传输/失败重渲）、存储及32 GH200；许可CC BY-NC 4.0，不重分发demo。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -162,7 +169,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.00636",
-      "technical_analysis": "1）研究问题与任务设定：作者将机器人操作视为不确定性下获取并调节物理交互，主张触觉观测由具身动作生成，而非独立物体身份测量；围绕三问综述：可行交互与异质传感器能学到什么、知识如何支持抓取与操作、何种证据表明基础/世界模型泛化物理知识而非拟合训练相关性。任务为批判性叙述综述，作者声称提出物理可观测框架、方法正交分类和评估协议。\n\n2）方法模块与信息流：连接接触力学与异质传感→物理可观测性→交互/预测感知→感觉运动学习、抓取、灵巧操作→基础/世界模型。以POMDP和贝叶斯信念更新为抽象；用Fisher信息与动作序列分析可辨识性，强调主动激励。区分感知交互与通过交互感知、可迁移表示与策略、感觉预测与预测性物理推理、传感器实例迁移与跨技术泛化。传感器选择需与任务、控制器和系统延迟联合设计。\n\n3）训练数据、监督与损失：摘录未披露具体训练数据集、监督信号及训练流程；仅给出概念性复合损失模板（重建、动作条件预测、物理目标），并明确其非已验证最优目标，权重与实验设置未覆盖。\n\n4）实验：摘录未提供实验数据集、指标、基线和定量结果；图2为线性模型理论示意，图3为传感链示意，均非实测数据。主动物理推断、任务性能、适应与部署评估属提议协议，未见执行结果。\n\n5）优势、局限与复现资源：优势是证据分级、强调光学传感器非普适、可辨识性、延迟与物理混杂，避免仅凭相关性分类。局限为叙述性综述而非系统综述/元分析，语料非穷尽，部分文献为二手证据且未逐篇核验，未完成系统筛选，也无实证验证。复现需按作者建议检索IEEE Xplore等并提取任务、机器人、传感器、带宽、动作空间、监督、试验数、划分、基线、不确定性及数据代码可用性；摘录未给出代码、数据或具体资源清单。",
+      "technical_analysis": "1) **研究问题与任务设定**：本文为批判性叙述综述，提出以交互为中心的Physical AI视角：触觉观测由具身动作生成，而非物体身份独立测量。作者称围绕三问综合：可行交互与异质传感器能学到什么、如何支持抓取与操作、何种证据能证明基础/世界模型泛化物理知识；并提出物理可观测性框架、方法正交分类和评估协议（作者声称）。\n\n2) **方法模块、信息流与关键机制**：正文可直接核对的是概念与理论框架：状态—观测生成模型、接触逆问题、Fisher信息与动作序列可辨识性、POMDP贝叶斯信念更新；并讨论传感器选型与控制器协同设计、任务相关表征、自监督目标及其失效模式。信息流为“动作→接触→异质测量→更新物理信念→信息引导反馈”。\n\n3) **训练数据、监督信号与损失**：摘录未覆盖任何具体训练数据集或监督信号；正文未报告训练实验。式(11)的重建、动作条件预测和物理目标加权损失被明确称为“设计模板，不是已证明的最优目标”。\n\n4) **实验数据集、指标、基线与定量结果**：无。正文明确本文不是系统综述或元分析，不作汇总效应量；表2、表3为定性设计权衡，非实测排名；评估协议属提议，未执行。故不能提供数据集、指标、基线或定量结果。\n\n5) **优势、局限与复现资源**：优势是交互中心框架、可观测性分析、多维分类和证据导向评估协议；局限是语料非穷尽检索、部分文献为二手证据且未独立核验、系统筛选未完成、无实验验证。复现无需代码/数据（未披露）；扩展复现需检索IEEE Xplore、Scopus、Web of Science、arXiv及会议论文，并按任务、机器人、传感器、监督、基线、不确定性等字段提取。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -212,7 +219,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.04522",
-      "technical_analysis": "1）研究问题与任务设定：针对VLA依赖昂贵真实机器人数据的问题，探索从人类视频向机器人操作策略迁移；作者指出既有潜在动作表示与场景噪声纠缠，故任务为提取人机共享的“干净动作意图”并解码为机器人动作。  \n2）方法：两阶段。第一阶段从人类视频用VLM生成指令与显式意图，机器人轨迹用规则从本体状态生成显式意图；以意图为条件，在DINOv2特征空间用Action Tagger与feature-wise generator、场景/隐意图双码本解耦。Stage A自监督未来帧预测学习场景码本；Stage B冻结场景码本提取隐意图Z_ic，并加跨分支去相关正则。第二阶段用Prismatic-7B在人机数据上联合预训练，预测显式意图和以LAT特殊token表示的隐意图；再LoRA微调并以Action Decoder输出动作。  \n3）训练数据与损失：正文给出机器人轨迹含(o,l,a)，人类视频仅帧、无动作/语言标签；人类标注由Gemini 2.5 pro生成并经专业标注者校验，机器人显式意图由规则生成。损失包括Stage A的L_mse+L_VQ，Stage B加λ_dec L_dec，预训练L_explicit+L_implicit，后训练再加L_action（L1）。数据规模与训练超参摘录未覆盖。  \n4）实验：LIBERO四套件，每任务50次；基线含LAPA、Octo、MDT、OpenVLA、MaIL、UniVLA、TriVLA。可核对表中Ours平均91.3（Spatial 93.4、Object 94.2、Goal 91.2、Long 86.4）。真实Astribot S1 12任务、每任务20次，平均82.08%对UniVLA 70.42%；T9–T12为85%对65%。CALVIN ABC→D零样本平均长度4.02，作者称较UniVLA五任务序列+5.8%。Bridge意图预测方向70.1→78.6、夹爪90.7→92.8；真实T9–T12平均73.8→85.0，UniVLA 60.0→65.0。  \n5）优势、局限与复现：作者声称迁移更有效、持续优于基线、表示更解耦，并在单RTX 4090达8 Hz。可核对证据主要是上述表格与图。局限：摘录未覆盖消融、显著性、数据规模、完整超参及代码/权重；复现需HOI4D、TACO、Bridge-V2、LIBERO、Astribot数据集、Prismatic-7B、Gemini 2.5 pro及人工校验、Astribot S1和RTX 4090，完整训练资源未披露。",
+      "technical_analysis": "1) **研究问题与任务**：VLA依赖昂贵真机数据；现有从人类视频提取的潜在动作混入场景噪声。任务是从人类视频学习跨人-机共享的干净动作表示，并迁移到机器人操作。作者提出两阶段IGRD。\n\n2) **方法模块与信息流**：第一阶段提取显式动作意图（人类视频由Gemini 2.5 pro生成、人工校正；机器人由末端位移和夹爪规则生成），在DINOv2特征空间用Action Tagger、生成器及场景/意图双码本解耦：先以语言条件学习场景token并预测未来帧，再冻结场景码本提取隐式意图\\(Z_{ic}\\)，并用跨分支去相关正则降低冗余。第二阶段以Prismatic-7B在共享意图空间联合预训练，自回归预测显式/隐式意图；再用LoRA和Action Decoder将\\(Z_{ic}\\)解码为机器人动作。\n\n3) **数据、监督与损失**：机器人数据含观测、指令、动作；人类数据仅视频且无动作/语言标签。预训练用HOI4D、TACO、Bridge-V2，微调用LIBERO/Astribot。Stage A为未来帧MSE+VQ；Stage B加去相关项；预训练为显式/隐式意图负对数似然；后训练加动作L1。λ、码本规模、训练算力/时长未披露。\n\n4) **实验**：LIBERO四suite成功率（50 trials/task），基线LAPA、Octo、MDT、OpenVLA、MaIL、UniVLA、TriVLA；Ours平均91.3%，UniVLA 88.1%。真实Astribot 12任务（20 trials/task）Ours 82.08% vs UniVLA 70.42%；T9-T12平均85.0 vs 65.0。Bridge意图预测方向70.1→78.6、夹爪90.7→92.8。CALVIN ABC→D平均长度4.02，作者称较UniVLA高5.8%；t-SNE为定性。\n\n5) **优势、局限与复现**：作者声称共享意图解耦带来一致提升；表1、图4、表2、图5可直接核对上述数值。局限是意图词表较粗、依赖VLM标注与人工校验、真实仅一机器人12任务；完整消融和训练资源摘录未覆盖。复现需Prismatic-7B、DINOv2、T5、Gemini 2.5 pro、LoRA/Action Decoder；仅披露单RTX4090推理8Hz。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -272,12 +279,12 @@
           "name": "microsoft/CogACT2",
           "url": "https://github.com/microsoft/CogACT2",
           "description": "Official implementation of CogACT2, a simple VLA model for generalist robot manipulation.",
-          "stars": 19,
-          "updated_at": "2026-12-04T21:57:25Z"
+          "stars": 20,
+          "updated_at": "2026-12-05T14:38:13Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2611.37948",
-      "technical_analysis": "1）**研究问题与任务设定**：作者检验“简单、通用VLA架构”在有效监督与预训练下能达到何种程度；任务为语言条件机器人操作，覆盖多任务、多环境、多本体，并在仿真基准及三台真实机器人（双臂、灵巧手）上评估。\n\n2）**方法模块与信息流**：模型总参数2.4B，由RynnBrain1.1-2B VLM与action transformer组成。输入主相机、双腕相机及历史图像和语言指令；保留全部VLM末层token，经投影后与噪声动作token、状态token、可选box token做全自注意力。状态、相机FOV和flow time经AdaLN注入每层。动作统一为相机空间EEF位姿接口（夹爪20维、灵巧手108维，带可用性mask）；以flow matching预测30步动作块，x0参数化，推理10步。ImageAct利用单图场景几何，组合7类任务、7种本体和M个初始位姿生成指令条件轨迹，并提供可选2D/3D框监督；训练用语言dropout，推理用CFG。\n\n3）**训练数据、监督与损失**：机器人演示约2.5M episodes、9.8K小时，来自8个公开数据集；ImageAct过滤后约24M图像、78M物体标注；另用自我中心人手数据。预训练采样比15:3:1。监督为可用动作/状态数值及mask，flow-matching目标，可选框辅助监督；具体损失公式、权重及框损失细节摘录未覆盖/未披露。\n\n4）**实验与结果**：仿真含LIBERO系列、LIBERO-Plus、LIBERO-Pro、RoboTwin 2.0、RoboTwin-Instr；指标为平均成功率。表3摘录列出π0.5、X-VLA、Cosmos Policy、VLA-JEPA、ABot-M0等基线及部分数值，但CogACT2行被截断，无法核对。作者声称LIBERO-Plus 94.6%、RoboTwin 2.0 clean-to-random 74.0%、mixed 95.3%，并称优于广泛SOTA；真实机器人仅称性能强，无数值。作者还称消融支持ImageAct、语言引导、相机空间一致性和辅助框监督有效。\n\n5）**优势、局限与复现**：优势是架构简洁紧凑、统一动作接口、可扩展监督并承诺开源。局限包括ImageAct属几何构造监督，非成功物理执行证据，缺接触与动力学信息；真实机器人定量结果摘录未提供；跨本体校准复杂。复现资源：预训练32张B200约6天，微调8张B200约1–2天，RTX 5090上每动作块中位延迟93 ms；模型与代码链接已给出。",
+      "technical_analysis": "1）研究问题与任务设定：作者探究“简单、通用VLA架构通过有效监督与预训练能达到何种程度”，任务为语言条件机器人操作，覆盖多任务、环境与本体，并在仿真及三台真实机器人（双臂、灵巧手）上评估。\n\n2）方法模块与信息流：预训练VLM（RynnBrain1.1-2B）编码图像与语言并保留全部末层token，经投影送入action transformer；后者以全自注意力联合VL token、噪声动作token、状态token及可选框token，并通过AdaLN注入状态、相机FOV与flow time。采用flow matching生成30步动作块，推理10步；动作统一为参考相机空间EEF位姿，含夹爪/灵巧手及可用性掩码。ImageAct利用场景几何把静态图转为指令条件运动目标，并以七类任务、七种本体和初始位姿组合扩展样本；另用第一视角人手动作补充监督。\n\n3）训练数据与监督：机器人数据约2.5M episodes、9.8K小时；ImageAct过滤后约23.89M图像、77.98M对象标注；另有第一视角人类数据，但其规模摘录未披露。预训练采样比机器人:ImageAct:人类=15:3:1。监督信号为可用动作数值目标及ImageAct框辅助监督，梯度回传至VLM；具体总损失权重与完整损失项摘录未覆盖。\n\n4）实验与结果：仿真涉及LIBERO系列、LIBERO-Plus、LIBERO-Pro及RoboTwin 2.0，指标为成功率；基线含π0.5、X-VLA、Cosmos Policy、LingBot-VA、VLA-JEPA等。表3摘录未显示CogACT2对应行；引言/摘要称LIBERO-Plus 94.6%、RoboTwin 2.0 clean-to-random 74.0%、mixed 95.3%，属作者声称、正文可核对数字。真实机器人结果仅称表现强，摘录未给定量的。\n\n5）优势、局限与复现：作者声称优势是2.4B简单架构、强仿真/真实表现、ImageAct可扩展监督，以及语言dropout+CFG、相机空间一致监督、辅助框监督有效。局限包括ImageAct是几何构造监督而非成功物理执行，不能替代接触与动力学信息；真实实验定量及完整消融摘录未覆盖。复现需公开代码/模型链接；预训练约32张B200六天，微调约8张B200一至两天，单张RTX 5090推理中位93 ms/动作块。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -568,6 +575,13 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
+          "name": "rayanrsr/RLCV-Papers",
+          "url": "https://github.com/rayanrsr/RLCV-Papers",
+          "description": "A curated list of papers applying Reinforcement Learning to Computer Vision",
+          "stars": 29,
+          "updated_at": "2026-11-07T09:03:10Z"
+        },
+        {
           "name": "XiaomiRobotics/Xiaomi-Robotics-U1",
           "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
           "description": "Controllable Multi-View Generation and Editing for Embodied Intelligence",
@@ -733,7 +747,7 @@
           "url": "https://github.com/sanbens/dexify",
           "description": "Dexterous hand–object retargeting made easy with a differentiable world model",
           "stars": 6,
-          "updated_at": "2026-12-04T07:41:17Z"
+          "updated_at": "2026-12-05T15:49:12Z"
         }
       ]
     },
