@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-08",
-  "generated_at_local": "2026-12-08T19:11:32.939288+08:00",
+  "report_date_local": "2026-12-09",
+  "generated_at_local": "2026-12-09T19:54:27.629418+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -16,14 +16,14 @@
     "html_full_text_ids": [
       "2612.09895",
       "2612.03667",
-      "2612.00636",
-      "2611.04522",
+      "2612.13192",
       "2612.10381",
       "2612.09464",
       "2607.22530",
       "2612.07222",
       "2610.12440",
-      "2612.09639"
+      "2612.09639",
+      "2612.09437"
     ],
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
@@ -44,9 +44,9 @@
     ]
   },
   "counts": {
-    "arxiv_records_after_window_filter": 2744,
-    "relevant_candidates": 752,
-    "candidates_updated_in_last_72h": 233
+    "arxiv_records_after_window_filter": 2753,
+    "relevant_candidates": 755,
+    "candidates_updated_in_last_72h": 291
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -77,15 +77,29 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
+          "name": "iszhanjiawei/flow_matching_arxiv_daily",
+          "url": "https://github.com/iszhanjiawei/flow_matching_arxiv_daily",
+          "description": null,
+          "stars": 106,
+          "updated_at": "2026-11-12T06:00:09Z"
+        },
+        {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "noteflowai/physical-ai-radar",
+          "url": "https://github.com/noteflowai/physical-ai-radar",
+          "description": "Daily radar on the Physical AI frontier. Eight lanes, evidence-tagged items (official / paper / media), auto-extracted numbers, and trilingual ZH/EN/JA digests. Zero-dependency pipeline, hand-written SVG charts, reproducible offline.",
+          "stars": 2,
+          "updated_at": "2026-11-12T16:09:01Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09895",
-      "technical_analysis": "1) 研究问题与任务：将单相机自我中心人类演示零样本迁移到多视角机器人操作，避免机器人演示，并缓解单视角自遮挡与深度歧义；保留单相机人体采集。任务为桌面操作，跨四种模拟机械臂及真实xArm、ARX R5，含前视遮挡条件。  \n2) 方法：以桌面marker帧M统一手—物轨迹、夹爪动作与机器人执行；头戴RGB-D跟踪手部，重定向为10D夹爪命令，手/前臂用LaMa修复并投影虚拟夹爪；编码代理用几何基元构建M对齐MuJoCo场景，按校准侧视相机回放并渲染同步侧视图，与真实ego帧共享动作标签。策略为双视角flow-matching，采用M锚定ICT与逐视角目标注意力；从单视角策略后训练，部署时冻结权重，将预测从M变换到机器人基座并由IK执行。  \n3) 数据与监督：每任务50个人类演示；训练样本为真实ego与模拟侧视RGB、共享ICT及H步动作块。损失为flow-matching速度误差，分解位置、6D旋转、孔径；另有密集辅助目标（细节摘录未覆盖）、模拟侧视光度扰动、ego随机cutout与视角dropout。优化器、训练时长、算力未披露。  \n4) 实验：三任务（柠檬取放、积木入碗、积木堆叠）；指标闭环成功率；基线Single-View Marker、HumanEgo。模拟四臂、每任务每机器人每条件100次；真实每任务每机器人每方法每条件40次，每方法480次。证据：模拟重遮挡平均76.6% vs 8.1%（+68.5pp）；真实整体76.7%（368/480） vs 45.8%、17.3%；真实遮挡70.8% vs 14.2%（+56.7pp）。  \n5) 优势与局限：优势为无机器人数据、单相机采集、双视角抗遮挡、冻结策略跨本体。局限是依赖marker与相机标定，场景为粗略几何基元，任务/单臂平行夹爪范围有限；marker遮挡与免标定为作者未来工作。复现需代码、RGB-D、标定前/侧相机、MuJoCo、LaMa及机器人IK；资源细节未披露。",
+      "technical_analysis": "1) **研究问题与任务设定**：作者要解决单相机第一视角人类示教在机器人部署时的自遮挡与深度歧义，同时保留单相机采集便携性，实现无机器人数据、零样本的多视角机器人操作迁移。任务为三个桌面操作：柠檬拾放、积木入碗、积木堆叠；目标是用固定前视+侧视相机执行。\n\n2) **方法模块与信息流**：①共享桌面标记帧采集：头戴RGB-D，手部跟踪反投影至标记帧M，重定向为10D平行夹爪动作；手/前臂用LaMa修复并叠加虚拟夹爪。②轻量仿真回放：多模态编码代理用几何基元构建M对齐的MuJoCo场景，运动学回放轨迹，按标定侧视相机渲染同步侧视图，与真实第一视角帧配对并共享动作标签。③双视图流匹配策略： ICT锚定于M，两视图共享；按每视图相机参数投影3D目标做高斯空间偏置；共享视觉主干编码双视图，Transformer解码器预测动作块。④部署：预测动作由M变换至机器人基座B，经IK执行；换臂仅改标记到基座变换、臂掩码和IK。\n\n3) **训练数据、监督信号与损失**：正文披露每任务50条单视角人类示教；后训练数据为真实第一视角帧与仿真侧视RGB配对，监督为共享H步动作块，损失为流匹配速度误差，分解为位置、6D旋转、夹爪开度加权项，并称含稠密辅助目标（细节摘录未覆盖）。策略由单视图marker策略初始化；仿真侧视图加光度抖动，第一视角保留随机cutout与view dropout。具体帧数、超参和算力未披露。\n\n4) **实验与结果**：仿真四个机械臂，每任务/机器人/条件100次闭环；真实xArm与ARX R5，每任务/机器人/方法/条件40次，每方法480次。基线：Single-View Marker、HumanEgo。可核对数字：仿真重遮挡均值76.6% vs 8.1%（+68.5pp）；无遮挡Fixed 89.5% vs 80.6%，Repositioned 87.8% vs 79.8%；Small遮挡86.7% vs 58.3%。混合本体共训重遮挡84.2% vs 13.8%。真实总体76.7%（368/480） vs 45.8%，HumanEgo 17.3%；物理遮挡70.8% vs 14.2%（+56.7pp）；无遮挡82.5% vs 77.5%。\n\n5) **优势、局限与复现资源**：作者声称优势为无机器人数据、单相机采集、遮挡鲁棒及跨本体零样本。可直接证据支持上述定量提升，但依赖桌面标记与相机标定；结论亦提出未来做无标记注册。复现需代码（已给链接）、头戴RGB-D、标定外参、MuJoCo、机器人及IK；训练算力与完整超参未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -119,13 +133,6 @@
           "updated_at": "2026-12-04T12:41:25Z"
         },
         {
-          "name": "cakerdsp/geometry-vision-daily",
-          "url": "https://github.com/cakerdsp/geometry-vision-daily",
-          "description": "a repo for geometry-vision paper ",
-          "stars": 2,
-          "updated_at": "2026-11-11T21:11:32Z"
-        },
-        {
           "name": "DoHeyYeah/arXiV-favor",
           "url": "https://github.com/DoHeyYeah/arXiV-favor",
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
@@ -134,70 +141,36 @@
         }
       ],
       "full_text_source_url": "https://ar5iv.labs.arxiv.org/html/2612.03667",
-      "technical_analysis": "1）研究问题与任务设定：作者指出，现有手到机器人遥操作多将人手姿态映射至末端执行器，难以适用于需零空间控制的冗余机械臂全臂操作。WARM-T 的目标是实现全臂关节的直观遥操作，并以单一算法适配不同机械臂，同时采集数据训练自主操作策略。具体机器人平台与任务清单在摘录中未披露。\n\n2）方法模块、信息流与关键机制：作者声称采用虚拟模型控制桥接人—机臂形态差异，实现全臂关节控制，并强调顺应性与低延迟。摘录未覆盖传感器输入、人臂到机器人关节的映射信息流、控制器结构及零空间控制的具体实现，故无法核对技术细节。\n\n3）训练数据、监督信号与损失：摘要仅称收集数据可用于训练机器人策略；数据规模、采集协议、策略架构、监督信号与损失函数均未披露，摘录未覆盖。\n\n4）实验数据集、指标、基线与定量结果：作者声称展示零空间控制关键任务，并称顺应性和低延迟提升性能、采集数据可训练策略；但摘录未给出数据集名称、评价指标、基线或任何定量数字。元数据仅载明8页、10图、3表，不能替代结果证据。\n\n5）优势、局限与复现资源：作者声称优势为全臂控制、跨机器人单算法、顺应/低延迟及开源；局限在于摘录无法核对实验充分性、泛化性与定量收益，方法细节亦缺失。复现资源方面，作者称全部软件开源并提供项目网站，但硬件配置、依赖与数据未在摘录披露，链接内容未核验。",
+      "technical_analysis": "1) 研究问题与任务设定：现有“人手姿态→机器人末端执行器”的遥操作难以支持冗余机械臂的全臂控制，而此类任务常需零空间控制。作者提出WARM-T，目标是直观控制整条机械臂关节，并以单一算法适配不同机械臂、桥接人机臂形态差异。  \n2) 方法模块、信息流和关键机制：摘要称核心为虚拟模型控制，用于跨形态映射；并声称具备合规性与低延迟。但摘录未覆盖模块划分、信号流、控制器结构、参数与实现细节。  \n3) 训练数据、监督信号与损失：摘录未披露/未覆盖。摘要仅称采集数据可用于训练自主操作策略，未给出数据规模、监督形式、策略类型或损失函数。  \n4) 实验数据集、指标、基线和定量结果：摘录未披露/未覆盖，不能核验具体数字。作者声称展示零空间控制关键任务、合规与低延迟提升性能，并证明数据可训练策略；但无指标、基线或定量结果可核对。元数据仅显示8页、10图、3表。  \n5) 优势、局限与复现：作者声称优势为全臂遥操作、跨机械臂单算法、合规低延迟、开源及可用于策略学习。局限是摘录未提供定量验证、基线、硬件配置与训练细节，无法评估泛化与复现条件。复现资源仅可核对开源软件链接；硬件、传感器、算力与数据未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
     {
-      "arxiv_id": "2612.00636",
-      "title": "Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation",
-      "abstract": "Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object identity. We connect contact mechanics and heterogeneous sensing with physical observability, interactive and predictive perception, sensorimotor learning, grasping, dexterous manipulation, foundation models and world models. We distinguish transferable representations from transferable policies, sensory forecasting from predictive physical reasoning, and sensor-instance transfer from cross-technology generalization. Optical tactile sensors provide rich local deformation measurements but do not universally satisfy the bandwidth, coverage, morphology and resource requirements of manipulation. We propose a multidimensional taxonomy and an evidence-oriented evaluation protocol for active physical inference, task performance, adaptation and deployment. The central objective is to enable embodied agents to deliberately acquire missing physical information, anticipate the consequences of candidate actions and regulate contact safely across objects, tasks and embodiments.",
+      "arxiv_id": "2612.13192",
+      "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "abstract": "Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead of training a separate verifier. In simulation on the memory tasks of the RoboMME benchmark and on a real Piper X arm, GraphGit clearly outperforms a memoryless pi_0.5 policy in counting, object permanence, and telling the robot's own actions from a person's, and the full history of changes proves far more useful than a snapshot of the current graph. These results suggest that recording what has changed, rather than only what currently is, gives robots a memory that is both useful for planning and directly checkable.",
       "authors": [
-        "Mohsen Kaboli"
+        "Xin Long",
+        "Yue Cao",
+        "Ziyue Zhang",
+        "Guanqiu Guo",
+        "Chuan Yan",
+        "Haojia Gao",
+        "Zhuo Zou",
+        "Xueqian Wang",
+        "Bokui Chen"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-01T00:51:37Z",
-      "updated": "2026-12-01T00:51:37Z",
+      "published": "2026-12-08T13:46:56Z",
+      "updated": "2026-12-08T13:46:56Z",
       "categories": [
-        "cs.RO"
+        "cs.RO",
+        "cs.AI"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.00636",
-      "html_url": "https://arxiv.org/html/2612.00636",
-      "relevance_score": 16,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "david44hello/paper_premet-strade-2006-grading-problem",
-          "url": "https://github.com/david44hello/paper_premet-strade-2006-grading-problem",
-          "description": "Preprint: Premet and Strade's (2006) Grading Problem Has an Affirmative Answer: Reductive Quotients of First-Kind Hamiltonian Automorphism Groups",
-          "stars": 1,
-          "updated_at": "2026-12-07T21:24:43Z"
-        },
-        {
-          "name": "amani-td/World-models",
-          "url": "https://github.com/amani-td/World-models",
-          "description": null,
-          "stars": 1,
-          "updated_at": "2026-11-12T14:04:22Z"
-        }
-      ],
-      "full_text_source_url": "https://arxiv.org/html/2612.00636",
-      "technical_analysis": "1) 研究问题与任务设定：作者将机器人操作视为不确定性下的物理交互获取与调节问题，主张触觉观察由具身动作生成，而非独立测量物体身份；综述连接接触力学、异质传感、物理可观测性、交互/预测感知、感觉运动学习、抓取、灵巧操作、基础模型与世界模型，并提出三个问题：可行交互能学到什么、知识如何支持操作、何种证据能证明泛化物理知识而非复现训练相关性。\n\n2) 方法模块、信息流与关键机制：采用交互中心叙述框架，将状态—动作—观测写成生成/观测模型，以贝叶斯信念更新为决策变量；用Fisher信息与灵敏度矩阵说明动作序列影响参数可辨识性，区分敏感性与可辨识性、感知交互与通过交互感知、可迁移表征与可迁移策略、感觉预测与预测性物理推理、传感器实例迁移与跨技术泛化。提出多维分类法和面向证据的评估协议。\n\n3) 训练数据、监督信号与损失：摘录未披露具体训练数据集、规模、划分或训练过程。正文仅给出损失设计模板（重建、动作条件预测、物理目标加权），并称其为设计模板而非已验证最优目标；监督信号概念涉及物理监督，但无实验训练细节。\n\n4) 实验数据集、指标、基线与定量结果：本文为批判性叙述综述，非系统综述或元分析；正文明确图1、图2为概念/理论示意、无实验数据，比较表为定性设计权衡而非测量排名。摘录未提供数据集、指标、基线或定量结果，不能编造。\n\n5) 优势、局限与复现资源：作者声称的贡献是物理可观测性框架、学习与控制方法的正交分类、连接预测与真实操作结果的评估协议；正文可核对证据主要是概念模型、公式和定性表。局限是证据多为二手来源、未逐篇核验原始论文、未执行系统检索、无实验验证。复现资源方面，摘录建议未来检索IEEE Xplore、Scopus、Web of Science、arXiv及机器人会议，记录传感器、具身、任务与评估协议，并提取试验数、基线、不确定性、数据代码可用性；但明确称该流程尚未执行，且未披露代码、数据或计算资源。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
-    },
-    {
-      "arxiv_id": "2611.04522",
-      "title": "IGRD: Intent-Guided Representation Disentanglement for Human-to-Robot Manipulation Transfer",
-      "abstract": "Vision-Language-Action (VLA) models have achieved promising performance for generalized robotic manipulation, yet their reliance on expensive real-robot data remains a fundamental bottleneck. A scalable alternative is to transfer knowledge from off-the-shelf human-centric videos. However, existing methods extract latent action representations that are entangled with scene-specific noise, diluting the transferred knowledge. Motivated by this limitation, we propose Intent-Guided Representation Disentanglement (IGRD), a two-stage method that transfers knowledge through a clean action representation shared across humans and robots. In the first stage, IGRD extracts explicit action intents and disentangles the implicit action intent from manipulation videos. In the second stage, IGRD aligns the human and robot domains within this shared intent space and decodes the intent into executable robot actions. Extensive experiments in both simulation and real-world environments demonstrate that IGRD transfers human knowledge more effectively and consistently outperforms prior baselines.",
-      "authors": [
-        "Zhiqian Xia",
-        "Lianyang Ma",
-        "Siyu Xia",
-        "Jiancheng Wang",
-        "Haifeng Xia"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-11-03T08:47:59Z",
-      "updated": "2026-11-30T14:30:30Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2611.04522",
-      "html_url": "https://arxiv.org/html/2611.04522",
-      "relevance_score": 16,
+      "arxiv_url": "https://arxiv.org/abs/2612.13192",
+      "html_url": "https://arxiv.org/html/2612.13192",
+      "relevance_score": 15,
       "huggingface_signal": null,
       "github_repositories": [
         {
@@ -206,24 +179,10 @@
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
-        },
-        {
-          "name": "DoHeyYeah/arXiV-favor",
-          "url": "https://github.com/DoHeyYeah/arXiV-favor",
-          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
-          "stars": 1,
-          "updated_at": "2026-11-12T01:27:28Z"
-        },
-        {
-          "name": "Wutronics/vla-paper-watch",
-          "url": "https://github.com/Wutronics/vla-paper-watch",
-          "description": null,
-          "stars": 0,
-          "updated_at": "2026-11-12T08:06:06Z"
         }
       ],
-      "full_text_source_url": "https://arxiv.org/html/2611.04522",
-      "technical_analysis": "1) 研究问题与任务：VLA依赖昂贵真机数据；论文以人类视频为可扩展监督，提取跨人类/机器人共享且与场景噪声解耦的“动作意图”，迁移到机器人操作策略，覆盖仿真与真实任务。作者称现有潜在动作表示受场景噪声污染。\n\n2) 方法：两阶段。阶段一：人类视频用Gemini 2.5 Pro生成指令与离散动作原语并人工校验；机器人由本体状态规则生成显式意图。在DINOv2特征空间，以动作标注器/生成器和场景/意图双码本解耦：Stage A以T5文本为条件重建未来帧学场景码本；Stage B冻结场景码本、改用意图码本提取Z_ic，并加跨分支去相关正则。阶段二：Prismatic-7B联合预训练，自回归预测显式/隐式意图token；再用LoRA与动作解码器将Z_ic映射为动作。\n\n3) 数据与监督：人类HOI4D、TACO；机器人Bridge-V2；真实Astribot Dataset；仿真LIBERO；CALVIN ABC→D。人类视频无动作标签/指令，机器人有动作与metadata。损失：Stage A MSE+VQ，Stage B加去相关项；预训练为显式/隐式意图NLL；后训练加动作L1。数据规模、训练时长、超参数及完整标注审计摘录未覆盖。\n\n4) 实验：LIBERO四套件成功率，50 trials/task；基线含LAPA、Octo、MDT、OpenVLA、MaIL、UniVLA、TriVLA。本方法平均91.3%，UniVLA 88.1%、TriVLA 87.0%；分项93.4/94.2/91.2/86.4。真实12任务、20 trials/task，平均82.08% vs 70.42%；T9–T12为85% vs 65%。方向意图准确率78.6% vs 70.1%，夹爪92.8% vs 90.7%。CALVIN正文称4.02平均长度、五任务序列较UniVLA+5.8%，完整表未覆盖；t-SNE为定性证据。\n\n5) 优势、局限与复现：作者声称意图解耦提升人→机迁移，表格数字支持仿真/真实优于基线。摘录未给系统局限讨论；真实实验仅Astribot S1和12任务，完整消融/附录未覆盖。复现需Prismatic-7B、DINOv2、T5、Gemini 2.5 Pro标注、Astribot S1及单RTX 4090（8Hz）；代码、数据规模、训练时长与超参未披露。",
+      "full_text_source_url": "https://arxiv.org/html/2612.13192",
+      "technical_analysis": "以下仅依据摘录，数字为正文可核对结果。\n\n1) **问题与任务**：机器人操作常依赖已不可见的历史，如计数、遮挡物永久性、区分机器人/人造成的变化。现有VLA仅依赖当前观测；文本、关键帧或预测图像记忆难判断子目标是否完成。任务为：用场景图历史预测下一步必要变化，转为子目标执行并校验。\n\n2) **方法**：GraphGit以版本化4D场景图作记忆：节点含持久ID、类别、属性、高斯位置和跟踪状态；边含关系及有效区间；追加式commit记录原子、类型化、带author（robot/env）的diff，快照每10次commit。序列化任务、节点、活动关系及最近12条diff/事件。LLaDA 8B+LoRA世界模型预测下一diff集合及horizon；确定性词典+相机投影生成带像素位置的文本子目标，驱动冻结GroundSG或真机微调π0.5；后续commit以精确集合比较确认DONE，无需学习验证器。\n\n3) **训练与监督**：世界模型训练于15,718决策点、3 epoch、lr 1e-4，LoRA rank 32/scaling 64、83.9M参数；监督为演示子目标区间的净变化与horizon，损失为仅答案token的掩码扩散损失（式4）。数据来源细节摘录未披露。真机π0.5以LoRA在遥操作演示上训练10k步。\n\n4) **实验**：RoboMME七个非视频任务，每任务50 episodes×3 seeds=150 runs；真机Piper X配对试验。指标含成功率、diff exact/F1、DONE一致、stall。基线：无记忆π0.5、MemER、GroundSG+QwenVL、FrameSamp+Modul、oracle子目标。七任务均值：GraphGit 66.5%，π0.5 23.0%，MemER 51.3%，oracle 80.5%；全历史64.7% vs快照33.0%（验证60.9% vs 30.0%）；无图10.3%。真机：BinFill 17/20 vs 8/20；ButtonUnmask 17/18 vs 6/18；UndoMine 11/12 vs 5/12。DONE与离线标签一致97.5%，在线预测exact 90.5%。\n\n5) **优势、局限与复现**：作者称优势为历史可查询、预测与记忆同构可精确校验、可定位停滞。局限（作者自述）：仿真用特权图更新；未摄入演示视频，仅评七非视频任务；感知前端误差致身份切换。复现需LLaDA 8B+LoRA、GroundSG/π0.5、RoboMME、Piper X+D435i及H100（指令变体1.7小时；推理0.35–0.55秒/决策）；代码与数据公开性摘录未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -261,7 +220,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.10381",
-      "technical_analysis": "1) 研究问题与任务：单目VLA仅用单张RGB推理，但相机位姿变化会显著降低语言条件操作性能；目标是训练时利用多视角、测试时保持单图接口并提升未见视角鲁棒性。  \n2) 方法：VLM骨干加动作解码器。训练时用DA3重建点云并渲染虚拟视角，以p=0.3替换输入；用VLM视觉token和相对位姿嵌入，经U-Net跨视角头重建目标视角；再以三个线性头预测相对主视角的半径/方位/仰角方向类别，经MLP注入动作解码器。推理移除辅助分支，仅单图。  \n3) 数据与监督：LIBERO、RLBench和真实SO-101数据；真实每任务100示教。总损失为动作损失+λcv跨视角重建+λpose视角分类；重建为L1+λP LPIPS，视角为三轴CE；动作损失具体形式摘录未披露。λP=0.03、λcv=λpose=0.01；模拟M=4，真实M=3。  \n4) 实验：LIBERO四套件、RLBench十任务、真实三任务；指标为成功率；基线含OpenVLA、SpatialVLA、π0.5、CogAct、MoLeVLA。表中可核对：LIBERO原视角84.6、新视角均值77.3；RLBench为62.4/42.7；真实为86.7/77.8，均高于所列基线。  \n5) 优势：保持单RGB部署，利用训练期多视角几何监督；表中新视角提升明显。局限：真实仅三任务、每任务100示教/10试次；未系统讨论失败模式，未披露动作损失细节、代码模型发布及总训练时长。复现资源：4×H200、batch 64、输入224×224、VLA-Adapter/OpenVLA骨干及上述超参；DA3具体配置摘录未全披露。",
+      "technical_analysis": "1) 研究问题与任务设定：作者指出单目VLA在推理时仅用单RGB图像，但对相机视角变化敏感；固定视角演示使策略依赖视角特定外观。任务为语言条件机器人操作：输入当前图像、语言指令和本体状态，输出未来动作块；测试仅单图，且评估训练未见视角。\n\n2) 方法模块与信息流：训练期用三模块。视角增强：用预训练3D基础模型DA3重建点云并渲染虚拟视角，输入以p=0.3采合成新视角，否则从多视角集均匀采样。跨视角重建：取VLM最终视觉token，结合目标视角相对位姿嵌入，经U-Net头预测目标图，损失为L1+λP·LPIPS。姿态感知动作条件：将相对主视角的半径、方位、仰角离散为三方向类别，经三个线性头做交叉熵预测，汇总后注入动作解码器。总损失为动作损失+λcv·重建损失+λpose·位姿损失；增强与重建头推理时移除。\n\n3) 训练数据、监督与损失：仿真用LIBERO、RLBench多视角数据，真实用SO-101三任务、每任务100条演示；仿真M=4、真实M=3；4×H200、batch 64、224×224，λP=0.03、λcv=0.01、λpose=0.01。监督含动作、跨视角图像重建和离散位姿分类。动作损失具体形式、DA3细节及代码可用性摘录未覆盖。\n\n4) 实验与定量结果：指标为成功率。表1可核对LIBERO：VM-VLA原视角84.6、新视角平均77.3；OpenVLA为76.5、1.3。表2 RLBench：VM-VLA为62.4、42.7；OpenVLA为45.4、13.0。表3真实：VM-VLA为86.7、77.8；OpenVLA为66.7、0.0。表4消融：单目基线78.7、13.2，全模型84.6、77.3。基线还包括SpatialVLA、π0.5†、CogAct、MoLeVLA等。\n\n5) 优势、局限与复现：作者声称优势为训练期多视角监督、推理保持单RGB且提升未见视角鲁棒性；消融支持三模块均贡献。局限方面正文未系统披露失败模式与额外计算成本；方法依赖训练期同步多视角及位姿，真实实验仅三任务。复现需4×H200、指定骨干（LIBERO/真实VLA-Adapter，RLBench OpenVLA）、上述超参及多视角数据；完整动作损失和实现细节摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -291,12 +250,19 @@
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "amani-td/World-models",
+          "url": "https://github.com/amani-td/World-models",
+          "description": null,
+          "stars": 1,
+          "updated_at": "2026-11-12T14:04:22Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09464",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis": "仅依据摘要与正文摘录分析：\n\n1）研究问题与任务：从RGB-D交互和仅含不透明技能ID的数据中，学习一阶STRIPS世界模型，用于多技能机器人操作的长程规划与对象数泛化；不提供真值对象掩码、位姿或技能—对象绑定。任务设定为Level 2离散视觉运动技能到Level 5一阶符号模型的转换。\n\n2）方法模块与信息流：对象发现从RGB-D学习背景/对象区域并生成掩码；离散对象编码用FSQ将每个对象编码为动态码与不变码；动态分支用前向模型、逆技能预测和EMA教师学习变化，不变分支用VICReg与帧内间隔损失保持对象一致性；最后用CP-SAT从离散对象转移中学习谓词表、目标绑定谓词和提升STRIPS算子，并以BFS在起止图像间规划。关键机制是分离“变化/不变”属性、学习技能影响对象条件、共享技能模式。\n\n3）训练数据、监督与损失：正文披露160个3物体训练回合、4592次转移（约1.5%未过滤物理失败），20回合/536转移留出评估。监督信号为RGB-D转移与技能ID；损失包括L_dyn、L_idm、L_vic、L_sep及FSQ commitment惩罚；具体公式、权重和超参未披露/摘录未覆盖。\n\n4）实验与结果：MuJoCo UR16e、固定顶置RGB-D、34技能、YCB物体；66个未见4–6物体任务、三随机种子（198实例）。指标为有效计划、开环执行成功率、下一状态精确率等。可核对：Full BFS有效计划196/198（99.0%），开环成功173/198（87.4%）；Greedy 30/198、Monotonic 124/198；6物体最难布局44/48（91.7%）；全部160回合下转移精确率96.7%。基线为同一学习模型上的受限搜索，未披露外部学习基线或真实机器人实验。\n\n5）优势、局限与复现：作者声称无需对象/绑定监督即可零样本泛化到更多物体并处理非单调重排；证据为上述仿真数字。局限包括初步实验、仅仿真、假设每技能至多改一个对象、训练假设每类物体每场景至多一次、2例因编码失败、23例为低层执行失败；缺少与外部方法比较。复现需MuJoCo、UR16e数字孪生、RGB-D、DINOv2、FSQ、VICReg、CP-SAT及约160回合数据；代码、超参和算力未披露。",
+      "technical_analysis_status": "ok",
+      "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
     {
       "arxiv_id": "2607.22530",
@@ -459,7 +425,7 @@
       ],
       "affiliations_from_arxiv_metadata": [],
       "published": "2026-12-06T11:28:01Z",
-      "updated": "2026-12-06T11:28:01Z",
+      "updated": "2026-12-08T08:22:49Z",
       "categories": [
         "cs.RO",
         "cs.CV"
@@ -471,18 +437,25 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
-          "name": "FATEAXS/DEWM",
-          "url": "https://github.com/FATEAXS/DEWM",
-          "description": null,
-          "stars": 0,
-          "updated_at": "2026-12-05T08:51:16Z"
-        },
-        {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "doublepoints/cv-arxiv-daily",
+          "url": "https://github.com/doublepoints/cv-arxiv-daily",
+          "description": "🎓Automatically Update CV Papers Daily using Github Actions (Update Every 12th hours)",
+          "stars": 0,
+          "updated_at": "2026-11-12T13:09:11Z"
+        },
+        {
+          "name": "FATEAXS/DEWM",
+          "url": "https://github.com/FATEAXS/DEWM",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-12-05T08:51:16Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09639",
@@ -509,7 +482,19 @@
       "html_url": "https://arxiv.org/html/2612.09437",
       "relevance_score": 14,
       "huggingface_signal": null,
-      "github_repositories": []
+      "github_repositories": [
+        {
+          "name": "amani-td/World-models",
+          "url": "https://github.com/amani-td/World-models",
+          "description": null,
+          "stars": 1,
+          "updated_at": "2026-11-12T14:04:22Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.09437",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
+      "reading_scope": "HTML full text fetched; model analysis cap reached"
     },
     {
       "arxiv_id": "2612.09386",
@@ -537,7 +522,15 @@
       "html_url": "https://arxiv.org/html/2612.09386",
       "relevance_score": 14,
       "huggingface_signal": null,
-      "github_repositories": []
+      "github_repositories": [
+        {
+          "name": "RealMaker001/Jun-paper-tracker",
+          "url": "https://github.com/RealMaker001/Jun-paper-tracker",
+          "description": "Daily arXiv paper tracker: 3DGS, Visual Localization, SLAM, Keypoint Detection, Target Tracking",
+          "stars": 0,
+          "updated_at": "2026-11-14T12:20:17Z"
+        }
+      ]
     },
     {
       "arxiv_id": "2611.32786",
@@ -736,7 +729,16 @@
       "arxiv_url": "https://arxiv.org/abs/2612.10824",
       "html_url": "https://arxiv.org/html/2612.10824",
       "relevance_score": 13,
-      "huggingface_signal": null
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "RealMaker001/Jun-paper-tracker",
+          "url": "https://github.com/RealMaker001/Jun-paper-tracker",
+          "description": "Daily arXiv paper tracker: 3DGS, Visual Localization, SLAM, Keypoint Detection, Target Tracking",
+          "stars": 0,
+          "updated_at": "2026-11-14T12:20:17Z"
+        }
+      ]
     },
     {
       "arxiv_id": "2608.13489",
@@ -765,6 +767,32 @@
       "arxiv_url": "https://arxiv.org/abs/2608.13489",
       "html_url": "https://arxiv.org/html/2608.13489",
       "relevance_score": 13,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "abstract": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VAGA-Bench and downstream robot learning tasks demonstrate improved temporal annotation quality and effective supervision for high-level policies, VLA models, and world models. The project page of this work is available at https://hu-zijing.github.io/VAGA/",
+      "authors": [
+        "Zijing Hu",
+        "Fengda Zhang",
+        "Kesen Zhao",
+        "Jiachun Pan",
+        "Mingze Zhou",
+        "Weijia Wu",
+        "Kun Kuang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-08T18:02:58Z",
+      "updated": "2026-12-08T18:02:58Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.13611",
+      "html_url": "https://arxiv.org/html/2612.13611",
+      "relevance_score": 12,
       "huggingface_signal": null
     },
     {
