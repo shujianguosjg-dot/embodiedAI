@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-10",
-  "generated_at_local": "2026-12-10T22:48:34.498705+08:00",
+  "report_date_local": "2026-12-11",
+  "generated_at_local": "2026-12-11T23:39:37.027512+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -15,15 +15,15 @@
     "github_repository_search": "searched for top 15 candidates (or fewer)",
     "html_full_text_ids": [
       "2612.09895",
-      "2612.03667",
       "2612.13192",
       "2612.10381",
       "2612.09464",
       "2607.22530",
       "2612.07222",
       "2610.12440",
-      "2612.09386",
-      "2512.25073"
+      "2609.10506",
+      "2606.09499",
+      "2612.09386"
     ],
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
@@ -44,9 +44,9 @@
     ]
   },
   "counts": {
-    "arxiv_records_after_window_filter": 2723,
-    "relevant_candidates": 743,
-    "candidates_updated_in_last_72h": 282
+    "arxiv_records_after_window_filter": 2729,
+    "relevant_candidates": 750,
+    "candidates_updated_in_last_72h": 266
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -92,49 +92,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09895",
-      "technical_analysis": "1) 研究问题与任务设定：作者针对单目自中心人类视频训练的策略在单静态相机部署时易受手臂自遮挡和深度歧义影响，而多外部相机记录又牺牲便携性；目标是无需机器人演示数据，从单视角人类演示实现多视角机器人零样本迁移。任务为三个桌面操作：柠檬拾放、积木入碗、积木堆叠。\n\n2) 方法模块与信息流：正文给出四阶段：共享桌面标记帧捕获；代理构建MuJoCo场景进行轻量重放；双视角策略后训练；零样本部署。关键机制包括将手—物轨迹与10D夹爪动作锚定于标记帧M；手部/前臂修复并投影虚拟夹爪；用校准侧视相机渲染同步侧视图；以交互中心Token（ICT）和每视角目标注意力构造双视角流匹配策略；部署时将M中动作变换至机器人基座并交给IK。\n\n3) 训练数据、监督信号与损失：正文明确每任务使用50个人类单视角演示，配对真实自中心帧与模拟侧视RGB，共享动作标签和H步动作块；不使用机器人数据（gripper-only）。损失为流匹配损失，含位置、6D旋转、夹爪开口三项，且称含稠密辅助目标；辅助目标细节摘录未覆盖。混合本体共训练为可选设置。\n\n4) 实验与结果：仿真使用四个机械臂、三任务、四条件，每任务/机器人/条件100次闭环；指标为成功率。可核对结果：重遮挡下均值76.6%对单视角8.1%（+68.5pp）；无遮挡Fixed为89.5%对80.6%，Small为86.7%对58.3%。真实xArm与ARX R5每方法480次试验：总体76.7%（368/480），单视角45.8%，HumanEgo 17.3%；物理遮挡下70.8%对14.2%（+56.7pp）。这些为作者报告数字，正文未给误差统计与显著性检验。\n\n5) 优势、局限与复现资源：优势为无机器人数据、轻量仿真补视角、跨本体零样本及遮挡鲁棒。局限由作者指出：依赖桌面标记、标记遮挡风险、显式相机外参校准及静态侧相机。复现需代码链接、MuJoCo、每任务50个人类RGB-D演示、标定相机内外参、标记到基座变换、机械臂掩码和IK；训练算力与具体硬件参数摘录未披露。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
-    },
-    {
-      "arxiv_id": "2612.03667",
-      "title": "WARM-T: A Whole Arm Teleoperation Framework for Dexterous Manipulation and Robot Learning",
-      "abstract": "Teleoperation of robot arms is the backbone of dataset collection for imitation learning methods. Existing human-to-robot teleoperation solutions typically rely on mapping the human hand pose to the robot end-effector, rendering them ineffective for whole-arm teleoperation of redundant robot arms where null-space control is necessary for task execution. In this work, we propose WARM-T, a Whole-ARM Teleoperation framework that enables the intuitive control of the full robot arm articulation. Our method bridges the morphological difference between the human and robot arms by leveraging virtual model control, enabling the operation of different robot arms using a single algorithm. We demonstrate tasks where null-space control is crucial for success and highlight how the compliance and low-latency properties inherent to our approach enhance task performance. Finally, we show that the collected data can be used to train robotic policies for autonomous manipulation. All software is open-sourced and can be found at https://cam-cambridge.github.io/warm-t-website",
-      "authors": [
-        "Liyou Zhou",
-        "Omar Faris",
-        "Sebastian Pattinson",
-        "Fulvio Forni"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-02T11:42:53Z",
-      "updated": "2026-12-02T11:42:53Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.03667",
-      "html_url": "https://arxiv.org/html/2612.03667",
-      "relevance_score": 16,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "BaiShuanghao/my_arXiv_daily",
-          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
-          "description": null,
-          "stars": 225,
-          "updated_at": "2026-12-04T12:41:25Z"
-        },
-        {
-          "name": "DoHeyYeah/arXiV-favor",
-          "url": "https://github.com/DoHeyYeah/arXiV-favor",
-          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
-          "stars": 1,
-          "updated_at": "2026-11-12T01:27:28Z"
-        }
-      ],
-      "full_text_source_url": "https://ar5iv.labs.arxiv.org/html/2612.03667",
-      "technical_analysis": "1) **研究问题与任务设定**：面向冗余机械臂的“全臂”遥操作与示教数据采集。作者指出，现有从人到机器人的遥操作多将人手姿态映射到末端执行器，难以支持任务执行中需要零空间控制的冗余臂全关节操作。任务设定是直观控制整条机械臂，并以单一算法适配不同机械臂，同时用采集数据训练自主操作策略。\n\n2) **方法模块、信息流与关键机制**：作者声称 WARM-T 通过**虚拟模型控制**弥合人臂与机械臂的形态差异，从而控制全臂关节，并称其具有顺应性和低延迟。摘要仅给出这一高层机制；人手输入如何采集、如何映射到虚拟模型/关节力矩、控制回路与信息流细节，**摘录未覆盖**。\n\n3) **训练数据、监督信号与损失**：仅称收集的数据可用于训练机器人策略；具体数据集规模、监督信号、策略类型与损失函数**未披露/摘录未覆盖**。\n\n4) **实验数据集、指标、基线与定量结果**：作者称展示了零空间控制关键的任务，并称顺应性和低延迟改善任务表现；但摘要与摘录**未给出数据集、评价指标、基线及任何定量数字**，不能据此核验性能优势。\n\n5) **优势、局限与复现资源**：作者声称的优势是全臂控制、跨机器人单一算法、开源及可支持策略学习。局限是当前摘录缺乏方法细节和定量实验证据，实际泛化与性能无法核对。可核对资源包括开源软件链接、8页/10图/3表；硬件、数据与训练配置未披露。",
+      "technical_analysis": "1) **研究问题与任务设定**：仅用单相机第一人称人类演示，学习可在固定前视+侧视相机上零样本部署的多视角机器人操作策略，缓解单视角自遮挡与深度模糊，且不采集机器人数据。\n\n2) **方法与信息流**：①共享桌面标记帧M采集：头戴RGB-D，手部追踪反投影至M，物体/目标位姿随抓取刚性传播，捏合重定向为10D夹爪命令；LaMa修补手臂并投影虚拟夹爪。②多模态编码代理以几何基元构建标记对齐MuJoCo场景，运动学回放轨迹，由校准侧相机渲染同步侧视，与真实ego帧按同一步共享动作标签配对。③策略采用标记锚定ICT（每实体20维），各视角将3D目标投影为高斯注意力偏置；双视角流匹配由单视角策略初始化，共享视觉骨干，Transformer解码器预测速度；损失为位置、6D旋转、开合加权速度误差（式5），另称有辅助目标但细节未披露。④部署冻结权重，经M到机器人基座变换后由IK执行；跨本体仅改变换、臂掩码与IK。\n\n3) **数据与监督**：每任务50个人类演示；配对真实ego与仿真侧视RGB，共享动作块；无机器人数据；仿真侧加光度抖动，ego加cutout与视角dropout。\n\n4) **实验与结果**：三任务（柠檬放置、积木入碗、积木堆叠）；仿真四臂（xArm7、Franka、UR5e、ARX R5），每任务/臂/条件100次闭环；真实xArm、ARX R5，每任务/臂/条件40次，每方法480次；指标为成功率；基线Single-View Marker、HumanEgo。仿真重遮挡76.6% vs 8.1%（+68.5pp），无遮挡89.5% vs 80.6%；真实总76.7%（368/480）vs 45.8%、17.3%，物理遮挡70.8% vs 14.2%（+56.7pp）。以上为作者报告，数字可在摘录中核对。\n\n5) **优势、局限与复现**：优势为无机器人数据、轻量回放、跨本体零样本与遮挡鲁棒。局限为依赖桌面标记及相机标定/侧视外参、几何基元场景较粗；失败分析、算力与训练时长摘录未覆盖。复现需头戴RGB-D、标定双相机、MuJoCo、LaMa、手部追踪与IK；代码已提供，GPU与训练成本未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -189,7 +147,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.13192",
-      "technical_analysis": "**1）问题与任务设定**：作者针对机器人操作中“当前视野无法说明过去事件”的问题（如不透明箱内计数、遮挡目标追踪、区分机器人/人类移动），提出GraphGit。任务是在部分可观测下利用历史变化规划下一步，并检查子目标是否完成。摘要与引言明确将此设定为记忆依赖的操作任务。\n\n**2）方法模块与信息流**：场景以版本化4D场景图存储；每次变化为原子、带类型的commit，并标注robot或env作者。世界模型读取任务、图及commit历史，预测下一所需diff及时间跨度；随后由确定性词典和相机投影生成带图像位置的文本子目标，交给π0.5/GroundSG执行。执行后的新commit与预测事实做精确集合比较，达到则记DONE；作者称无需单独训练验证器。此为正文可核对的方法描述。\n\n**3）训练数据、监督与损失**：正文称世界模型在15,718个决策点上训练3轮，采用LLaDA 8B、LoRA（rank 32、scaling 64），仅对答案token计算式(4)的掩码扩散损失；标签为下一净变化事实集及horizon。真实机器人用遥操作演示对π0.5做LoRA微调10k步。演示数据的具体来源/规模摘录未覆盖。\n\n**4）实验与结果**：仿真用RoboMME七个非视频任务，每任务150次运行；指标为闭环成功率。表I显示GraphGit均值66.5%，对比无记忆π0.5 23.0%、MemER 51.3%、同执行器oracle子目标80.5%；全历史提示64.7%对快照33.0%。真实Piper X：BinFill 17/20对8/20（p=0.035），ButtonUnmask 17/18对6/18（p=0.001），UndoMine 11/12对5/12（p=0.031）。这些是正文表格/结果段直接给出的数字。\n\n**5）优势、局限与复现资源**：作者声称优势是历史可查询、预测可精确检查、无需学习验证器并能定位执行停滞。局限：仿真结果使用模拟器特权图更新；尚不能从演示视频建图，仅评估七个非视频任务；学习式RGB-D分割前端使验证成功率降4.9点，主要因身份切换。复现需LLaDA 8B+LoRA、冻结GroundSG/π0.5执行器；正文给出单H100上指令变体训练1.7小时、推理0.35–0.55秒/决策，以及Piper X、D435i标定4.3mm等资源信息。",
+      "technical_analysis": "1) 研究问题与任务设定：作者针对VLA仅依赖当前观测、无法处理遮挡后计数/永久性/人机动作归因的问题，提出以场景变化历史驱动操作；在RoboMME七个非视频任务和Piper X真实三任务（BinFill、ButtonUnmask、UndoMine）闭环评估。每16个控制步决策一次。\n\n2) 方法：GraphGit维护版本化4D场景图：节点含持久ID、类别、属性、高斯位置与状态，边为on/in/near/held_by并带有效区间；变化以append-only、原子、带robot/env作者的typed diff提交。历史序列化后输入任务条件世界模型（LLaDA 8B+LoRA）预测下一所需diff及horizon；确定性词典与相机投影生成带图像位置的子目标给π0.5/GroundSG执行；执行后新提交与预测做精确集合比较，满足则记DONE，无需单独学习验证器。\n\n3) 训练：监督标签为演示分段中最早未完成净变化及horizon；在15,718决策点训练3轮、lr1e-4，LoRA rank32/scaling64、83.9M参数，损失为仅answer token的masked-diffusion负对数似然（式4）；具体演示数据来源摘录未完整披露。真实执行器用遥操作演示LoRA微调π0.5 10k步。\n\n4) 实验：RoboMME七任务每任务150次（episodes0–49×种子7/13/42），指标闭环成功率；GraphGit均值66.5%（CI63.7–69.5），无记忆π0.5 23.0%，MemER51.3%，oracle子目标80.5%；历史提示64.7% vs快照33.0%。真实BinFill 17/20 vs8/20、ButtonUnmask17/18 vs6/18、UndoMine11/12 vs5/12（p=0.035/0.001/0.031）。以上为正文表格/结果可直接核对。\n\n5) 优势、局限与复现：优势是记忆、预测、检查共用typed facts，历史优于快照且提交日志可定位停滞（正文报告停滞占失败29.2%）。局限：仿真图更新来自特权模拟器状态；尚未摄入演示视频，仅评七个非视频任务；学习式RGB-D分割前端使验证成功率降4.9点，受身份切换制约。复现资源：LLaDA 8B+LoRA、单H100（指令变体1.7h）、推理0.35–0.55s/决策、Piper X+D435i（4.3mm RMS）与腕部鱼眼；代码与完整超参摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -227,7 +185,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.10381",
-      "technical_analysis": "1）研究问题：单目VLA仅用单RGB推理，但固定视角示范易使策略依赖视角外观线索，相机位姿变化会显著降低操作成功率；目标是在保持单目推理接口下提升原视角与未见视角的鲁棒性（作者声称）。\n\n2）方法：训练时使用同步多视图（主视图+辅助视图，已知相对位姿）；用DA3重建点云并渲染虚拟视角，按p=0.3采样合成新视图或观测视图作为输入；VLM视觉token经跨视角重建头（U-Net+AdaLN，以目标相对位姿嵌入为条件）预测目标视图；三线性头预测相对主视图的半径/方位/仰角方向类别，形成位姿条件注入动作解码器；测试移除增强与重建，仅单图。\n\n3）训练数据/监督/损失：模拟LIBERO、RLBench及真实SO-101三任务（每任务100示范）；模拟M=4、真实M=3。总损失=动作损失L_action+λcv跨视角L1+LPIPS+λpose三轴CE；λP=0.03、λcv=0.01、λpose=0.01。L_action具体形式及模拟数据规模摘录未覆盖。\n\n4）实验：指标为成功率；LIBERO基线OpenVLA/SpatialVLA/π0.5，VM-VLA原视角84.6±0.8、新视角均值77.3±0.6（表1）；RLBench基线OpenVLA/CogAct/MoLeVLA，VM-VLA为62.4/42.7（表2）；真实基线OpenVLA/π0.5，VM-VLA为86.7/77.8（表3）；极端新视角LIBERO-Goal为93.4/81.0（表5）。上述数字可由正文表格核对。\n\n5）优势/局限/资源：作者称保留单相机低成本并提升未见视角，证据为上述跨模拟/真实提升。局限：训练需多视图及已知相对位姿、DA3生成新视图；真实仅三任务；测试时无位姿（正文明确），但计算开销与失败模式未披露。复现需4×H200、batch64、224×224，VLA-Adapter（LIBERO/真实）与OpenVLA（RLBench），p=0.3、M=4/3及上述λ，并需多视图数据和DA3。",
+      "technical_analysis": "1) **研究问题与任务设定**：作者指出单目VLA推理仅需单张RGB，但固定视角示范会使策略依赖视角特异外观，相机位姿变化即显著掉点。任务为语言条件机器人操作，要求在训练利用多视角信息、测试仍单图输入，并评估原视角与未见视角鲁棒性。\n\n2) **方法模块与信息流**：训练时有多视角集合，主视角加辅助视角；用预训练3D基础模型DA3重建点云并渲染虚拟新视角，以概率p=0.3选合成视角、否则均匀选观测视角作为输入。VLM输出视觉token后，跨视角重建头（U-Net+AdaLN）以相对位姿嵌入为条件预测目标视角，损失为L1+LPIPS。另将相对主视角的半径、方位、仰角离散为三方向类别，经三个线性头做交叉熵，并投影为条件向量注入动作解码器。总损失为动作损失加两项辅助损失；动作损失具体形式摘录未展开。推理移除重建头与增强，保留单图接口。\n\n3) **训练数据、监督与损失**：仿真用LIBERO、RLBench，真实用SO-101与D435i、三任务；仿真M=4、真实M=3，真实每任务100条示范。监督含动作、跨视角重建、位姿分类；超参λP=0.03、λcv=0.01、λpose=0.01，p=0.3，batch=64，输入224×224。\n\n4) **实验与定量**：指标为成功率。LIBERO四套平均：VM-VLA原视角84.6、新视角均值77.3；OpenVLA为76.5/1.3，SpatialVLA为78.1/3.4。RLBench十任务：VM-VLA为62.4/42.7，MoLeVLA训练多视角后为58.0/18.7。真实三任务：VM-VLA为86.7/77.8，π0.5多视角微调后为70.0/25.6。消融中全模型较基线78.7/13.2提升至84.6/77.3。极端新视角表5：VM-VLA为93.4/81.0。\n\n5) **优势、局限与复现资源**：作者声称并可由表核对的优势是单目推理下显著提升新视角鲁棒性，消融支持三模块；局限包括连续位姿仅粗离散建模、依赖训练多视角/位姿及预训练3D模型，真实仅三任务。复现需4张H200、指定超参；LIBERO/真实用VLA-Adapter，RLBench用OpenVLA；代码与数据许可摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -267,7 +225,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09464",
-      "technical_analysis": "1) **研究问题与任务设定**：从RGB-D交互数据及仅含不透明技能ID的转移中，学习一阶STRIPS世界模型，用于多技能长程操作；不提供真值物体掩码、位姿或技能—物体绑定。任务设定把Level 2离散技能转移到Level 5一阶符号规划。\n\n2) **方法模块与信息流**：三阶段：物体发现从固定相机RGB-D学习背景/物体像素，并用颜色、深度、DINOv2特征聚成掩码；离散编码用FSQ把每个掩码编码为动态码和不变码，动态分支由前向集合动力学、逆技能预测及EMA教师训练，不变分支用VICReg和帧内间隔损失；最后用CP-SAT从离散物体转移学习谓词、技能目标绑定谓词和提升STRIPS算子，并以BFS在起止图像间规划。信息流为RGB-D→掩码→离散码→符号状态→CP-SAT模型→BFS计划。\n\n3) **数据、监督与损失**：MuJoCo UR16e、固定RGB-D、34个不透明技能；160个3物体episode、4592转移，约1.5%未过滤失败；20 episode/536转移留出。监督仅为RGB-D转移和技能ID。损失含L_dyn、L_idm、L_vic、L_sep及FSQ承诺惩罚；CP-SAT采用观测适用、后继一致、未执行技能不适用三类软约束。权重与超参摘录未披露。\n\n4) **实验与结果**：66个未见4–6物体任务、五类布局、三随机种子（198实例）；指标为有效计划与开环执行成功率；基线为Greedy和Monotonic BFS限制搜索，并比较最短oracle计划长度。全BFS有效计划196/198（99.0%），开环成功173/198（87.4%）；6物体44/48（91.7%）；23次物理失败归因低层执行。160 episode下精确转移准确率96.7%；40 episode重训达94.0%和96.5%。\n\n5) **优势、局限与复现**：优势为无需真值掩码/位姿/绑定，组合抓取与非抓取技能并处理非单调重排；作者声称初步证据支持零样本增物体泛化。局限为仅MuJoCo初步实验、固定相机、每技能至多改一物体、每类物体每场景至多一个的训练假设；2个失败源于编码不一致。复现代码、超参、硬件和训练时长未披露；需MuJoCo UR16e、RGB-D、34技能及交互数据。",
+      "technical_analysis": "1) **研究问题与任务设定**：在离散视觉运动技能（Level 2）与RGB-D观测下，仅用不透明技能ID及 \\((o_t,a_t,o_{t+1})\\) 学习一阶STRIPS世界模型（Level 5）：对象发现、对象谓词、提升算子及技能目标绑定；假设每个技能至多影响一个对象，无真值mask、位姿或技能—对象绑定。规划输入为起止图像，输出技能序列。\n\n2) **方法模块与信息流**：三阶段。对象发现从固定相机学习背景/对象像素，并按颜色、深度和DINOv2特征生成mask；离散编码用共享CNN+FSQ，将对象分为动态码与不变码。动态分支由前向集合动力学 \\(\\mathcal L_{dyn}\\)、EMA教师集合匹配、逆技能预测 \\(\\mathcal L_{idm}\\) 和commitment训练；不变分支用VICReg \\(\\mathcal L_{vic}\\) 与同帧margin \\(\\mathcal L_{sep}\\)。冻结编码器得离散对象转移 \\(\\mathcal D_Z\\)。CP-SAT以观测适用、后继一致、未执行技能不可用为软约束，先学谓词表与各技能算子，再冻结谓词、合并等价状态以拟合共享提升schema及目标谓词；测试用BFS。\n\n3) **数据、监督与损失**：MuJoCo UR16e数字孪生、固定overhead RGB-D（含深度噪声）、34个抓取/非抓取技能、YCB物体；160个3物体训练episodes、4592 transitions（约1.5%未过滤物理失败），20 episodes/536 transitions留出评估下一状态。监督为RGB-D转移和不透明技能ID；损失项如上，具体权重、网络及训练超参摘录未披露。\n\n4) **实验与结果**：66个未见4–6物体任务、五类，三seed共198任务。指标为有效计划、开环执行成功率、精确下一状态准确率等。Full BFS有效计划196/198（99.0%），开环执行173/198（87.4%）；最难6物体44/48（91.7%）。Greedy与Monotonic为同模型受限搜索基线，分别30/198、124/198；Pocket Trap中Full 72/72、Monotonic 0/72；Affordance Swap有效70/72、执行58/72。142/142个Affordance/Pocket计划达最短oracle长度4–6步，中位搜索<9ms。全数据下一状态准确率96.7%；40 episodes为94.0%和96.5%；CP-SAT单独在固定编码器、20 episodes下达98.0%有效计划。\n\n5) **优势、局限与复现**：作者声称无需mask/位姿/绑定即可学习一阶模型，并零样本泛化到更多物体及非单调任务；可核对证据为上述结果。局限：仅初步MuJoCo；依赖每技能至多改一物体、训练时每类物体每场景至多一次、固定相机；2个失败归因编码器不变码不一致，23次执行失败归因低层抓取/推动错误。真实机器人、计算资源、代码数据和超参未披露。复现至少需MuJoCo UR16e+RGB-D、34技能、YCB场景及160训练episodes；具体实现资源摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -307,9 +265,9 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2607.22530",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis": "1）研究问题：接触丰富操作中触觉信息相机难观测，真实视触动作数据昂贵且有限。作者设定动作条件视触世界模型：给定初始主视/腕视/触觉观察与H步动作，预测时序对齐的未来视觉和触觉，并用于生成rollout、增强下游触觉策略及策略评估。  \n2）方法：三流分别经VAE编码为latent，接入动作条件DiT；流身份嵌入经AdaLN注入，块内先流内自注意力，再做显式跨视角注意力；动作条件复制到各流。两阶段训练：公开真实+任务对齐仿真预训练，真实专家与策略rollout微调；自回归生成，筛选成功且视觉触觉合理的dream data并入专家数据训练策略。  \n3）数据/监督/损失：预训练>16K公开真实轨迹+>5K仿真轨迹，约2:1，13帧/15Hz，30K步，batch 256，lr 3e-5；微调batch 128、lr 1e-5、7K步。损失为未来有效流latent去噪MSE，条件含当前观察、动作、流身份与视图掩码；策略训练监督细节摘录未覆盖。  \n4）实验：四任务（充电器插接、黄瓜削皮、U块插入、长方体插入），每策略50次；基线ACT+触觉、视觉-only π0.5、触觉π0.5。作者报告触觉π0.5平均成功率43.0%→67.5%→79.5%，ACT+触觉17.0%→47.0%；留出片段用PSNR/SSIM/LPIPS；想象评估与真实成功率r=0.863、ρ=0.790、MAE=12.33点，但平均低估9.0点。  \n5）优势：作者称首个视触动作世界模型框架；可核对证据显示生成rollout提升成功率，跨视角注意力降低LPIPS。局限：作者承认评估仅支持相对排序，非精确校准；仿真差距、任务与硬件范围有限。复现需Franka Panda+Robotiq 2F-85、Xense触觉、D435/ZED Mini、Isaac Sim/Xense渲染、FACTR及上述数据；算力仅致谢HPC/Fcloud，未量化。",
+      "technical_analysis_status": "ok",
+      "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
     {
       "arxiv_id": "2612.07222",
@@ -344,6 +302,13 @@
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "StridingAI/STIER",
+          "url": "https://github.com/StridingAI/STIER",
+          "description": "Metric 3D hand reconstruction from calibrated egocentric stereo video.",
+          "stars": 1,
+          "updated_at": "2026-12-11T06:51:10Z"
         },
         {
           "name": "DoHeyYeah/arXiV-favor",
@@ -417,6 +382,77 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2610.12440",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
+      "reading_scope": "HTML full text fetched; model analysis cap reached"
+    },
+    {
+      "arxiv_id": "2609.10506",
+      "title": "DUET-DINO: Simultaneous Cross-View World Modeling for Latent Planning in Robot Manipulation",
+      "abstract": "Action-conditioned latent world models predict future visual representations, enabling zero-shot goal-conditioned robot planning and control. However, they struggle to capture dynamics induced by fine-grained spatial and rotational actions, thereby limiting reliable full 7-DoF end-effector control. We introduce DUET-DINO, a simultaneous cross-view latent world model that jointly learns action-conditioned side- and wrist-view dynamics through cross-view conditioning, enabling efficient full action space latent planning. We train DUET-DINO from scratch on DROID and RoboArena datasets. Across spatially diverse, orientation-intensive reach, grasp, and lift tasks in simulation and on hardware, DUET-DINO consistently outperforms single-view and independent dual-view baselines. It also generalizes robustly under visual distribution shifts. We further show that while V-JEPA 2 wrist-view predictions are noisy for fine-grained actions, DINOv3 predictions better capture action-conditioned scene changes along with its side-view, leading to stronger downstream planning. The code and model checkpoints are open-sourced on our project page: https://utn-air.github.io/DUET-DINO",
+      "authors": [
+        "Nisarga Nilavadi",
+        "Ralf Römer",
+        "Moritz Reuss",
+        "Michael Krawez",
+        "Tobias Jülg",
+        "Angela P. Schoellig",
+        "Rudolf Lioutikov",
+        "Wolfram Burgard"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-09-09T17:41:38Z",
+      "updated": "2026-12-10T17:45:05Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2609.10506",
+      "html_url": "https://arxiv.org/html/2609.10506",
+      "relevance_score": 14,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "InsomaniacElf/sg-tamil-tts-resources-",
+          "url": "https://github.com/InsomaniacElf/sg-tamil-tts-resources-",
+          "description": "A curated, searchable list of datasets, models, research papers, and tools for building Text‑to‑Speech systems for Singapore Tamil and related low‑resource varieties.",
+          "stars": 1,
+          "updated_at": "2026-10-09T05:52:30Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2609.10506",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
+      "reading_scope": "HTML full text fetched; model analysis cap reached"
+    },
+    {
+      "arxiv_id": "2606.09499",
+      "title": "Targeting World Models to Compromise Robot Learning Pipelines",
+      "abstract": "World models have recently seen a rapid growth in both their popularity and capability as more data efficient tools for generating robot training data or simulating real world environments, with many works proposing their integration into the robot learning pipeline. While highly practical, in this work we demonstrate that world models introduce a uniquely stealthy and effective data poisoning entry point into the robot learning supply chain that can result in the deployment of unsafe or otherwise compromised robotic policies despite training on seemingly safe ground truth training data. In contrast to traditional data poisoning techniques which directly implant dangerous trajectories into sold or uploaded datasets, our novel attack methods inject malicious prompts or compromising transition dynamics into visibly safe teleoperated datasets which are only activated once fed through a world model as input. This can result in the generation of synthetic, dangerous robot training trajectories and subsequently unsafe or compromised robot policies. We demonstrate the effectiveness of our attacks against both state of the art action conditioned and text conditioned world models, showing a full end-to-end backdoor on a downstream DRL policy and a proof-of-concept for the VLA setting. Overall these findings necessitate research into more secure world models and reevaluating their position within the robot learning supply chain.",
+      "authors": [
+        "Ethan Rathbun",
+        "Ahmed Agha",
+        "Saaduddin Mahmud",
+        "Christopher Amato",
+        "Alina Oprea",
+        "Eugene Bagdasarian"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-06-08T13:50:31Z",
+      "updated": "2026-12-09T17:12:12Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2606.09499",
+      "html_url": "https://arxiv.org/html/2606.09499",
+      "relevance_score": 14,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2606.09499",
       "technical_analysis": null,
       "technical_analysis_status": "skipped: daily analysis cap reached (5)",
       "reading_scope": "HTML full text fetched; model analysis cap reached"
@@ -499,11 +535,7 @@
           "stars": 0,
           "updated_at": "2026-10-04T00:26:46Z"
         }
-      ],
-      "full_text_source_url": "https://arxiv.org/html/2512.25073",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      ]
     },
     {
       "arxiv_id": "2612.09639",
@@ -545,8 +577,8 @@
           "name": "FATEAXS/DEWM",
           "url": "https://github.com/FATEAXS/DEWM",
           "description": null,
-          "stars": 0,
-          "updated_at": "2026-12-05T08:51:16Z"
+          "stars": 1,
+          "updated_at": "2026-12-11T13:51:04Z"
         }
       ]
     },
@@ -629,94 +661,62 @@
       ]
     },
     {
-      "arxiv_id": "2612.01730",
-      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-      "abstract": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images. This extends style transfer conditioned on intermediate representations to a broader range of scene edits. We train U1 jointly on editing, state-conditioned multi-view scene generation from robot proprioception and scene descriptions, and general image synthesis. This teaches the model robot arm configurations and cross-camera geometry. We then refine editing control with VLM-rewarded GRPO and self-distillation. On a 336-case benchmark scored by Gemini 4 Argon, U1 achieves the highest scores for instruction following (6.75/10) and multi-view consistency (6.54/10) among nine general editors, including Nano Banana 2.1 and GPT-Image-2.5-Sunburst. Co-training XR-1 policies on edited observations without downstream filtering raises out-of-distribution success from 4.4% to 16.3% across 12 simulated generalization tasks in RoboDojo and from 11.1% to 82.2% across five real-robot tasks, with 1-8 hours of demonstrations per real-robot task. The augmented policies also follow instructions more reliably under visual shifts, selecting target objects while ignoring distractors. Code and checkpoints are available at https://robotics.xiaomi.com/xiaomi-robotics-u1.html.",
+      "arxiv_id": "2612.16123",
+      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+      "abstract": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
       "authors": [
-        "Xinghang Li",
-        "Jiahang Cao",
-        "Jun Guo",
-        "Jingen Qu",
-        "Jiaxi Song",
-        "Hang Lai",
-        "Qiwei Li",
-        "Long Qian",
-        "Yingbo Tang",
-        "Hongyu Yan",
-        "Xiaoshen Han",
-        "Xi Chen",
-        "Kangchen Lv",
-        "Yueze Wang",
-        "Zhengshen Zhang",
-        "Nan Sun",
-        "Jiayi Chen",
-        "Futeng Liu",
-        "Mengzhen Liu",
-        "Wanli Peng",
-        "Yunhong Wang",
-        "Caoyu Xia",
-        "Diyun Xiang",
-        "Hangjun Ye",
-        "Heng Qu",
-        "Huaping Liu",
-        "Tao Kong"
+        "Ruoyu Wang",
+        "Mingyu Ma",
+        "Xintong Liu",
+        "Shengyao Zhou",
+        "Ying Wang",
+        "Rui Qian",
+        "Dawen Tian",
+        "Wenqi Ren"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-01T13:00:30Z",
-      "updated": "2026-12-02T07:42:28Z",
+      "published": "2026-12-10T04:53:33Z",
+      "updated": "2026-12-10T04:53:33Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.01730",
-      "html_url": "https://arxiv.org/html/2612.01730",
-      "relevance_score": 14,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "rayanrsr/RLCV-Papers",
-          "url": "https://github.com/rayanrsr/RLCV-Papers",
-          "description": "A curated list of papers applying Reinforcement Learning to Computer Vision",
-          "stars": 29,
-          "updated_at": "2026-11-07T09:03:10Z"
-        },
-        {
-          "name": "XiaomiRobotics/Xiaomi-Robotics-U1",
-          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-U1",
-          "description": "Controllable Multi-View Generation and Editing for Embodied Intelligence",
-          "stars": 31,
-          "updated_at": "2026-12-08T10:22:44Z"
-        }
-      ]
-    },
-    {
-      "arxiv_id": "2612.10824",
-      "title": "PMVSplat: Pyramidal Multi-View Stereo-Based Generalizable 3D Gaussian Splatting",
-      "abstract": "Generalizable 3D Gaussian splatting (3DGS) methods have demonstrated remarkable performance in novel view synthesis, achieving fast rendering speed and high image quality without requiring per-scene optimization. However, their performance degrades significantly when applied to scenes containing large textureless regions, due to ambiguities arising from similar color distributions. To address this limitation, we propose PMVSplat, a pyramidal multi-view stereo (MVS)-based generalizable 3D Gaussian splatting framework that synthesizes novel views in a coarse-to-fine manner. Specifically, multi-scale cost volumes are constructed to formulate multi-resolution 3DGS representations, which are used to render novel views at different scales. To effectively transfer prior knowledge from coarse to fine scales, an online knowledge distillation strategy is introduced to constrain the feature distribution at finer scales to be consistent with that at coarser scales. Furthermore, to enable scale-invariant feature matching, PMVSplat performs cross-scale feature matching during cost volume construction. Experimental results on six mainstream datasets demonstrate the superior generalization capability of the proposed method across diverse scenes. Code is available at https://github.com/XTU-PR-LAB/PMVSplat.",
-      "authors": [
-        "Shu Chen",
-        "Mengze Jia"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-07T10:53:18Z",
-      "updated": "2026-12-07T10:53:18Z",
-      "categories": [
-        "cs.CV"
-      ],
-      "primary_category": "cs.CV",
-      "arxiv_url": "https://arxiv.org/abs/2612.10824",
-      "html_url": "https://arxiv.org/html/2612.10824",
+      "arxiv_url": "https://arxiv.org/abs/2612.16123",
+      "html_url": "https://arxiv.org/html/2612.16123",
       "relevance_score": 13,
       "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "RealMaker001/Jun-paper-tracker",
-          "url": "https://github.com/RealMaker001/Jun-paper-tracker",
-          "description": "Daily arXiv paper tracker: 3DGS, Visual Localization, SLAM, Keypoint Detection, Target Tracking",
-          "stars": 0,
-          "updated_at": "2026-11-14T12:20:17Z"
-        }
-      ]
+      "github_repositories": []
+    },
+    {
+      "arxiv_id": "2612.15996",
+      "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+      "abstract": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increases visual encoding costs and introduces numerous visual tokens into the large Vision-Language Model (VLM), substantially increasing computation during training and inference. We propose \\textbf{Edge-Expert VLA (EE-VLA)}, an efficient and scalable framework that preserves the host VLA's original vision--language pathway while assigning lightweight visual experts to additional cameras. Each expert extracts a single compact token that directly conditions action generation, reducing visual encoding and action-side costs while bypassing the large VLM. These decoupled experts can operate in parallel with the host VLA's vision--language processing or be deployed near their respective cameras to further reduce central computational load. Across three manipulation benchmarks using GR00T N1.7 and $π_{0.5}$ models, EE-VLA achieves comparable or improved performance over conventional full multi-view processing. On RoboCasa-GR1-Tabletop-Tasks, five-camera EE-VLA achieves 66.3\\% success rate with GR00T N1.7, compared with 66.1\\% for conventional processing and 51.2\\% for the single-camera baseline. With $π_{0.5}$, EE-VLA achieves 59.2\\% versus 45.2\\% for conventional processing. Scaling from one to five cameras increases inference FLOPs by only 25.0\\% with EE-VLA, compared with 214.5\\% conventionally, while also reducing training costs and inference latency. Further analyses reveal how complementary viewpoints improve robustness to camera disruptions and policy learning efficiency, and characterize the contribution of individual views to action prediction. Overall, EE-VLA provides a scalable approach to leveraging multi-view perception in VLA models with substantially reduced computational overhead.",
+      "authors": [
+        "Sohyun An",
+        "Jieyu Lin",
+        "Anxhelo Diko",
+        "Ziyun Li",
+        "Vikas Natesh",
+        "Gianmarco Ottavi",
+        "Ennio Salemi",
+        "Cho-Jui Hsieh",
+        "Yuchen Cui",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Stefano Ambrogio"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-10T02:04:45Z",
+      "updated": "2026-12-10T02:04:45Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "primary_category": "cs.CV",
+      "arxiv_url": "https://arxiv.org/abs/2612.15996",
+      "html_url": "https://arxiv.org/html/2612.15996",
+      "relevance_score": 13,
+      "huggingface_signal": null
     },
     {
       "arxiv_id": "2608.13489",
@@ -817,25 +817,6 @@
       "primary_category": "cs.RO",
       "arxiv_url": "https://arxiv.org/abs/2604.11351",
       "html_url": "https://arxiv.org/html/2604.11351",
-      "relevance_score": 12,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.13773",
-      "title": "Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation",
-      "abstract": "Robots must acquire physical information through contact and use it to regulate subsequent actions. Tactile measurements of geometry, loading, deformation and friction depend on the exploratory motion, transduction mechanism and robot embodiment. This narrative review examines that dependency across active and interactive perception, multimodal representation learning, grasping and dexterous manipulation, foundation models and action-conditioned world models. We formulate tactile inference as a partially observable interaction problem and organize the literature by measurable physical quantities, learning objectives and decision making capabilities. Particular attention is given to the limits of optical tactile interfaces, distributed sensing, and the distinction between semantic transfer and prediction of physical consequences. We identify evaluation requirements for comparing sensing and learning systems under controlled interventions, sensor shifts and real-time control constraints. The resulting framework treats touch as evidence generated through action, rather than as an independent input to a general-purpose model.",
-      "authors": [
-        "Mohsen Kaboli"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-04T08:25:01Z",
-      "updated": "2026-12-04T08:25:01Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.13773",
-      "html_url": "https://arxiv.org/html/2612.13773",
       "relevance_score": 12,
       "huggingface_signal": null
     }
