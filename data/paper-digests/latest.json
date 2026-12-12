@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-11",
-  "generated_at_local": "2026-12-11T23:39:37.027512+08:00",
+  "report_date_local": "2026-12-12",
+  "generated_at_local": "2026-12-12T23:01:58.990542+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -46,7 +46,7 @@
   "counts": {
     "arxiv_records_after_window_filter": 2729,
     "relevant_candidates": 750,
-    "candidates_updated_in_last_72h": 266
+    "candidates_updated_in_last_72h": 160
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -92,7 +92,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09895",
-      "technical_analysis": "1) **研究问题与任务设定**：仅用单相机第一人称人类演示，学习可在固定前视+侧视相机上零样本部署的多视角机器人操作策略，缓解单视角自遮挡与深度模糊，且不采集机器人数据。\n\n2) **方法与信息流**：①共享桌面标记帧M采集：头戴RGB-D，手部追踪反投影至M，物体/目标位姿随抓取刚性传播，捏合重定向为10D夹爪命令；LaMa修补手臂并投影虚拟夹爪。②多模态编码代理以几何基元构建标记对齐MuJoCo场景，运动学回放轨迹，由校准侧相机渲染同步侧视，与真实ego帧按同一步共享动作标签配对。③策略采用标记锚定ICT（每实体20维），各视角将3D目标投影为高斯注意力偏置；双视角流匹配由单视角策略初始化，共享视觉骨干，Transformer解码器预测速度；损失为位置、6D旋转、开合加权速度误差（式5），另称有辅助目标但细节未披露。④部署冻结权重，经M到机器人基座变换后由IK执行；跨本体仅改变换、臂掩码与IK。\n\n3) **数据与监督**：每任务50个人类演示；配对真实ego与仿真侧视RGB，共享动作块；无机器人数据；仿真侧加光度抖动，ego加cutout与视角dropout。\n\n4) **实验与结果**：三任务（柠檬放置、积木入碗、积木堆叠）；仿真四臂（xArm7、Franka、UR5e、ARX R5），每任务/臂/条件100次闭环；真实xArm、ARX R5，每任务/臂/条件40次，每方法480次；指标为成功率；基线Single-View Marker、HumanEgo。仿真重遮挡76.6% vs 8.1%（+68.5pp），无遮挡89.5% vs 80.6%；真实总76.7%（368/480）vs 45.8%、17.3%，物理遮挡70.8% vs 14.2%（+56.7pp）。以上为作者报告，数字可在摘录中核对。\n\n5) **优势、局限与复现**：优势为无机器人数据、轻量回放、跨本体零样本与遮挡鲁棒。局限为依赖桌面标记及相机标定/侧视外参、几何基元场景较粗；失败分析、算力与训练时长摘录未覆盖。复现需头戴RGB-D、标定双相机、MuJoCo、LaMa、手部追踪与IK；代码已提供，GPU与训练成本未披露。",
+      "technical_analysis": "1) 研究问题与任务设定：从单相机自我中心人类视频学习多视图机器人操作策略，解决固定前视相机下手臂自遮挡与深度歧义；目标是在无机器人演示条件下，零样本迁移到固定前、侧相机的多机械臂执行。作者声称“robot-data-free”“zero-shot”，正文实验予以检验。\n\n2) 方法模块与信息流：①共享桌面marker帧捕获：头戴RGB-D，手部追踪反投影至marker帧M，重定向为10D平行夹爪动作（位置、6D旋转、开度），并用LaMa修复手/前臂、投影虚拟夹爪；②轻量仿真回放：多模态编码代理用几何基元建MuJoCo场景，按标定侧视相机渲染同步侧视图，与真实ego帧共享动作标签；③双视图后训练：以Interaction-Centric Tokens（ICT）和每视图目标投影注意力为条件，用flow-matching预测H步动作块；④部署：将M帧动作经marker-to-base变换到机器人基座，经IK执行，仅需改T_M^B、臂mask和IK。关键机制是共享marker帧、统一虚拟夹爪、臂修复、ICT与双视图流匹配。\n\n3) 训练数据、监督信号与损失：每任务50个人类单视图演示；后训练配对真实ego帧与模拟侧视RGB，共享ICT和动作块。损失为flow-matching位置、6D旋转、开度速度误差，并提及密集辅助目标；其权重、训练迭代/算力等摘录未覆盖。预训练单视图marker策略细节未披露。\n\n4) 实验：三任务（Lemon Pick-and-Place、Block Placement in Bowl、Block Stacking）；仿真四本体（xArm7、Franka Panda、UR5e、ARX R5），每任务/机器人/条件100次闭环；物理xArm与ARX R5，每任务/机器人/方法/条件40次，共480次/方法。指标为闭环成功率；基线Single-View Marker、HumanEgo。仿真重遮挡平均76.6% vs 8.1%（+68.5pp）；物理总体76.7%（368/480），遮挡70.8% vs 14.2%（+56.7pp）；HumanEgo总体17.3%、遮挡5.4%。\n\n5) 优势、局限与复现：优势是无需机器人数据、单目人类采集、双视图抗遮挡、跨本体零样本。局限包括依赖桌面marker与相机标定、侧视由粗略几何基元回放、仅三桌面任务；作者将marker-free注册与外参校准依赖列为未来工作。复现需代码（已给出链接）、MuJoCo、头戴RGB-D与marker、标定前/侧相机、xArm/ARX R5及IK；算力资源未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -125,13 +125,6 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
-          "name": "amani-td/World-models",
-          "url": "https://github.com/amani-td/World-models",
-          "description": null,
-          "stars": 1,
-          "updated_at": "2026-11-12T14:04:22Z"
-        },
-        {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
           "description": null,
@@ -144,10 +137,17 @@
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
           "stars": 1,
           "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "amani-td/World-models",
+          "url": "https://github.com/amani-td/World-models",
+          "description": null,
+          "stars": 1,
+          "updated_at": "2026-11-12T14:04:22Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.13192",
-      "technical_analysis": "1) 研究问题与任务设定：作者针对VLA仅依赖当前观测、无法处理遮挡后计数/永久性/人机动作归因的问题，提出以场景变化历史驱动操作；在RoboMME七个非视频任务和Piper X真实三任务（BinFill、ButtonUnmask、UndoMine）闭环评估。每16个控制步决策一次。\n\n2) 方法：GraphGit维护版本化4D场景图：节点含持久ID、类别、属性、高斯位置与状态，边为on/in/near/held_by并带有效区间；变化以append-only、原子、带robot/env作者的typed diff提交。历史序列化后输入任务条件世界模型（LLaDA 8B+LoRA）预测下一所需diff及horizon；确定性词典与相机投影生成带图像位置的子目标给π0.5/GroundSG执行；执行后新提交与预测做精确集合比较，满足则记DONE，无需单独学习验证器。\n\n3) 训练：监督标签为演示分段中最早未完成净变化及horizon；在15,718决策点训练3轮、lr1e-4，LoRA rank32/scaling64、83.9M参数，损失为仅answer token的masked-diffusion负对数似然（式4）；具体演示数据来源摘录未完整披露。真实执行器用遥操作演示LoRA微调π0.5 10k步。\n\n4) 实验：RoboMME七任务每任务150次（episodes0–49×种子7/13/42），指标闭环成功率；GraphGit均值66.5%（CI63.7–69.5），无记忆π0.5 23.0%，MemER51.3%，oracle子目标80.5%；历史提示64.7% vs快照33.0%。真实BinFill 17/20 vs8/20、ButtonUnmask17/18 vs6/18、UndoMine11/12 vs5/12（p=0.035/0.001/0.031）。以上为正文表格/结果可直接核对。\n\n5) 优势、局限与复现：优势是记忆、预测、检查共用typed facts，历史优于快照且提交日志可定位停滞（正文报告停滞占失败29.2%）。局限：仿真图更新来自特权模拟器状态；尚未摄入演示视频，仅评七个非视频任务；学习式RGB-D分割前端使验证成功率降4.9点，受身份切换制约。复现资源：LLaDA 8B+LoRA、单H100（指令变体1.7h）、推理0.35–0.55s/决策、Piper X+D435i（4.3mm RMS）与腕部鱼眼；代码与完整超参摘录未覆盖。",
+      "technical_analysis": "1）研究问题与任务设定：机器人操作需依赖已不可见的历史（计数、遮挡物永久性、自身/人类动作归因）；现有VLA仅凭当前视野，文本/关键帧/预测图像记忆难判断子目标是否完成。任务是以场景图记忆和可检查世界模型生成子目标并闭环确认。\n\n2）方法：版本化4D场景图，节点含持久ID、类别、属性、高斯位置、跟踪状态；边含关系与有效区间；变更以原子、类型化、作者标记的追加提交记录（robot/env）。世界模型读取任务与提交历史，预测下一所需带符号事实diff及horizon；经确定性词表与相机投影转为带图像位置的文本子目标，驱动冻结GroundSG或微调π0.5执行；后续提交与预测做精确集合比较，记录DONE并定位停滞。作者声称这是首个以4D场景图为世界表示的操纵世界模型。\n\n3）训练：世界模型在LLaDA 8B上加LoRA（rank 32、scaling 64，83.9M参数），在15,718决策点训练3轮，lr 1e-4；监督为净签名变化及horizon，损失为答案token的掩码扩散损失，prompt不掩码。仿真执行器冻结GroundSG；真实π0.5以LoRA在示教数据训练10k步。训练数据具体来源与划分摘录未完整披露。\n\n4）实验：RoboMME七个非视频任务，每任务150次运行（episodes 0–49、三seed），指标闭环成功率；基线含无记忆π0.5、MemER、GroundSG+QwenVL、FrameSamp+Modul、oracle subgoal。GraphGit均值66.5%，π0.5 23.0%，MemER 51.3%，oracle 80.5%；BinFill 82.7% vs 28.7%，ButtonUnmask 80.7% vs 27.3%；全历史64.7% vs快照33.0%，验证60.9% vs 30.0%。Piper X：BinFill 17/20 vs 8/20（p=0.035），ButtonUnmask 17/18 vs 6/18（p=0.001），UndoMine 11/12 vs 5/12（p=0.031）。\n\n5）优势与局限：优势是历史可查询、预测与检查同表示、无需单独学习验证器；局限为仿真使用特权图更新，学习RGB-D分割器使验证成功率降4.9点且受身份切换影响，九个视频任务未评估，尚不摄入示教视频。复现资源：指令变体在单H100训练1.7小时，推理每决策0.35–0.55秒（与π0.5共享GPU）；其余资源摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -185,7 +185,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.10381",
-      "technical_analysis": "1) **研究问题与任务设定**：作者指出单目VLA推理仅需单张RGB，但固定视角示范会使策略依赖视角特异外观，相机位姿变化即显著掉点。任务为语言条件机器人操作，要求在训练利用多视角信息、测试仍单图输入，并评估原视角与未见视角鲁棒性。\n\n2) **方法模块与信息流**：训练时有多视角集合，主视角加辅助视角；用预训练3D基础模型DA3重建点云并渲染虚拟新视角，以概率p=0.3选合成视角、否则均匀选观测视角作为输入。VLM输出视觉token后，跨视角重建头（U-Net+AdaLN）以相对位姿嵌入为条件预测目标视角，损失为L1+LPIPS。另将相对主视角的半径、方位、仰角离散为三方向类别，经三个线性头做交叉熵，并投影为条件向量注入动作解码器。总损失为动作损失加两项辅助损失；动作损失具体形式摘录未展开。推理移除重建头与增强，保留单图接口。\n\n3) **训练数据、监督与损失**：仿真用LIBERO、RLBench，真实用SO-101与D435i、三任务；仿真M=4、真实M=3，真实每任务100条示范。监督含动作、跨视角重建、位姿分类；超参λP=0.03、λcv=0.01、λpose=0.01，p=0.3，batch=64，输入224×224。\n\n4) **实验与定量**：指标为成功率。LIBERO四套平均：VM-VLA原视角84.6、新视角均值77.3；OpenVLA为76.5/1.3，SpatialVLA为78.1/3.4。RLBench十任务：VM-VLA为62.4/42.7，MoLeVLA训练多视角后为58.0/18.7。真实三任务：VM-VLA为86.7/77.8，π0.5多视角微调后为70.0/25.6。消融中全模型较基线78.7/13.2提升至84.6/77.3。极端新视角表5：VM-VLA为93.4/81.0。\n\n5) **优势、局限与复现资源**：作者声称并可由表核对的优势是单目推理下显著提升新视角鲁棒性，消融支持三模块；局限包括连续位姿仅粗离散建模、依赖训练多视角/位姿及预训练3D模型，真实仅三任务。复现需4张H200、指定超参；LIBERO/真实用VLA-Adapter，RLBench用OpenVLA；代码与数据许可摘录未覆盖。",
+      "technical_analysis": "1) 研究问题：单目VLA测试时仅用单RGB，但固定视角演示使其对相机位姿变化敏感；目标是在保持单图推理接口下，提升原视角及未见视角的任务成功率。\n\n2) 方法：训练用同步多视图及已知相对位姿；DA3重建点云并渲染虚拟视角，以p=0.3替换输入；VLM视觉token经位姿嵌入U-Net跨视角重建；三线性头预测半径/方位/仰角相对主视角的正/零/负类，并注入动作解码器。推理移除辅助组件，仅单RGB、无需位姿。\n\n3) 数据与损失：LIBERO、RLBench及真实SO-101+D435i（每任务100演示）；总数据规模、动作损失细节摘录未覆盖。总损失为Laction+0.01Lcv+0.01Lpose；Lcv=L1+0.03LPIPS；Lpose为三轴交叉熵。\n\n4) 实验：指标为成功率。LIBERO表1：VM-VLA原视角84.6±0.8、新视角均值77.3±0.6；OpenVLA 76.5/1.3，SpatialVLA 78.1/3.4，π0.5 74.9/17.4。RLBench表2：62.4±3.1/42.7±2.9，MoLeVLA 60.8/11.7。真实表3：86.7/77.8，OpenVLA 66.7/0.0，π0.5 70.0/3.3。消融全模型84.6/77.3，基线78.7/13.2；极端新视角93.4/81.0。\n\n5) 优势/局限/复现：作者声称单图接口下新视角鲁棒性显著提升且原视角保持，表1–3可直接核对。局限：训练依赖多视图、已知位姿及3D基础模型；真实仅三任务、每任务10试次；摘录未覆盖推理开销及代码/权重发布。复现需4×H200、batch64、224输入、p=0.3、M=4/3、λP=0.03、λcv=λpose=0.01；LIBERO/真实用VLA-Adapter，RLBench用OpenVLA。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -210,22 +210,22 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
-          "name": "amani-td/World-models",
-          "url": "https://github.com/amani-td/World-models",
-          "description": null,
-          "stars": 1,
-          "updated_at": "2026-11-12T14:04:22Z"
-        },
-        {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "amani-td/World-models",
+          "url": "https://github.com/amani-td/World-models",
+          "description": null,
+          "stars": 1,
+          "updated_at": "2026-11-12T14:04:22Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09464",
-      "technical_analysis": "1) **研究问题与任务设定**：在离散视觉运动技能（Level 2）与RGB-D观测下，仅用不透明技能ID及 \\((o_t,a_t,o_{t+1})\\) 学习一阶STRIPS世界模型（Level 5）：对象发现、对象谓词、提升算子及技能目标绑定；假设每个技能至多影响一个对象，无真值mask、位姿或技能—对象绑定。规划输入为起止图像，输出技能序列。\n\n2) **方法模块与信息流**：三阶段。对象发现从固定相机学习背景/对象像素，并按颜色、深度和DINOv2特征生成mask；离散编码用共享CNN+FSQ，将对象分为动态码与不变码。动态分支由前向集合动力学 \\(\\mathcal L_{dyn}\\)、EMA教师集合匹配、逆技能预测 \\(\\mathcal L_{idm}\\) 和commitment训练；不变分支用VICReg \\(\\mathcal L_{vic}\\) 与同帧margin \\(\\mathcal L_{sep}\\)。冻结编码器得离散对象转移 \\(\\mathcal D_Z\\)。CP-SAT以观测适用、后继一致、未执行技能不可用为软约束，先学谓词表与各技能算子，再冻结谓词、合并等价状态以拟合共享提升schema及目标谓词；测试用BFS。\n\n3) **数据、监督与损失**：MuJoCo UR16e数字孪生、固定overhead RGB-D（含深度噪声）、34个抓取/非抓取技能、YCB物体；160个3物体训练episodes、4592 transitions（约1.5%未过滤物理失败），20 episodes/536 transitions留出评估下一状态。监督为RGB-D转移和不透明技能ID；损失项如上，具体权重、网络及训练超参摘录未披露。\n\n4) **实验与结果**：66个未见4–6物体任务、五类，三seed共198任务。指标为有效计划、开环执行成功率、精确下一状态准确率等。Full BFS有效计划196/198（99.0%），开环执行173/198（87.4%）；最难6物体44/48（91.7%）。Greedy与Monotonic为同模型受限搜索基线，分别30/198、124/198；Pocket Trap中Full 72/72、Monotonic 0/72；Affordance Swap有效70/72、执行58/72。142/142个Affordance/Pocket计划达最短oracle长度4–6步，中位搜索<9ms。全数据下一状态准确率96.7%；40 episodes为94.0%和96.5%；CP-SAT单独在固定编码器、20 episodes下达98.0%有效计划。\n\n5) **优势、局限与复现**：作者声称无需mask/位姿/绑定即可学习一阶模型，并零样本泛化到更多物体及非单调任务；可核对证据为上述结果。局限：仅初步MuJoCo；依赖每技能至多改一物体、训练时每类物体每场景至多一次、固定相机；2个失败归因编码器不变码不一致，23次执行失败归因低层抓取/推动错误。真实机器人、计算资源、代码数据和超参未披露。复现至少需MuJoCo UR16e+RGB-D、34技能、YCB场景及160训练episodes；具体实现资源摘录未覆盖。",
+      "technical_analysis": "1) 研究问题与任务设定：从RGB-D转移和仅技能ID学习一阶STRIPS世界模型，不假定真值物体掩码、位姿或技能-物体绑定；输出谓词、提升算子及目标绑定规则，支持从起止图像规划，并检验对更多物体的零样本泛化。\n\n2) 方法：三阶段。物体发现用固定相机背景差异及颜色、深度、DINOv2特征得掩码；共享卷积编码器+FSQ将掩码物体编码为动态/不变离散码。动态码由前向集合动力学和逆技能预测训练，配合EMA教师与无序集合匹配；不变码用VICReg、同帧间隔损失和承诺惩罚训练，随后冻结。CP-SAT学习fluent/static谓词表、每技能目标谓词与共享提升算子，以观测适用性、后继一致、未执行技能不可用为软约束并两步拟合；规划用BFS。\n\n3) 数据与监督：正文可核对：MuJoCo中160个3物体训练episode（4592转移，含约1.5%未过滤物理失败），随机执行适用技能；20个episode（536转移）留出评估下一状态预测。监督仅RGB-D转移和opaque技能ID；损失/目标含Ldyn、Lidm、Lvic、Lsep、承诺惩罚及CP-SAT加权转移误差与允许缺失技能。代码、超参数、计算资源摘录未覆盖。\n\n4) 实验：MuJoCo UR16e、固定俯视RGB-D、34个抓取/放置/推动技能，YCB物体及仅可推饼干盒。66个未见4–6物体布局、五类任务，三种子共198任务。作者报告Full BFS有效计划196/198（99.0%），开环执行173/198（87.4%），最难6物体44/48；受限基线Greedy 30/198、Monotonic 124/198。Affordance Swap 70/72，Pocket Trap 72/72；2个未解因饼干盒不变码不一致。23次失败均为低层执行错误；全数据精确转移准确率96.7%。\n\n5) 优势、局限与复现：作者声称无需真值物体/绑定，3物体训练可零样本至4–6物体并组合抓取与推动。正文证据仅初步MuJoCo，依赖固定相机、预定义离散技能、每技能至多改变一个物体等假设，未证真实机器人。复现需上述仿真、技能库、YCB资产与流程；代码、超参数和算力未披露。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -265,7 +265,7 @@
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2607.22530",
-      "technical_analysis": "1）研究问题：接触丰富操作中触觉信息相机难观测，真实视触动作数据昂贵且有限。作者设定动作条件视触世界模型：给定初始主视/腕视/触觉观察与H步动作，预测时序对齐的未来视觉和触觉，并用于生成rollout、增强下游触觉策略及策略评估。  \n2）方法：三流分别经VAE编码为latent，接入动作条件DiT；流身份嵌入经AdaLN注入，块内先流内自注意力，再做显式跨视角注意力；动作条件复制到各流。两阶段训练：公开真实+任务对齐仿真预训练，真实专家与策略rollout微调；自回归生成，筛选成功且视觉触觉合理的dream data并入专家数据训练策略。  \n3）数据/监督/损失：预训练>16K公开真实轨迹+>5K仿真轨迹，约2:1，13帧/15Hz，30K步，batch 256，lr 3e-5；微调batch 128、lr 1e-5、7K步。损失为未来有效流latent去噪MSE，条件含当前观察、动作、流身份与视图掩码；策略训练监督细节摘录未覆盖。  \n4）实验：四任务（充电器插接、黄瓜削皮、U块插入、长方体插入），每策略50次；基线ACT+触觉、视觉-only π0.5、触觉π0.5。作者报告触觉π0.5平均成功率43.0%→67.5%→79.5%，ACT+触觉17.0%→47.0%；留出片段用PSNR/SSIM/LPIPS；想象评估与真实成功率r=0.863、ρ=0.790、MAE=12.33点，但平均低估9.0点。  \n5）优势：作者称首个视触动作世界模型框架；可核对证据显示生成rollout提升成功率，跨视角注意力降低LPIPS。局限：作者承认评估仅支持相对排序，非精确校准；仿真差距、任务与硬件范围有限。复现需Franka Panda+Robotiq 2F-85、Xense触觉、D435/ZED Mini、Isaac Sim/Xense渲染、FACTR及上述数据；算力仅致谢HPC/Fcloud，未量化。",
+      "technical_analysis": "1) **研究问题与任务设定**：接触丰富操作中触觉信息关键，但真实视觉-触觉-动作数据采集贵、硬件依赖强、任务场景有限。ViTacWorld设定为动作条件视觉-触觉世界模型：给定当前多视角观察与H步动作块，预测未来时间对齐的主相机、腕相机和触觉观察，生成rollout，用于增强下游触觉策略及策略评估。\n\n2) **方法模块与信息流**：继承预训练动作条件机器人视频世界模型骨干与动作条件通路；主/腕/触觉经VAE编码为latent token，加入流身份嵌入与AdaLN调制；每块先流内自注意力，再跨视角注意力交换信息；动作嵌入注入AdaLN并跨流重复。训练分两阶段：公开真实+任务对齐仿真预训练，真实专家与policy rollouts微调；生成时自回归滚动，筛选成功rollout作dream data，与专家数据合并。\n\n3) **训练数据、监督与损失**：Stage-I混合>16K公开真实轨迹与>5K任务对齐仿真轨迹，约2:1，13帧、15Hz、30K步、batch 256、lr 3e-5；Stage-II batch 128、lr 1e-5、7K步。真实数据含300条专家演示及每任务50条policy rollouts。损失为latent denoising MSE，仅作用于未来预测帧和有效流。其他数据许可、代码发布等摘录未覆盖。\n\n4) **实验**：四任务：Charger Plugging、Cucumber Peeling、U-Block Insertion、Cuboid Insertion；指标为每策略每任务50次真实机器人成功率及四任务均值。基线：vision-only π0.5、tactile π0.5、ACT+tactile。表I均值：专家仅训练17.0/30.5/43.0；Round-1为26.0/51.0/67.5；Round-2为47.0/65.0/79.5（对应ACT+tactile、π0.5、π0.5+tactile）。评估相关性Pearson 0.863、Spearman 0.790、MAE 12.33个百分点，平均低估9.0点，最大26点。生成质量full模型主视图PSNR 24.258/SSIM 0.8286/LPIPS 0.0513，腕视图21.925/0.6962/0.0725，触觉35.225/0.9318/0.0157。\n\n5) **优势、局限与复现资源**：作者声称首个用于视觉-触觉-动作轨迹生成与策略评估的世界模型框架，并称生成数据提升两类策略。证据支持成功率提升、相对排序及跨流注意力消融收益。局限：策略评估仅支持相对比较，未建立精确校准/逐trial一致性；仿真接触、资产保真及sim-to-real仍受限。复现需Franka Panda、Robotiq 2F-85、Xense触觉传感器、RealSense D435、ZED Mini、FACTR遥操作、Isaac Sim与Xense渲染、3D高斯扫描；完整代码/数据发布及训练总算力摘录未覆盖。",
       "technical_analysis_status": "ok",
       "reading_scope": "HTML full text fetched; concise model analysis stored"
     },
@@ -304,18 +304,18 @@
           "updated_at": "2026-12-04T12:41:25Z"
         },
         {
-          "name": "StridingAI/STIER",
-          "url": "https://github.com/StridingAI/STIER",
-          "description": "Metric 3D hand reconstruction from calibrated egocentric stereo video.",
-          "stars": 1,
-          "updated_at": "2026-12-11T06:51:10Z"
-        },
-        {
           "name": "DoHeyYeah/arXiV-favor",
           "url": "https://github.com/DoHeyYeah/arXiV-favor",
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
           "stars": 1,
           "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "StridingAI/STIER",
+          "url": "https://github.com/StridingAI/STIER",
+          "description": "Metric 3D hand reconstruction from calibrated egocentric stereo video.",
+          "stars": 1,
+          "updated_at": "2026-12-11T06:51:10Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.07222",
@@ -483,15 +483,7 @@
       "html_url": "https://arxiv.org/html/2612.09386",
       "relevance_score": 14,
       "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "RealMaker001/Jun-paper-tracker",
-          "url": "https://github.com/RealMaker001/Jun-paper-tracker",
-          "description": "Daily arXiv paper tracker: 3DGS, Visual Localization, SLAM, Keypoint Detection, Target Tracking",
-          "stars": 0,
-          "updated_at": "2026-11-14T12:20:17Z"
-        }
-      ],
+      "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2612.09386",
       "technical_analysis": null,
       "technical_analysis_status": "skipped: daily analysis cap reached (5)",
