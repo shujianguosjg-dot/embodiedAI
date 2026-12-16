@@ -1,100 +1,173 @@
 {
   "schema_version": 1,
   "report_date_local": "2026-12-16",
-  "generated_at_local": "2026-12-16T03:48:09.866400+08:00",
+  "generated_at_local": "2026-12-16T19:54:24.555978+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
   "source_status": {
     "arxiv_by_category": {
       "cs.RO": "ok: 1000 recent/updated records",
-      "cs.CV": "ok: 1000 recent/updated records",
-      "cs.LG": "ok: 1000 recent/updated records"
+      "cs.CV": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.CV&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
+      "cs.LG": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.LG&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 503 error responses'))"
     },
-    "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals; 1 date request(s) failed: 2026-12-16: HTTPError: 400 Client Error: Bad Request for url: https://huggingface.co/api/daily_papers?p=0&limit=100&date=2026-12-16&sort=trending",
+    "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals",
     "github_repository_search": "searched for top 15 candidates (or fewer)",
     "html_full_text_ids": [
-      "2612.09895",
+      "2607.04652",
+      "2612.24933",
       "2612.22349",
       "2612.13192",
-      "2612.10381",
+      "2612.23210",
       "2612.21340",
       "2612.17748",
       "2609.10506",
       "2606.09499",
-      "2612.09639",
-      "2612.16123"
+      "2612.09639"
     ],
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
     "llm_analysis_configured": true,
-    "llm_preflight_status": "ok",
-    "llm_analysis_success_count": 5,
+    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+    "llm_analysis_success_count": 0,
     "llm_analysis_statuses": [
-      "ok",
-      "ok",
-      "ok",
-      "ok",
-      "ok",
-      "skipped: daily analysis cap reached (5)",
-      "skipped: daily analysis cap reached (5)",
-      "skipped: daily analysis cap reached (5)",
-      "skipped: daily analysis cap reached (5)",
-      "skipped: daily analysis cap reached (5)"
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW"
     ]
   },
   "counts": {
-    "arxiv_records_after_window_filter": 2749,
-    "relevant_candidates": 752,
-    "candidates_updated_in_last_72h": 208
+    "arxiv_records_after_window_filter": 1000,
+    "relevant_candidates": 621,
+    "candidates_updated_in_last_72h": 202
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
     {
-      "arxiv_id": "2612.09895",
-      "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
-      "abstract": "Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity. Recording humans with calibrated external cameras resolves occlusion but sacrifices wearable portability. We present Ego2Multi, a robot-data-free framework that bridges single-view human capture and multi-view robot deployment via lightweight simulation replay. By anchoring 3D hand--object trajectories in a shared tabletop marker frame, Ego2Multi replays each demonstration in an agent-built MuJoCo scene to render calibrated, synchronized side views with shared action labels. Using 50 human demonstrations per task, we post-train a dual-view flow-matching policy on paired real egocentric and simulated side-view RGB using a unified virtual-gripper representation, enabling zero-shot transfer from a moving head camera to fixed front and side robot cameras. Under heavy front-view occlusion, Ego2Multi achieves a mean success rate of 76.6% across three tasks and four simulated manipulators, exceeding the single-view baseline (8.1%) by 68.5 percentage points. Deployed zero-shot on physical xArm and ARX R5 robots, it achieves 76.7% overall success and 70.8% under physical occlusion (+56.7 percentage points over the baseline), demonstrating occlusion-robust, cross-embodiment control from human video alone. Code is available at https://github.com/LogSSim/Ego2Multi.",
+      "arxiv_id": "2607.04652",
+      "title": "LIP: A Single-Step Latent Interaction Prior from Frozen Video World Models for Robot Manipulation",
+      "abstract": "Pretrained video world models capture rich representations of visual scene evolution, yet their use in robot learning often involves iterative video generation or robot-specific adaptation. We investigate whether the initial conditional response of a frozen video world model can directly inform robot manipulation. Given an initial observation and a task instruction, we extract the first conditional velocity prediction of a frozen Flow Matching video model at the noise endpoint and use it as a Latent Interaction Prior (LIP). A lightweight Perceiver compresses this response into eight tokens, which are concatenated with visual and proprioceptive tokens to condition the downstream policy. LIP requires a single video-model evaluation per episode, without iterative denoising or future-frame synthesis. With Diffusion Policy, LIP achieves 93.0% average success on LIBERO and 65.7% and 22.4% on the Easy and Hard settings of RoboTwin 2.0, respectively. Controlled experiments show that LIP provides task-conditioned information beyond static features from the same video backbone. We further demonstrate its effectiveness with a jointly trained $π_{0.5}$ policy on RoboTwin 2.0 and a $π_0$ policy on the AgileX PiPER platform. These results show that the initial velocity prediction of a frozen video world model provides a compact and effective prior for robot manipulation.",
       "authors": [
-        "Juyi Sheng",
-        "Jinquan Zhang",
-        "Lihao Lin",
-        "Yue Mo",
-        "Jinglei Liang",
-        "Haojie Zhang",
-        "Dongfu Yin",
-        "Mengyuan Liu"
+        "Xinyu Shao",
+        "Keru Zhou",
+        "Guowei Huang",
+        "Yajun Gao",
+        "Tongtong Cao",
+        "Xiu Li"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-06T17:21:09Z",
-      "updated": "2026-12-06T17:21:09Z",
+      "published": "2026-07-06T04:17:15Z",
+      "updated": "2026-12-15T08:32:56Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.09895",
-      "html_url": "https://arxiv.org/html/2612.09895",
-      "relevance_score": 19,
+      "arxiv_url": "https://arxiv.org/abs/2607.04652",
+      "html_url": "https://arxiv.org/html/2607.04652",
+      "relevance_score": 16,
       "huggingface_signal": null,
       "github_repositories": [
-        {
-          "name": "BaiShuanghao/my_arXiv_daily",
-          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
-          "description": null,
-          "stars": 225,
-          "updated_at": "2026-12-04T12:41:25Z"
-        },
         {
           "name": "iszhanjiawei/flow_matching_arxiv_daily",
           "url": "https://github.com/iszhanjiawei/flow_matching_arxiv_daily",
           "description": null,
           "stars": 106,
           "updated_at": "2026-11-12T06:00:09Z"
+        },
+        {
+          "name": "OpenEnvision/Awesome-World-Modeling",
+          "url": "https://github.com/OpenEnvision/Awesome-World-Modeling",
+          "description": "Awesome World Models [Cover Represenational, Generative, Agentic World Models]",
+          "stars": 137,
+          "updated_at": "2026-11-21T18:04:42Z"
         }
       ],
-      "full_text_source_url": "https://arxiv.org/html/2612.09895",
-      "technical_analysis": "1) **问题与任务**：目标是无机器人演示数据，将单视角、头戴式自我中心人类示教迁移到多视角机器人操作，解决单静态相机的手臂自遮挡与深度歧义。任务为桌面三任务：柠檬拾放、积木入碗、积木堆叠；要求零样本部署到固定前/侧相机及不同平行夹爪机械臂。\n\n2) **方法模块与信息流**：以桌面标记坐标系 \\(M\\) 统一人类采集、仿真重放和机器人执行。流程：①手部跟踪与RGB-D反投影得到\\(M\\)中的手—物轨迹及10D夹爪命令，并用LaMa修复手/前臂、投影虚拟夹爪；②多模态编码智能体用简单几何基元构建标记对齐的MuJoCo场景，运动学重放并渲染标定侧视图，与真实自我中心帧逐步配对、共享动作标签；③双视角流匹配策略以两视图RGB和锚定于\\(M\\)的交互中心令牌ICT为上下文，输出未来动作块；④部署时用标定前后/侧相机、前向运动学、虚拟夹爪叠加与IK，将从\\(M\\)预测的动作变换到机器人基座坐标系。智能体建场景和几何渲染是作者方法核心；配准通过重投影验证。\n\n3) **训练数据、监督与损失**：每任务50个人类单视角示教；配对真实自我中心帧与模拟侧视图；监督信号为共享\\(H\\)步动作块\\(A_t^M\\)、ICT实体及目标投影注意力。损失为流匹配\\(L_{\\rm FM}\\)，含位置、6D旋转、夹爪孔径速度误差的加权项；正文称另有密集辅助目标，但摘录未给出细节。摘录未披露优化器、训练步数、批量、GPU/时长及辅助损失权重。\n\n4) **实验**：指标为闭环成功率。仿真用xArm7、Franka Panda、UR5e、ARX R5，每任务/机器人/条件100次；比较Single-View Marker与HumanEgo等。可核对数字：夹爪only训练下重遮挡平均76.6% vs 8.1%（+68.5pp），小遮挡86.7% vs 58.3%；无遮挡89.5% vs 80.6%；标记重定位87.8% vs 79.8%。混合本体共训重遮挡84.2% vs 13.8%。真实xArm与ARX R5每方法480次；总成功率76.7%（368/480），Single-View 45.8%，HumanEgo 17.3%；物理遮挡下70.8% vs 14.2%。作者声称跨本体、遮挡鲁棒；这些数字在摘录中可直接核对。\n\n5) **优势、局限与复现资源**：优势为无需机器人数据、保留单相机采集、用轻量仿真补侧视图、标记框架支持跨本体；作者称冻结策略仅需更新标记到基座变换、臂掩码和IK。局限：依赖桌面标记与相机外参标定；模拟场景为几何基元近似；任务与本体数量有限；无遮挡混合共训中未超过单视角；摘录未给计算资源和完整训练配置，未来工作提到无标记配准与减少外参依赖。代码链接已提供；其余复现需头戴RGB-D、标记、标定相机、MuJoCo、LaMa、手部跟踪及目标机器人平台，资源规模未披露。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
+      "full_text_source_url": "https://arxiv.org/html/2607.04652",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.24933",
+      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+      "abstract": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning.",
+      "authors": [
+        "Xinjiang Wang",
+        "Xia Chen",
+        "Zhihao Sun",
+        "Taojun Ding",
+        "Wenhao Hu",
+        "Tingyang Xiao",
+        "Wei Feng",
+        "Yuhan Guo",
+        "Haoyi Jiang",
+        "Yu Zhong",
+        "Wenkang Hu",
+        "Jiawei Li",
+        "Yiwei Jin",
+        "Sicheng Yu",
+        "Mengao Zhao",
+        "Ziang Li",
+        "Chaodong Huang",
+        "Hongyu Xie",
+        "Xinjie Wang",
+        "Sen Wang",
+        "Mengchen Ma",
+        "Zihao Chen",
+        "Zhengmao Sun",
+        "Kun Wu",
+        "Haoran Wang",
+        "Jinchuan Zhang",
+        "Wei Xu",
+        "Ruigang Yang",
+        "Liu Liu",
+        "Zhizhong Su"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-15T17:26:43Z",
+      "updated": "2026-12-15T17:26:43Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.24933",
+      "html_url": "https://arxiv.org/html/2612.24933",
+      "relevance_score": 15,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "Vincentqyw/cv-arxiv-daily",
+          "url": "https://github.com/Vincentqyw/cv-arxiv-daily",
+          "description": "🎓Automatically Update CV Papers Daily using Github Actions",
+          "stars": 1525,
+          "updated_at": "2026-12-07T01:24:11Z"
+        },
+        {
+          "name": "20bytes/Aerial-VLN-Arxiv-Daily",
+          "url": "https://github.com/20bytes/Aerial-VLN-Arxiv-Daily",
+          "description": null,
+          "stars": 24,
+          "updated_at": "2026-12-04T05:59:06Z"
+        },
+        {
+          "name": "HorizonRobotics/HWM",
+          "url": "https://github.com/HorizonRobotics/HWM",
+          "description": null,
+          "stars": 19,
+          "updated_at": "2026-12-16T06:37:59Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.24933",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.22349",
@@ -122,11 +195,26 @@
       "html_url": "https://arxiv.org/html/2612.22349",
       "relevance_score": 15,
       "huggingface_signal": null,
-      "github_repositories": [],
+      "github_repositories": [
+        {
+          "name": "DoHeyYeah/arXiV-favor",
+          "url": "https://github.com/DoHeyYeah/arXiV-favor",
+          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
+          "stars": 1,
+          "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "RealMaker001/Jun-paper-tracker",
+          "url": "https://github.com/RealMaker001/Jun-paper-tracker",
+          "description": "Daily arXiv paper tracker: 3DGS, Visual Localization, SLAM, Keypoint Detection, Target Tracking",
+          "stars": 0,
+          "updated_at": "2026-11-14T12:20:17Z"
+        }
+      ],
       "full_text_source_url": "https://arxiv.org/html/2612.22349",
-      "technical_analysis": "1）研究问题与任务：将第一视角人类操作 RGB-D 视频转换为机器人可执行的灵巧操作演示，以缓解两个瓶颈：遮挡导致手–物参考位姿漂移，以及基于物理的优化计算开销大。生成数据用于微调 π₀.₅ 策略，并在真机上零样本评估。\n\n2）方法与信息流：采用“手–物跟踪精化→重定向→动力学优化→策略训练”的流水线。跟踪阶段以 AnyHand–WiLoR、Hyper3D CAD、LocateAnything/SAM2、FoundationPose 初始化；通过可见区 2D 重投影与 3D 配准（组归一化 Huber 权重、加权 SVD、有界增量）精化位姿；遮挡段以 MINT 预测、双向观测锚点与动态规划序列级候选选择补全。随后重定向至含腰、臂、灵巧手的人形本体（MCP–指尖匹配、FK 精修、IK）。动力学优化以指尖–物体距离做接触分割；重置优化联合修正关节与物体增量（E_tip+λE_pen+E_ref，带位移和旋转界）；课程学习按接触变化分阶段，并协调向后时域扩展与逐参考、基于性能的辅助撤回；共享参考条件下用 FlashSAC 做残差强化学习。\n\n3）训练数据与监督：共 538 条人类 RGB-D 演示、8 个任务（RealSense D455，640×480，30 Hz）。监督信号为模拟记录的机器人动作、本体状态与任务指令；未使用目标任务真机演示。显式损失为重置优化的三项成本；强化学习奖励包含物体跟踪、手–物接近与失败惩罚（权重未披露）；跟踪阶段目标含重投影、配准与动态规划代价（权重未列出）。\n\n4）实验与结果：跟踪评测用 160 条轨迹/960 标注帧，指标为可见掩码 IoU 与 D₉₅；SuperDexGen 手/物 IoU 为 66.23/79.59，高于 AGILE-preprocess 的 39.09/68.59 与 AnyHand–WiLoR+FP 的 62.39/71.88，D₉₅ 为 31.95/20.80 mm。优化用 538 条参考，累计成功率 82.16%、2.457 GPU-min/参考，作者声称较 FlashDexRetarget 节省 47.36%；对比基线含 ConTrack、CHORD、EgoEngine（仅 80 条参考）。同一 458 参考上转换率 81.66% 对 37.34%；课程消融为 83.46%，去掉向后扩展降至 53.72%。真机用 AGIBOT A3 Ultra，8 任务×20 次/方法，零样本成功率 36.88%。\n\n5）优势、局限与复现：优势是遮挡鲁棒的精化与课程驱动的高效优化。摘录未系统讨论局限；可见零样本成功率仍有限，部分基线受 GPU 限制仅用 80 条参考。复现需 A100、PhysX（240 Hz 仿真/60 Hz 控制）、8192 并行环境、50M 回放、每任务 3 万步 π₀.₅ 微调、AGIBOT A3 Ultra（37 DoF）、D455 与 CAD 资产。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.13192",
@@ -164,50 +252,59 @@
           "updated_at": "2026-12-04T12:41:25Z"
         },
         {
-          "name": "amani-td/World-models",
-          "url": "https://github.com/amani-td/World-models",
-          "description": null,
-          "stars": 2,
-          "updated_at": "2026-12-14T08:25:49Z"
-        },
-        {
           "name": "DoHeyYeah/arXiV-favor",
           "url": "https://github.com/DoHeyYeah/arXiV-favor",
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
           "stars": 1,
           "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "amani-td/World-models",
+          "url": "https://github.com/amani-td/World-models",
+          "description": null,
+          "stars": 2,
+          "updated_at": "2026-12-14T08:25:49Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.13192",
-      "technical_analysis": "1）研究问题与任务设定：作者针对视觉-语言-动作策略只依赖当前观测、无法处理被遮挡历史的问题，提出让机器人记住“已经发生了什么”，并预测任务下一步应发生的变化。任务覆盖计数、物体永久性、区分机器人自身与人的动作。作者声称GraphGit用版本化场景图记忆和可检查世界模型完成该设定。\n\n2）方法模块、信息流与关键机制：场景以4D场景图表示，节点含持久ID、类别、属性、高斯位置与跟踪状态；边含关系和有效区间。系统采用只追加、带类型且带因果作者（robot/env）的commit日志，不覆盖历史。世界模型读取任务与历史，预测下一所需diff及时间跨度；预测diff经确定性词表和相机投影转成带图像位置的可执行子目标，交给π0.5/GroundSG执行。执行后新commit与预测事实做精确集合比较，满足则记DONE；无需单独训练验证器。\n\n3）训练数据、监督信号与损失：正文给出世界模型用15,718个决策点训练3轮，LLaDA 8B加LoRA（rank 32、scaling 64、83.9M参数，学习率1e-4）。标签来自演示子目标区间的净带符号diff及horizon；损失为仅对答案token的掩码扩散负对数似然。真实机器人上π0.5用LoRA在遥操作演示上微调10k步。其余数据构造细节摘录未覆盖。\n\n4）实验数据集、指标、基线与定量结果：仿真用RoboMME七个非视频任务，每任务150次运行（episodes 0–49、种子7/13/42），指标为闭环成功率。GraphGit七任务均值66.5%，无记忆π0.5为23.0%，MemER为51.3%，同执行器oracle子目标为80.5%；BinFill 82.7%对28.7%，ButtonUnmask 80.7%对27.3%。用同一骨干时，全历史提示64.7%，快照33.0%；无图10.3%。离线diff精确匹配92.9%、fact F1 94.4%；DONE与离线标签一致97.5%。真实Piper X上，BinFill 17/20对8/20（p=0.035），ButtonUnmask 17/18对6/18（p=0.001），UndoMine 11/12对5/12（p=0.031）。这些数字为正文/表内可直接核对证据。\n\n5）优势、局限与复现资源：作者声称优势是历史记忆、统一表示使预测可直接检查，并能定位执行停滞。局限包括仿真结果使用来自仿真器的特权图更新；仅相机RGB-D前端会受分割/身份切换影响；尚未摄入演示视频，因此9个RoboMME视频任务未评估。正文披露训练用1张H100、推理0.35–0.55秒/决策，真实平台为Piper X、RealSense D435i和腕部鱼眼相机；完整复现仍需未披露的图构建与演示细节。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
-      "arxiv_id": "2612.10381",
-      "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
-      "abstract": "Monocular Vision-Language-Action (VLA) policies offer a simple and deployable interface for robot manipulation, requiring only a single RGB image at inference time. However, they remain highly sensitive to camera viewpoint changes. Even when the scene and language instruction remain unchanged, shifts in camera pose can substantially degrade task performance. This sensitivity arises because fixed-view demonstrations can encourage policies to rely on view-specific appearance cues. We propose VM-VLA, a viewpoint-robust monocular VLA framework that leverages multi-view information during training while preserving the standard single-image inference interface. VM-VLA increases viewpoint diversity through novel-view observations generated by a pretrained 3D foundation model, encourages geometry-aware representations with cross-view reconstruction, and conditions action prediction on coarse relative viewpoint changes. Together, these training signals enable a monocular policy to benefit from multi-view geometric cues without requiring additional cameras at test time. Across two simulation benchmarks and real-world robot experiments, VM-VLA consistently improves performance under the original camera viewpoint, as well as robustness to unseen viewpoints, outperforming existing VLA baselines while retaining the simplicity of standard monocular VLA inference.",
+      "arxiv_id": "2612.23210",
+      "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+      "abstract": "Predictive world models for robotic manipulation face a trade-off between computational cost and physical fidelity. While generative video and latent models require heavy computation and lack metric 3D precision, point-based approaches either compute dense flow across static backgrounds or track isolated query points without capturing the coherent motion of interacting scenes. We introduce RoboWorld4D, a 4D world model that predicts metric 3D scene motion at arbitrary query locations in a single feed-forward pass. By separating scene encoding from trajectory decoding, RoboWorld4D focuses computation selectively on interacting bodies. To capture the intrinsic co-motion of the physical world without object masks, we introduce Rigid Motion Coupling (RMC), which estimates pairwise motion affinities and pulls point predictions towards shared rigid motions via differentiable registration. RoboWorld4D integrates physically coherent trajectories as an explicit 3D goal flow to guide a closed-loop action policy. Across simulation benchmarks, RoboWorld4D achieves success rates of 96.1% on LIBERO and 87.2% on ManiSkill3 while running nearly 20$\\times$ faster than Diffusion Transformer-based baselines. On a Franka arm, RoboWorld4D turns coherent 3D scene forecasts into real-time guidance at 10 Hz, outperforming the evaluated real-world baselines in success rate and efficiency, with a success rate exceeding that of the Diffusion-Transformer baseline by over 2$\\times$. Project page: https://cnlintum.github.io/RoboWorld4D/",
       "authors": [
-        "Hoonhee Cho",
-        "Jae-Young Kang",
-        "Youngho Kim",
-        "Taeyeop Lee",
-        "Minjun Kang",
-        "Kuk-Jin Yoon"
+        "Penglin Li",
+        "Weihang Li",
+        "Wanli Ma",
+        "Qizhen Ying",
+        "Yuan Feng",
+        "Brian Sheil",
+        "Guangming Wang",
+        "Benjamin Busam"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-07T05:43:31Z",
-      "updated": "2026-12-07T05:43:31Z",
+      "published": "2026-12-14T19:17:33Z",
+      "updated": "2026-12-14T19:17:33Z",
       "categories": [
         "cs.RO",
         "cs.CV"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.10381",
-      "html_url": "https://arxiv.org/html/2612.10381",
-      "relevance_score": 15,
+      "arxiv_url": "https://arxiv.org/abs/2612.23210",
+      "html_url": "https://arxiv.org/html/2612.23210",
+      "relevance_score": 14,
       "huggingface_signal": null,
       "github_repositories": [
+        {
+          "name": "CNLINTUM/RoboWorld4D",
+          "url": "https://github.com/CNLINTUM/RoboWorld4D",
+          "description": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation (project page)",
+          "stars": 0,
+          "updated_at": "2026-12-13T12:59:01Z"
+        },
         {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
@@ -216,10 +313,10 @@
           "updated_at": "2026-12-04T12:41:25Z"
         }
       ],
-      "full_text_source_url": "https://arxiv.org/html/2612.10381",
-      "technical_analysis": "1) **问题与任务**：单目VLA推理仅需单张RGB，但固定视角示范使策略依赖视角外观，相机位姿变化即显著降性能。任务是在保持单图推理接口下提升对未见视角的鲁棒性。作者将“视角敏感”列为核心局限，表1—3给出支持性证据。\n\n2) **方法**：三个训练期模块：①用预训练3D基础模型DA3由多视图重建点云并渲染新视角，按概率p=0.3替换输入；②跨视角重建：由VLM视觉token与目标视角相对位姿嵌入，经U-Net预测目标视图；③位姿感知动作条件：将相对主视角的半径/方位/俯仰离散为三方向类别，预测后经MLP注入动作解码器。推理时移除新视角生成与重建头，仅输入单RGB，不提供相机位姿。\n\n3) **数据、监督与损失**：训练用同步多视图及已知相对位姿；模拟M=4、真实M=3。真实实验每任务100条示范、3个任务。损失为动作损失+λcv跨视角L1/LPIPS+λpose三轴交叉熵；动作损失具体形式、各数据集样本量摘录未披露。超参λP=0.03、λcv=λpose=0.01；4×H200、batch 64、输入224×224；LIBERO/真实用VLA-Adapter，RLBench用OpenVLA。\n\n4) **实验**：LIBERO成功率：原视角84.6、新视角均值77.3，对比π0.5† 76.6/18.4；RLBench：62.4/42.7，对比MoLeVLA 58.0/18.7；真实：86.7/77.8，对比π0.5† 70.0/25.6。消融由78.7/13.2增至84.6/77.3；极端视角93.4/81.0。上述数字可在表中直接核对。\n\n5) **优势与局限**：作者声称无需测试时多相机或位姿即可提升鲁棒性；证据为三平台提升。局限：摘录未披露推理延迟/显存、DA3重建误差影响及统计显著性；未见视角范围有限。复现需多视图示范与相机标定、DA3、4×H200级算力。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
+      "full_text_source_url": "https://arxiv.org/html/2612.23210",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.21340",
@@ -243,9 +340,9 @@
       "huggingface_signal": null,
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2612.21340",
-      "technical_analysis": "## TATE（arXiv:2612.21340）结构化技术分析\n\n**1) 研究问题与任务设定**\n作者提出的问题是：低成本单目第一人称RGB视频（无专用追踪硬件）能否替代或补充遥操作示教，用于特定机器人本体的策略后训练。核心难点有两项：①单目手部重建存在深度歧义与遮挡误差；②人类轨迹与目标机器人在本体、工作空间上不匹配。任务设定是在ARX X5与PiPER-X两平台、四个操控任务上，用少量无配对遥操作示教作为“锚点”变换自我中心轨迹。\n\n**2) 方法模块、信息流与关键机制**\nTATE包含三步（正文可核对）：(a) 用WiLoR从首帧/每帧重建21个手部关键点并转为夹爪位姿（位置为拇指-食指指尖中点，朝向由主轴叉积构造，夹爪状态由指尖距归一化推断）；用Grounding DINO Tiny检测物体与目标框，构造归一化场景描述子 s=diag(w,h)^{-1}(c_obj−c_tgt)，按夹爪开合事件定义相位并插值对齐，故无需配对回合。(b) 将位置与朝向轨迹分解为岭回归拟合的场景条件均值 μ_d(s)（3维特征）与残差 e_d；在拼接残差的前 r 个右奇异向量子空间内估计收缩协方差，用最优传输闭式映射 A₀（特征值裁剪得 A）对齐残差分布，正交补仅保留 η 比例：ŷ=μ_r(s)+UAUᵀe+η(I−UUᵀ)e。(c) 变换结果插值回原视频时间戳，保留原始RGB与夹爪状态，生成末端状态与下一帧动作标签；每目标机器人单独拟合即可复用同一人类数据。\n\n**3) 训练数据、监督信号与损失**\n每任务100条人类示教（仅ARX工作站头相机）+每平台100条遥操作；用20条无配对机器人示教离线拟合变换，并作为20-robot训练子集。策略为π0.5全量微调2个epoch，每任务/平台/条件单一种子，自我中心样本遮蔽腕部相机观测。**损失函数形式与超参（r、η、岭系数、裁剪范围、算力与训练时长）摘录未披露。**\n\n**4) 数据集、指标、基线与定量结果**\n平台：双6-DoF机械臂，头相机+双腕相机30Hz。任务：Cube Relocation、Bowl Stacking（单臂），Can Stowing、Drawer Placement（双臂）。指标：每条件每任务40次真机试验成功率（四任务非加权平均）；10³MMD²（留出60条机器人示教、三次拟合）；DTW位置/朝向偏差。结果（可核对表格）：20机器人+80 TATE将均值从46.25%→68.13%（ARX）、65.63%→83.13%（PiPER），较100机器人基线（73.13%/90.00%）低5.00与6.88个百分点；同等预算未变换数据反而降至40.63%/53.13%。50+50 TATE为77.50%/86.25%，未变换为63.13%/59.38%；纯自我中心未变换为0%，TATE为20.63%/20.00%。动作质量：MMD由901.71→32.61±1.28（ARX）与1303.86→60.72±1.06（PiPER），Real–Real参照21.76/22.28；ARX上位置偏差137.01→20.93mm、朝向24.85°→6.67°。\n\n**5) 优势、局限与复现资源**\n作者声称：首个用低成本单目自我中心视频做策略后训练、以少量无配对示教将轨迹适配到目标本体，并实现跨本体复用；未变换数据一致导致性能下降。局限（作者自述）：初始配置仅在示教分布内随机，分布外外推未知；描述子依赖首帧检测，遮挡或相似物体混淆会偏移框中心；视角大幅变化影响归一化位移；相位对齐假设夹爪事件序列一致，漏检/多检会造成阶段错配。复现所需：两套双臂平台与相机配置、WiLoR、Hand2Gripper、Grounding DINO Tiny、π0.5预训练权重、100条人类示教与每平台100条遥操作（即每任务/平台约1200次真机评估量级），代码已开源。",
-      "technical_analysis_status": "ok",
-      "reading_scope": "HTML full text fetched; concise model analysis stored"
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.17748",
@@ -284,8 +381,8 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.17748",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2609.10506",
@@ -324,8 +421,8 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2609.10506",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2606.09499",
@@ -355,8 +452,8 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2606.09499",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.09639",
@@ -404,8 +501,8 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09639",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
       "arxiv_id": "2612.16123",
@@ -432,62 +529,38 @@
       "html_url": "https://arxiv.org/html/2612.16123",
       "relevance_score": 13,
       "huggingface_signal": null,
-      "github_repositories": [],
-      "full_text_source_url": "https://arxiv.org/html/2612.16123",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped: daily analysis cap reached (5)",
-      "reading_scope": "HTML full text fetched; model analysis cap reached"
+      "github_repositories": []
     },
     {
-      "arxiv_id": "2608.13489",
-      "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
-      "abstract": "We present \\textbf{DreamX-Phi 1.0}, an action-conditioned video world model for robotic manipulation that, given an observed frame, a language instruction, and a prescribed action sequence comprising end-effector poses and gripper states, predicts the resulting future observations. Yet realism alone does not guarantee faithfulness: a convincing rollout can still move the wrong arm or lose the manipulated object. To ensure the prediction respects each arm's commanded path, we inject per-arm $\\mathrm{SE}(3)$ transformations into attention via \\textbf{PRoPE-style geometric encoding}, preserving arm identity and rigid-motion structure. Action control alone does not fully constrain scene geometry or the evolution of small manipulated objects. We therefore add a lightweight \\textbf{depth branch} for scene-level geometry and use \\textbf{SAM3 masks} with a frozen \\textbf{V-JEPA teacher} to maintain object consistency throughout grasping. We further distill the multi-step generator into a few-step student via distribution-matching distillation for efficient deployment. At the time of writing, \\model{} achieves first place on Track~1 and second place on Track~2 of the WorldArena~2.0 Challenge. Our model and code will be publicly available.",
+      "arxiv_id": "2607.14005",
+      "title": "M4World: A Multi-view Multimodal Driving World Model for Interactive Object Manipulation and Minute-long Streaming",
+      "abstract": "Driving-world generation has emerged as a core capability for scalable autonomous-driving simulation, yet existing methods remain limited in object-level controllability and long-horizon stability. We present M$^\\text{4}$World, a Multi-view and Multimodal generative driving world model that synthesizes future surround-view video streams and synchronized LiDAR scans while supporting interactive object Manipulation and stable Minute-long streaming. Fine-grained object manipulation is realized through a flexible conditioning interface that supports explicit control over both the spatial layout and visual appearance of individual objects. Stable minute-long streaming, on the other hand, is achieved through a multi-stage training framework that enables online causal generation in only four denoising steps while maintaining coherent world dynamics throughout extended rollouts. Building on these components, we introduce an efficient few-clip post-training as well as a suite of visual reference-conditioned generation models, preserving general generation ability while allowing rare-case customization for long-tail controllability. To assess controllability beyond realism, we further introduce an automated VLM-based judging pipeline that evaluates scene-level condition adherence, view-wise object controllability, and cross-view object consistency. Comprehensive experiments show that M$^\\text{4}$World consistently delivers high generation quality, precise controllability, and stable minute-long streaming. Together with downstream long-tail augmentation and scene editing, these results demonstrate the potential of M$^\\text{4}$World for controllable, scalable driving simulation.",
       "authors": [
-        "DreamX Team",
-        "Rui Chen",
-        "Xiangxiang Chu",
-        "Geng Li",
-        "Jifan Li",
-        "Qingfeng Shi",
-        "Datao Tang",
-        "Jing Tang",
-        "Jun Wang",
-        "Pengfei Zhang"
+        "Ke Cheng",
+        "Hanqiao Ye",
+        "Lei Shi",
+        "Yahui Liu",
+        "Yunhan Shen",
+        "Jingtao Dong",
+        "Zhenke Wang",
+        "Wenxuan Ao",
+        "Weixiang Xu",
+        "Kaining Huang",
+        "Shuhan Shen"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-08-13T17:18:09Z",
-      "updated": "2026-12-06T16:35:13Z",
+      "published": "2026-07-15T16:36:33Z",
+      "updated": "2026-12-15T16:09:38Z",
       "categories": [
         "cs.CV",
         "cs.RO"
       ],
       "primary_category": "cs.CV",
-      "arxiv_url": "https://arxiv.org/abs/2608.13489",
-      "html_url": "https://arxiv.org/html/2608.13489",
-      "relevance_score": 13,
+      "arxiv_url": "https://arxiv.org/abs/2607.14005",
+      "html_url": "https://arxiv.org/html/2607.14005",
+      "relevance_score": 12,
       "huggingface_signal": null,
       "github_repositories": [
-        {
-          "name": "20bytes/Aerial-VLN-Arxiv-Daily",
-          "url": "https://github.com/20bytes/Aerial-VLN-Arxiv-Daily",
-          "description": null,
-          "stars": 24,
-          "updated_at": "2026-12-04T05:59:06Z"
-        },
-        {
-          "name": "AMAP-ML/DreamX-Phi",
-          "url": "https://github.com/AMAP-ML/DreamX-Phi",
-          "description": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
-          "stars": 69,
-          "updated_at": "2026-12-09T09:25:15Z"
-        },
-        {
-          "name": "BUCT-IUSRC/Survey_WorldModel",
-          "url": "https://github.com/BUCT-IUSRC/Survey_WorldModel",
-          "description": null,
-          "stars": 0,
-          "updated_at": "2026-12-07T10:15:25Z"
-        },
         {
           "name": "OpenEnvision/Awesome-World-Modeling",
           "url": "https://github.com/OpenEnvision/Awesome-World-Modeling",
@@ -496,11 +569,11 @@
           "updated_at": "2026-11-21T18:04:42Z"
         },
         {
-          "name": "asimfish/awesome_embody_recent",
-          "url": "https://github.com/asimfish/awesome_embody_recent",
-          "description": "Awesome Embodied AI · Recent — biweekly surveys of embodied AI / world models / JEPA / VLA / real-robot RL / on-policy distillation: 315 papers, 61 P0 deep-dives (zh), PDF-verified numbers, slides, cross-issue insights",
+          "name": "camellia-yip/ygcvbest",
+          "url": "https://github.com/camellia-yip/ygcvbest",
+          "description": null,
           "stars": 0,
-          "updated_at": "2026-09-08T12:00:39Z"
+          "updated_at": "2026-10-07T15:22:17Z"
         }
       ]
     },
@@ -543,6 +616,13 @@
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "DoHeyYeah/arXiV-favor",
+          "url": "https://github.com/DoHeyYeah/arXiV-favor",
+          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
+          "stars": 1,
+          "updated_at": "2026-11-12T01:27:28Z"
         }
       ]
     },
@@ -605,6 +685,13 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
+          "name": "DoHeyYeah/arXiV-favor",
+          "url": "https://github.com/DoHeyYeah/arXiV-favor",
+          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
+          "stars": 1,
+          "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
           "name": "TheRARELab/robot-learning-failure-analysis",
           "url": "https://github.com/TheRARELab/robot-learning-failure-analysis",
           "description": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
@@ -644,182 +731,132 @@
       "arxiv_url": "https://arxiv.org/abs/2612.13611",
       "html_url": "https://arxiv.org/html/2612.13611",
       "relevance_score": 12,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "amani-td/World-models",
-          "url": "https://github.com/amani-td/World-models",
-          "description": null,
-          "stars": 2,
-          "updated_at": "2026-12-14T08:25:49Z"
-        },
-        {
-          "name": "hu-zijing/VAGA",
-          "url": "https://github.com/hu-zijing/VAGA",
-          "description": "VAGA: A visual action-grounded method for subtask annotation in robot demonstrations.",
-          "stars": 7,
-          "updated_at": "2026-12-10T03:07:43Z"
-        }
-      ]
-    },
-    {
-      "arxiv_id": "2604.11351",
-      "title": "WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models",
-      "abstract": "Imitation learning is a powerful paradigm for training robotic policies, yet its performance is limited by compounding errors: minor policy inaccuracies could drive robots into unseen out-of-distribution (OOD) states in the training set, where the policy could generate even bigger errors, leading to eventual failures. While the Data Aggregation (DAgger) framework tries to address this issue, its reliance on continuous human involvement severely limits scalability. In this paper, we propose WM-DAgger, an efficient data aggregation framework that leverages World Models to synthesize OOD recovery data without requiring human involvement. Specifically, we focus on manipulation tasks with an eye-in-hand robotic arm and only few-shot demonstrations. To avoid synthesizing misleading data and overcome the hallucination issues inherent to World Models, our framework introduces two key mechanisms: (1) a Corrective Action Synthesis Module that generates task-oriented recovery actions to prevent misleading supervision, and (2) a Consistency-Guided Filtering Module that discards physically implausible trajectories by anchoring terminal synthesized frames to corresponding real frames in expert demonstrations. We extensively validate WM-DAgger on multiple real-world robotic tasks. Results that our method significantly improves success rates, achieving a 93.3\\% success rate in soft bag pushing with only five demonstrations. The source code is publicly available at https://github.com/czs12354-xxdbd/WM-Dagger.",
-      "authors": [
-        "Anlan Yu",
-        "Zaishu Chen",
-        "Peili Song",
-        "Zhiqing Hong",
-        "Haotian Wang",
-        "Ziwei Xia",
-        "Desheng Zhang",
-        "Tian He",
-        "Yi Ding",
-        "Daqing Zhang"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-04-13T11:49:11Z",
-      "updated": "2026-12-07T04:43:36Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2604.11351",
-      "html_url": "https://arxiv.org/html/2604.11351",
-      "relevance_score": 12,
       "huggingface_signal": null
     },
     {
-      "arxiv_id": "2612.22644",
-      "title": "Collective Robot Learning through Shared Motor Experience",
-      "abstract": "Deploying generalist vision-language-action (VLA) policies across diverse environments continually generates valuable robot data, from policy rollouts to newly collected demonstrations, yet this experience is largely wasted because multi-view camera videos capture private spaces or are costly to transmit and store centrally. Federated learning (FL) avoids centralizing raw data, but parameter averaging degrades when heterogeneous clients specialize to distinct scenes and tasks. This raises a central question: how can we enable effective federated learning across heterogeneous robot clients without sharing camera images? In a controlled modality-ablation probe, while visual observations remain essential for scene perception and object interaction, language and proprioceptive state alone capture coarse closed-loop trajectory structure. Building on this finding, we hypothesize that sharing image-free motor experience consisting of encoded instructions, states, and actions can supervise absent tasks and mitigate cross-client interference during aggregation. We test this hypothesis through federated co-training, where each client trains jointly on local demonstrations and shared peer data, updating only the action module on peer experience and weighting senders by trajectory consistency to preserve visual grounding. Evaluations with $π_{0.5}$ and GR00T N1.7 across LIBERO, RoboCasa365, and real-world experiments support our hypothesis, consistently outperforming FedAvg and common FL drift-mitigation algorithms.",
+      "arxiv_id": "2612.24999",
+      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+      "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
       "authors": [
-        "Zhekai Duan",
-        "Kevin Ziyang Xie",
-        "Xiangyu Wen",
-        "Shikai Geng",
-        "Ziyue Xu",
-        "Ramana Rao Kompella",
-        "Gaowen Liu",
-        "Chris Xiaoxuan Lu"
+        "Yunsong Zhou",
+        "Kailin Li",
+        "Xiaosong Jia",
+        "Xuekun Jiang",
+        "Hangxu Liu",
+        "Chaojian Shi",
+        "Kaipeng Fang",
+        "Jinchuan Shi",
+        "Kaifeng Zhang",
+        "Yunzhe Pan",
+        "Guanqi He",
+        "Xinyu Chen",
+        "Letian Wang",
+        "Jianyu Chen",
+        "Lixin Xu",
+        "Hongyang Li",
+        "Dong Wang",
+        "Lue Fan",
+        "Lixin Yang",
+        "Hongzi Zhu",
+        "Minyi Guo",
+        "Cewu Lu",
+        "Junchi Yan",
+        "Yugang Jiang",
+        "Zhaoxiang Zhang",
+        "Bin Zhao",
+        "Weinan Zhang"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-14T16:37:37Z",
-      "updated": "2026-12-14T16:37:37Z",
+      "published": "2026-12-15T18:01:01Z",
+      "updated": "2026-12-15T18:01:01Z",
       "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.22644",
-      "html_url": "https://arxiv.org/html/2612.22644",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.21930",
-      "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
-      "abstract": "Simulation scales robot manipulation data with compute rather than human labor. Given a task scene and a privileged-state planning expert, demonstrations can be generated in parallel without per-trajectory teleoperation. We introduce InSpatio-R2S2R, an open-source real-to-sim-to-real system for developing manipulation policies in simulation and deploying them zero-shot on physical robots. The system automatically estimates arm base poses and camera extrinsics to build calibrated workcell twins, and converts real objects into physics-checked simulation assets from a few photos. It also offers a photo-based alternative for workcell reconstruction. Simulated demonstrations are used to train vision-language-action and world action models, while coding agents write and verify training-free control policies in simulation. We evaluate all three policy paradigms on a real dual-arm robot in tabletop pick-and-place tasks across a range of objects, placements, and lighting conditions. All three paradigms are deployed on the real robot without any real-world demonstrations and generalize to objects excluded from training, highlighting the potential of real-to-sim-to-real as a scalable path to robot manipulation. To support the embodied AI community, we release the system codebase, a simulation evaluation suite, and a library of over 1,000 simulation assets for supermarket products. We generated the entire library with Topos, our proprietary engine, and validated each asset for collision fidelity, drop stability, and grasp hold. A separate coding-agent pipeline enables users to create new assets from photographs. Together, these open tools and assets advance simulation as a scalable paradigm for training the next generation of embodied AI systems.",
-      "authors": [
-        "InSpatio Team",
-        "Bo Xu",
-        "Buqing Nie",
-        "Chupeng Liu",
-        "Guofeng Zhang",
-        "Haomin Liu",
-        "Haoyang Li",
-        "Haoyu Ji",
-        "Heng Zhang",
-        "Jialin Liu",
-        "Miaoyue Wang",
-        "Nan Wang",
-        "Qianfan Shen",
-        "Shuang Chen",
-        "Weijian Xie",
-        "Yantong Hao",
-        "Yicheng Zhu",
-        "Yifu Wang",
-        "Yinchen Tian",
-        "Yuhang Chen",
-        "Zihao Yuan"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-14T10:32:50Z",
-      "updated": "2026-12-14T10:32:50Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.21930",
-      "html_url": "https://arxiv.org/html/2612.21930",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2611.01677",
-      "title": "Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence",
-      "abstract": "We present Xiaomi Auto World Model 2.0, a unified streaming causal world model for Physical AI. It models and generates causal physical evolution in the real world, and unifies heterogeneous conditioning inputs for view-consistent generation. The architecture integrates View-Temporal Attention (VTA) to capture cross-view spatial dependencies and temporal dynamics, together with Multi-view Rotary Position Encoding (RoPE) to encode positional relationships across views and time. WorldRec 2.0 reconstructs static and dynamic 3D Gaussians from multi-view, multi-temporal observations in a single forward pass and uses their renderings as explicit scene context to preserve geometry and appearance during long-horizon generation. Conditioning inputs are fused through VAE latent concatenation in a shared representation space. We incorporate Gated Linear Attention (GLA) into the temporal layers of VTA for efficient streaming inference, reducing computation and KV-cache memory during multi-view rollouts. A physical-interaction data pipeline covers diverse interactions and long-tailed events. From Pre-train onward, these data are combined with large-scale videos and heterogeneous visual modalities to learn visual, geometric, and dynamic priors. During Mid-train, training across diverse view configurations further improves the model's ability to capture how actions and object states shape subsequent scene evolution. After distillation-based Post-train, we apply the model to closed-loop simulation, closed-loop training, and World Action Model (WAM) applications. These applications generate physically consistent future states and support world-state prediction, policy learning, and action generation for Physical AI.",
-      "authors": [
-        "Zhenxin Zhu",
-        "Zhijian Huang",
-        "Cheng Chi",
-        "Yuru Wang",
-        "Jianhua Wu",
-        "Jiayi Guan",
-        "Yonggang Li",
-        "Mingfei Tu",
-        "JiaKui Hu",
-        "Tao Xu",
-        "Xianqi Wang",
-        "Hao Li",
-        "Yuechuan Pu",
-        "Qizeng Jia",
-        "Ruiling Yang",
-        "Hongxiao Yu",
-        "Xuhan Sheng",
-        "Jian Mao",
-        "Ruiqiang Zhang",
-        "Yu Zhu",
-        "Guang Chen",
-        "Hangjun Ye",
-        "Bing Wang"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-11-01T07:53:48Z",
-      "updated": "2026-12-14T09:36:10Z",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "primary_category": "cs.AI",
-      "arxiv_url": "https://arxiv.org/abs/2611.01677",
-      "html_url": "https://arxiv.org/html/2611.01677",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.21736",
-      "title": "RefSift-GS: Reference Sifting in 3D Gaussian Splatting for Novel View Synthesis Under Challenging Illumination",
-      "abstract": "Novel view synthesis under challenging illumination faces conflicting supervision: challenging-light observations provide incomplete or inconsistent appearance cues, whereas separately captured, pose-aligned, normally exposed references offer complementary appearance information but may contain mismatched content. Dense reference supervision can therefore imprint reference-only content, such as occluders, transient objects, or local scene changes, into the shared Gaussian representation. We formulate this problem through a latent clean-reference risk that accounts for the unknown spatial validity of reference supervision and propose RefSift-GS, which sifts reference supervision in both image and Gaussian spaces. RefSift-GS consists of two components: (1) RefGuard combines a quantile-adaptive RGB residual, semantic consistency from frozen DINOv2 features, and reference-level calibration to estimate pixel reliability; and (2) PG-Trust uses high- and low-reliability pixels identified by RefGuard as supervision seeds for per-Gaussian trust values, which are rendered into a cross-view trust field to consolidate evidence and conservatively attenuate supervision only where RefGuard remains uncertain. We use the resulting reliability to weight the pixelwise reconstruction term and construct a stop-gradient replacement target without modifying the base renderer. Experiments on LOM, Mip-NeRF360-varying, and our real-world handheld dataset RealRef-15 show that RefSift-GS outperforms input-matched dense-reference baselines under controlled and physical contamination while remaining comparable to dense supervision on clean references.",
-      "authors": [
-        "Qinghua Zhang",
-        "Bing Li",
-        "Tong Jin",
-        "Haiguang Wang",
-        "Jingzheng Li",
-        "Sean Du",
-        "Wuqi Wang",
-        "Yunpeng Liu"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-14T08:21:03Z",
-      "updated": "2026-12-14T08:21:03Z",
-      "categories": [
+        "cs.RO",
         "cs.CV"
       ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.24999",
+      "html_url": "https://arxiv.org/html/2612.24999",
+      "relevance_score": 11,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.24835",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+      "authors": [
+        "Pingxin Ku",
+        "Runze Lv",
+        "Siyuan Chen",
+        "Jiahong Zhang",
+        "Irvine Lu",
+        "Xinlei Yi"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-15T16:37:56Z",
+      "updated": "2026-12-15T16:37:56Z",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
       "primary_category": "cs.CV",
-      "arxiv_url": "https://arxiv.org/abs/2612.21736",
-      "html_url": "https://arxiv.org/html/2612.21736",
+      "arxiv_url": "https://arxiv.org/abs/2612.24835",
+      "html_url": "https://arxiv.org/html/2612.24835",
+      "relevance_score": 11,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.24579",
+      "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+      "abstract": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the present observation cannot tell apart. Inspired by one-shot perceptual learning in humans, where a single glimpse of a clear image reshapes how visual cortex represents an ambiguous one, we present PHASE (Perception with History-Aware State Encoding), which treats memory as a context of perception rather than as extra content for a planner or action model. A frozen auxiliary encoder writes the past once into a compact cache, and the current frame reads this history to modulate the policy's own visual tokens, leaving the host architecture intact. The native encoder can thus be fine-tuned or frozen independently of the memory, and training is a single stage with the host's own objective, without annotations or auxiliary losses. PHASE improves all five hosts we test, spanning visuomotor policies, VLAs and a WAM: PHASE-QwenOFT reaches 77.1% average success on RMBench, the state of the art among annotation-free VLA policies, and PHASE raises X-VLA from 12.8% to 58.2% with 0.3% added trainable parameters and OpenWAM from 26.0% to 61.6%. On a real xArm7, PHASE raises X-VLA from 20.0% to 72.5% over four memory-dependent tasks. It also raises X-VLA from 68.0% to 82.8% on the 50 standard RoboTwin 2.0 tasks in clean scenes. The same interface also reads demonstrations: given one RGB-only demonstration, a VLA's success on unseen tasks rises from 15.3% to 66.9%, showing the potential of PHASE for in-context imitation.",
+      "authors": [
+        "Zhiwei Yang",
+        "Qingda Hu",
+        "Wanruo Zhang",
+        "Bingqian Wu",
+        "Shanshuai Yuan",
+        "Hanwen Huang",
+        "Bobin Niu",
+        "Zihan Li",
+        "Moyang Liu",
+        "Ziwei He",
+        "Jieru Zhao",
+        "Wenchao Ding"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-15T14:41:05Z",
+      "updated": "2026-12-15T14:41:05Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.24579",
+      "html_url": "https://arxiv.org/html/2612.24579",
+      "relevance_score": 11,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.23756",
+      "title": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
+      "abstract": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce. Simulation is therefore essential for scalable data generation, policy development, and systematic evaluation. Yet, existing platforms are often tied to specific physics solvers or ren- derings, limiting their extensibility across robotic systems and learning workflows. To address these challenges, we present SurgForge, a GPU-accelerated simulation platform for surgical robot learning that integrates simulation and synthetic-data generation within an extensible infrastructure built on the Newton physics engine. Unlike task-specific surgical simulators, SurgForge provides a unified platform that integrates multiple physics solvers to support diverse surgical robotic systems and deformable tissue models. SurgForge supports both interactive simulation and large-scale parallel rollouts, while decoupling visual rendering from physics to enable diverse, annotated datasets to be generated from reusable interaction trajectories. SurgForge currently provides over 20 tasks, primarily developed for the commercial Sentire Surgical System (C1000) developed by Cornerstone Robotics (CSR), with additional support for the open-source da Vinci Research Kit (dVRK). Together, these capabilities provide a common foundation for simulation, data generation, and policy development. Experiments demon- strate support for reinforcement learning, imitation learning, and agentic research like code-as-polices, alongside sim-to-real transfer of visuomotor policies.",
+      "authors": [
+        "Yunxi Tang",
+        "Shutao Zhang",
+        "Zixing Jiang",
+        "Yiguo Fan",
+        "Patrick Chau",
+        "Lin Zhang",
+        "Kwok Wai Samuel Au",
+        "Xiangyu Chu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-15T05:22:03Z",
+      "updated": "2026-12-15T05:22:03Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.23756",
+      "html_url": "https://arxiv.org/html/2612.23756",
       "relevance_score": 11,
       "huggingface_signal": null
     }
