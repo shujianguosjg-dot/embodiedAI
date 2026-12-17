@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-16",
-  "generated_at_local": "2026-12-16T19:54:24.555978+08:00",
+  "report_date_local": "2026-12-17",
+  "generated_at_local": "2026-12-17T14:28:02.747524+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
   "source_status": {
     "arxiv_by_category": {
       "cs.RO": "ok: 1000 recent/updated records",
-      "cs.CV": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.CV&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
-      "cs.LG": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.LG&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 503 error responses'))"
+      "cs.CV": "ok: 1000 recent/updated records",
+      "cs.LG": "ok: 1000 recent/updated records"
     },
     "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals",
     "github_repository_search": "searched for top 15 candidates (or fewer)",
@@ -28,25 +28,25 @@
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
     "llm_analysis_configured": true,
-    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
     "llm_analysis_success_count": 0,
     "llm_analysis_statuses": [
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW"
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD"
     ]
   },
   "counts": {
-    "arxiv_records_after_window_filter": 1000,
-    "relevant_candidates": 621,
-    "candidates_updated_in_last_72h": 202
+    "arxiv_records_after_window_filter": 2766,
+    "relevant_candidates": 751,
+    "candidates_updated_in_last_72h": 333
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
@@ -91,7 +91,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2607.04652",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -160,13 +160,13 @@
           "name": "HorizonRobotics/HWM",
           "url": "https://github.com/HorizonRobotics/HWM",
           "description": null,
-          "stars": 19,
-          "updated_at": "2026-12-16T06:37:59Z"
+          "stars": 21,
+          "updated_at": "2026-12-17T01:56:53Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.24933",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -213,7 +213,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.22349",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -268,7 +268,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.13192",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -299,23 +299,30 @@
       "huggingface_signal": null,
       "github_repositories": [
         {
-          "name": "CNLINTUM/RoboWorld4D",
-          "url": "https://github.com/CNLINTUM/RoboWorld4D",
-          "description": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation (project page)",
-          "stars": 0,
-          "updated_at": "2026-12-13T12:59:01Z"
-        },
-        {
           "name": "BaiShuanghao/my_arXiv_daily",
           "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
           "description": null,
           "stars": 225,
           "updated_at": "2026-12-04T12:41:25Z"
+        },
+        {
+          "name": "arxivsub/arXivSub_daily_arxiv",
+          "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+          "description": "Daily arXiv AI summarization powered by arXivSub",
+          "stars": 4,
+          "updated_at": "2026-12-11T18:00:06Z"
+        },
+        {
+          "name": "CNLINTUM/RoboWorld4D",
+          "url": "https://github.com/CNLINTUM/RoboWorld4D",
+          "description": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation (project page)",
+          "stars": 0,
+          "updated_at": "2026-12-13T12:59:01Z"
         }
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.23210",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -341,7 +348,7 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2612.21340",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -381,7 +388,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.17748",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -421,7 +428,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2609.10506",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -452,7 +459,7 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2606.09499",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -501,7 +508,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09639",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6b3de290c2074e8-IAD",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -623,6 +630,13 @@
           "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
           "stars": 1,
           "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "Yuxiang-Ma/Awesome-Tactile-Hands",
+          "url": "https://github.com/Yuxiang-Ma/Awesome-Tactile-Hands",
+          "description": "Taxel Atlas: a filterable catalog of whole-hand tactile datasets (human gloves and dexterous robot hands), with a browser viewer",
+          "stars": 0,
+          "updated_at": "2026-11-03T13:59:15Z"
         }
       ]
     },
@@ -697,13 +711,6 @@
           "description": "Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models",
           "stars": 0,
           "updated_at": "2026-12-09T23:43:59Z"
-        },
-        {
-          "name": "arxivsub/arXivSub_daily_arxiv",
-          "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
-          "description": "Daily arXiv AI summarization powered by arXivSub",
-          "stars": 4,
-          "updated_at": "2026-12-11T18:00:06Z"
         }
       ]
     },
@@ -731,6 +738,98 @@
       "arxiv_url": "https://arxiv.org/abs/2612.13611",
       "html_url": "https://arxiv.org/html/2612.13611",
       "relevance_score": 12,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.26675",
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+      "abstract": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements. We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher. ReOPD supports both parallel discrete and flow-matching continuous action generation, instantiated as ReOPD-OFT and ReOPD-Flow. We further introduce HIL-ReOPD, which incorporates human-corrected trajectory segments alongside autonomous rollouts for efficient real-world robot learning. On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance. Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers. Project page: https://zzzyzh.github.io/reopd.github.io/",
+      "authors": [
+        "Zhonghao Yan",
+        "Hao Chen",
+        "Nuowei Han",
+        "Di Wu",
+        "Xuheng Zhang",
+        "Odin Zhang",
+        "Peng Jia",
+        "Pheng-Ann Heng"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-16T14:39:22Z",
+      "updated": "2026-12-16T14:39:22Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.26675",
+      "html_url": "https://arxiv.org/html/2612.26675",
+      "relevance_score": 11,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.26485",
+      "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "abstract": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose \\textbf{RASplat}, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction. RASplat characterizes geometric reliability from multi-candidate responses and cross-view consistency, and incorporates this information with primary geometry in a unified 3D space to construct reliability-aware features for Gaussian prediction. Experiments on THuman2.0 and THumanSit demonstrate improved novel-view rendering quality, with fewer floating and ghosting artifacts and cleaner human boundaries. Evaluations on real-world captures further validate its robustness, particularly around human boundaries and occluded regions.",
+      "authors": [
+        "Tao Wang",
+        "He Wang",
+        "Liting Ma",
+        "Liang Qiao",
+        "Jingyu Peng",
+        "Yong Chen",
+        "Xiuquan Qiao"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-16T12:37:19Z",
+      "updated": "2026-12-16T12:37:19Z",
+      "categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "primary_category": "cs.CV",
+      "arxiv_url": "https://arxiv.org/abs/2612.26485",
+      "html_url": "https://arxiv.org/html/2612.26485",
+      "relevance_score": 11,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.25745",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "abstract": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer. We present Web-VLA to systematically investigate whether third-person-rich in-the-wild Internet videos provide effective, complementary supervision for VLA action pretraining. We build an automated curation pipeline integrating coarse-to-fine manipulation clip extraction, 3D hand motion estimation, quality filtering, and distribution resampling to distill 85K hours of pretraining data with explicit action supervision from 1.5M hours of raw videos. Within a unified state-action space, Web-VLA follows a three-stage training paradigm: action pretraining on the 85K-hour Internet corpus, heterogeneous mid-training on open-source egocentric human, real-robot, and simulation trajectories to bridge toward physical robot control, and downstream adaptation via agent-guided recursive self-improvement (RSI) that optimizes multi-source fine-tuning mixtures from task feedback. Ablations show that even atop large-scale egocentric human and robot data, third-person-dominated Internet pretraining yields substantial complementary gains across domain gaps. Web-VLA achieves a 76.22% mean success rate on RoboTwin 2.0 C2R---ranking first among evaluated VLA methods---and consistently outperforms $π_{0.5}$ in real-world out-of-distribution evaluations across tabletop arm and dexterous hand platforms. Project page: https://fffstrong.github.io/Web-VLA/.",
+      "authors": [
+        "Feng Jiang",
+        "YuAn Wang",
+        "Yuntian Wang",
+        "Yue Zhang",
+        "Shawn Xie",
+        "Yu Sun",
+        "Yifan Xie",
+        "Qian Li",
+        "Ruijun Zhang",
+        "Siyuan Ma",
+        "Xueyu Song",
+        "Yunpeng Mei",
+        "Yuanqi Yao",
+        "Jasper Lu",
+        "Zhenhao Shen",
+        "Haocheng Wang",
+        "Jinzhong Gu",
+        "Jiaqi Liang",
+        "Ruihai Wu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-16T02:02:16Z",
+      "updated": "2026-12-16T02:02:16Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.25745",
+      "html_url": "https://arxiv.org/html/2612.25745",
+      "relevance_score": 11,
       "huggingface_signal": null
     },
     {
@@ -776,87 +875,6 @@
       "primary_category": "cs.RO",
       "arxiv_url": "https://arxiv.org/abs/2612.24999",
       "html_url": "https://arxiv.org/html/2612.24999",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.24835",
-      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-      "abstract": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
-      "authors": [
-        "Pingxin Ku",
-        "Runze Lv",
-        "Siyuan Chen",
-        "Jiahong Zhang",
-        "Irvine Lu",
-        "Xinlei Yi"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-15T16:37:56Z",
-      "updated": "2026-12-15T16:37:56Z",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "primary_category": "cs.CV",
-      "arxiv_url": "https://arxiv.org/abs/2612.24835",
-      "html_url": "https://arxiv.org/html/2612.24835",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.24579",
-      "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
-      "abstract": "In memory-dependent manipulation, the same view can arise at different stages of a task and call for different actions, which vision-language-action (VLA) policies acting on the present observation cannot tell apart. Inspired by one-shot perceptual learning in humans, where a single glimpse of a clear image reshapes how visual cortex represents an ambiguous one, we present PHASE (Perception with History-Aware State Encoding), which treats memory as a context of perception rather than as extra content for a planner or action model. A frozen auxiliary encoder writes the past once into a compact cache, and the current frame reads this history to modulate the policy's own visual tokens, leaving the host architecture intact. The native encoder can thus be fine-tuned or frozen independently of the memory, and training is a single stage with the host's own objective, without annotations or auxiliary losses. PHASE improves all five hosts we test, spanning visuomotor policies, VLAs and a WAM: PHASE-QwenOFT reaches 77.1% average success on RMBench, the state of the art among annotation-free VLA policies, and PHASE raises X-VLA from 12.8% to 58.2% with 0.3% added trainable parameters and OpenWAM from 26.0% to 61.6%. On a real xArm7, PHASE raises X-VLA from 20.0% to 72.5% over four memory-dependent tasks. It also raises X-VLA from 68.0% to 82.8% on the 50 standard RoboTwin 2.0 tasks in clean scenes. The same interface also reads demonstrations: given one RGB-only demonstration, a VLA's success on unseen tasks rises from 15.3% to 66.9%, showing the potential of PHASE for in-context imitation.",
-      "authors": [
-        "Zhiwei Yang",
-        "Qingda Hu",
-        "Wanruo Zhang",
-        "Bingqian Wu",
-        "Shanshuai Yuan",
-        "Hanwen Huang",
-        "Bobin Niu",
-        "Zihan Li",
-        "Moyang Liu",
-        "Ziwei He",
-        "Jieru Zhao",
-        "Wenchao Ding"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-15T14:41:05Z",
-      "updated": "2026-12-15T14:41:05Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.24579",
-      "html_url": "https://arxiv.org/html/2612.24579",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.23756",
-      "title": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
-      "abstract": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce. Simulation is therefore essential for scalable data generation, policy development, and systematic evaluation. Yet, existing platforms are often tied to specific physics solvers or ren- derings, limiting their extensibility across robotic systems and learning workflows. To address these challenges, we present SurgForge, a GPU-accelerated simulation platform for surgical robot learning that integrates simulation and synthetic-data generation within an extensible infrastructure built on the Newton physics engine. Unlike task-specific surgical simulators, SurgForge provides a unified platform that integrates multiple physics solvers to support diverse surgical robotic systems and deformable tissue models. SurgForge supports both interactive simulation and large-scale parallel rollouts, while decoupling visual rendering from physics to enable diverse, annotated datasets to be generated from reusable interaction trajectories. SurgForge currently provides over 20 tasks, primarily developed for the commercial Sentire Surgical System (C1000) developed by Cornerstone Robotics (CSR), with additional support for the open-source da Vinci Research Kit (dVRK). Together, these capabilities provide a common foundation for simulation, data generation, and policy development. Experiments demon- strate support for reinforcement learning, imitation learning, and agentic research like code-as-polices, alongside sim-to-real transfer of visuomotor policies.",
-      "authors": [
-        "Yunxi Tang",
-        "Shutao Zhang",
-        "Zixing Jiang",
-        "Yiguo Fan",
-        "Patrick Chau",
-        "Lin Zhang",
-        "Kwok Wai Samuel Au",
-        "Xiangyu Chu"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-15T05:22:03Z",
-      "updated": "2026-12-15T05:22:03Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.23756",
-      "html_url": "https://arxiv.org/html/2612.23756",
       "relevance_score": 11,
       "huggingface_signal": null
     }
