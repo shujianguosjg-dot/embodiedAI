@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "report_date_local": "2026-12-20",
-  "generated_at_local": "2026-12-20T13:32:39.452969+08:00",
+  "report_date_local": "2026-12-21",
+  "generated_at_local": "2026-12-21T14:08:26.432084+08:00",
   "timezone": "Asia/Taipei",
   "search_window_days": 14,
   "preferred_window_hours": 72,
@@ -14,42 +14,80 @@
     "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals",
     "github_repository_search": "searched for top 15 candidates (or fewer)",
     "html_full_text_ids": [
+      "2603.05117",
       "2607.04652",
       "2612.24933",
       "2612.22349",
+      "2612.29549",
       "2612.23210",
       "2612.21340",
       "2612.17748",
       "2609.10506",
-      "2606.09499",
-      "2612.29441",
-      "2612.16123"
+      "2612.29441"
     ],
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
     "llm_analysis_configured": true,
-    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
     "llm_analysis_success_count": 0,
     "llm_analysis_statuses": [
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD"
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX"
     ]
   },
   "counts": {
-    "arxiv_records_after_window_filter": 2751,
-    "relevant_candidates": 760,
-    "candidates_updated_in_last_72h": 115
+    "arxiv_records_after_window_filter": 2752,
+    "relevant_candidates": 751,
+    "candidates_updated_in_last_72h": 73
   },
   "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
   "candidates": [
+    {
+      "arxiv_id": "2603.05117",
+      "title": "SeedPolicy: Horizon Scaling via Self-Evolving Diffusion Policy for Robot Manipulation",
+      "abstract": "Imitation Learning (IL) enables robots to acquire manipulation skills from expert demonstrations. Diffusion Policy (DP) models multi-modal expert behaviors but degrades when naively increasing stacked observation horizons, limiting long-horizon manipulation. We propose Self-Evolving Gated Attention (SEGA), a temporal module that maintains a time-evolving latent state via gated attention, enabling efficient recurrent updates that accumulate long-term context into a compact latent representation while filtering irrelevant temporal information. Integrating SEGA into DP yields Self-Evolving Diffusion Policy (SeedPolicy), which resolves the temporal modeling bottleneck and extends the effective temporal horizon with moderate overhead. On the RoboTwin 2.0 benchmark with 50 manipulation tasks, SeedPolicy outperforms DP and other IL baselines. Averaged across both CNN and Transformer backbones, SeedPolicy achieves 36.8% relative improvement in clean settings and 169% relative improvement in randomized challenging settings over the DP. Compared to vision-language-action models such as RDT with 1.2B parameters, SeedPolicy achieves stronger performance in the clean setting with one to two orders of magnitude fewer parameters, demonstrating strong efficiency. These results establish SeedPolicy as a state-of-the-art imitation learning method for long-horizon robotic manipulation. Code is available at: https://github.com/Youqiang-Gui/SeedPolicy.",
+      "authors": [
+        "Youqiang Gui",
+        "Yuxuan Zhou",
+        "Shen Cheng",
+        "Xinyang Yuan",
+        "Haoqiang Fan",
+        "Peng Cheng",
+        "Shuaicheng Liu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-03-05T12:42:53Z",
+      "updated": "2026-12-18T06:24:58Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2603.05117",
+      "html_url": "https://arxiv.org/html/2603.05117",
+      "relevance_score": 17,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "MJianM/arxiv_daily",
+          "url": "https://github.com/MJianM/arxiv_daily",
+          "description": "每日自动追踪arxiv论文并生成中文摘要",
+          "stars": 5,
+          "updated_at": "2026-06-05T03:27:11Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2603.05117",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
     {
       "arxiv_id": "2607.04652",
       "title": "LIP: A Single-Step Latent Interaction Prior from Frozen Video World Models for Robot Manipulation",
@@ -91,7 +129,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2607.04652",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -166,7 +204,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.24933",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -213,7 +251,48 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.22349",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.29549",
+      "title": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+      "abstract": "One-shot imitation transfers a skill from a single demonstration to a new scene with different object poses. In object-centric transfer, the system estimates the boundaries of the demonstrated contact phases, the scene-to-robot frame transform, and the object and its pose for each phase. These estimates determine the trajectory. After contact, their errors are coupled with disturbances such as slip, so deviations do not reliably indicate which estimate was wrong. We therefore present Phase-Frame-Object (PFO), which checks temporal phase segmentation, frame alignment, and object binding before execution. The checks return dimensionless slacks, each zero at its acceptance boundary. PFO executes when their soft minimum is nonnegative, without per-deployment calibration. After a rejection, the slacks select the module to retry and the soft minimum ranks candidate object poses. On 451 real-world rollouts from seven multi-phase tasks, PFO predicted failure before motion with a mean AUROC of 0.969 and accepted 72.2% of rollouts on average, reducing the failure rate from 29.2% to 4.5%. With slack-directed re-binding, PFO accepted 82.3% on average at a 4.0% failure rate. Using one tenth of the time budget, PFO found acceptable bindings for nearly as many rejected rollouts as random restarts across all roles.",
+      "authors": [
+        "Xiaoshuai Chen",
+        "Wei Chen",
+        "Dongmyoung Lee",
+        "Rui Zong",
+        "Jingqi Jiang",
+        "Nicolas Rojas",
+        "Petar Kormushev"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-17T19:02:13Z",
+      "updated": "2026-12-17T19:02:13Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.29549",
+      "html_url": "https://arxiv.org/html/2612.29549",
+      "relevance_score": 14,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "BaiShuanghao/my_arXiv_daily",
+          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+          "description": null,
+          "stars": 226,
+          "updated_at": "2026-12-19T07:48:36Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.29549",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -260,7 +339,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.23210",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -286,7 +365,7 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2612.21340",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -326,7 +405,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.17748",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -366,38 +445,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2609.10506",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
-    },
-    {
-      "arxiv_id": "2606.09499",
-      "title": "Targeting World Models to Compromise Robot Learning Pipelines",
-      "abstract": "World models have recently seen a rapid growth in both their popularity and capability as more data efficient tools for generating robot training data or simulating real world environments, with many works proposing their integration into the robot learning pipeline. While highly practical, in this work we demonstrate that world models introduce a uniquely stealthy and effective data poisoning entry point into the robot learning supply chain that can result in the deployment of unsafe or otherwise compromised robotic policies despite training on seemingly safe ground truth training data. In contrast to traditional data poisoning techniques which directly implant dangerous trajectories into sold or uploaded datasets, our novel attack methods inject malicious prompts or compromising transition dynamics into visibly safe teleoperated datasets which are only activated once fed through a world model as input. This can result in the generation of synthetic, dangerous robot training trajectories and subsequently unsafe or compromised robot policies. We demonstrate the effectiveness of our attacks against both state of the art action conditioned and text conditioned world models, showing a full end-to-end backdoor on a downstream DRL policy and a proof-of-concept for the VLA setting. Overall these findings necessitate research into more secure world models and reevaluating their position within the robot learning supply chain.",
-      "authors": [
-        "Ethan Rathbun",
-        "Ahmed Agha",
-        "Saaduddin Mahmud",
-        "Christopher Amato",
-        "Alina Oprea",
-        "Eugene Bagdasarian"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-06-08T13:50:31Z",
-      "updated": "2026-12-09T17:12:12Z",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CR"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2606.09499",
-      "html_url": "https://arxiv.org/html/2606.09499",
-      "relevance_score": 14,
-      "huggingface_signal": null,
-      "github_repositories": [],
-      "full_text_source_url": "https://arxiv.org/html/2606.09499",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -443,13 +491,6 @@
           "updated_at": "2026-11-12T01:27:28Z"
         },
         {
-          "name": "noteflowai/physical-ai-radar",
-          "url": "https://github.com/noteflowai/physical-ai-radar",
-          "description": "Daily radar on the Physical AI frontier. Eight lanes, evidence-tagged items (official / paper / media), auto-extracted numbers, and trilingual ZH/EN/JA digests. Zero-dependency pipeline, hand-written SVG charts, reproducible offline.",
-          "stars": 2,
-          "updated_at": "2026-11-12T16:09:01Z"
-        },
-        {
           "name": "Tavish9/awesome-daily-AI-arxiv",
           "url": "https://github.com/Tavish9/awesome-daily-AI-arxiv",
           "description": "🚀 Daily AI Research Digest: Tracking breakthroughs in AI/NLP/CV/Robotics with dynamic updates and paper navigation.",
@@ -466,39 +507,78 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.29441",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6d4b70889273105-LAX",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
-      "arxiv_id": "2612.16123",
-      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
-      "abstract": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
+      "arxiv_id": "2612.30622",
+      "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "abstract": "Recent advances in model-based reinforcement learning (MBRL) have enabled robots to track complex motions with high precision. However, extending this success to dexterous hand-object tracking remains challenging due to its inherently contact-rich dynamics. Even subtle changes in finger actions can trigger abrupt contact transitions, making it difficult for world models to accurately capture the sensitivity of object motion to control inputs and potentially leading to unreliable gradients for policy optimization. To address this challenge, we propose TacMimic, an MBRL algorithm that learns dexterous hand-object tracking policies through a tactile-aware differentiable world model. We find that tactile signals, particularly local contact force vectors, help the world model more accurately capture the sensitivity of object motion to control inputs. Motivated by this finding, we design a structured tactile encoder that integrates regional contact features across fingers and the palm. The world model jointly predicts motion and contact forces, recursively propagating predicted contact states through imagined rollouts for policy optimization. Crucially, TacMimic leverages tactile information exclusively during training, eliminating the need for tactile sensing at deployment. We evaluate TacMimic on a challenging continuous pen-spinning task in both simulation and the real world. Experimental results demonstrate that TacMimic outperforms a leading MBRL baseline, reducing the mean object center position error by 52.5% and the mean axis angular error by 39.9% across 17 initial placements in simulation. Further analysis reveals that TacMimic achieves more accurate one-step motion predictions and action Jacobian estimates. In a zero-shot deployment on a Wuji Hand~2, TacMimic successfully completes 23 consecutive rotations without any tactile feedback.",
       "authors": [
-        "Ruoyu Wang",
-        "Mingyu Ma",
-        "Xintong Liu",
-        "Shengyao Zhou",
-        "Ying Wang",
-        "Rui Qian",
-        "Dawen Tian",
-        "Wenqi Ren"
+        "Zhaoyang Liu",
+        "Shutong Ding",
+        "Panxin Tao",
+        "Yimiao Zhou",
+        "Jingya Wang",
+        "Ye Shi"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-10T04:53:33Z",
-      "updated": "2026-12-10T04:53:33Z",
+      "published": "2026-12-18T12:30:04Z",
+      "updated": "2026-12-18T12:30:04Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.16123",
-      "html_url": "https://arxiv.org/html/2612.16123",
-      "relevance_score": 13,
+      "arxiv_url": "https://arxiv.org/abs/2612.30622",
+      "html_url": "https://arxiv.org/html/2612.30622",
+      "relevance_score": 12,
       "huggingface_signal": null,
-      "github_repositories": [],
-      "full_text_source_url": "https://arxiv.org/html/2612.16123",
-      "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6cc451ffa74d10e-IAD",
-      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+      "github_repositories": []
+    },
+    {
+      "arxiv_id": "2609.24507",
+      "title": "TACIT: Tactile Contact Supervision for Spatial Attention in Dexterous Manipulation",
+      "abstract": "Visuomotor policies trained from a few demonstrations may reproduce demonstrated trajectories without reliably following changes in object position. Existing approaches with explicit attention typically obtain spatial priors from human annotation or visual models. We introduce TACIT (tactile contact informs attention), which uses measured tactile contacts from teleoperated demonstrations to supervise spatial attention without additional point annotation. Gaussian targets over preceding camera point clouds supervise an attention head whose pooled output conditions a visuotactile diffusion policy. Targets are used only during training; tactile observations remain inputs at inference. In the primary real-robot benchmark, with ten demonstrations per task and five demonstrated placement regions, TACIT achieves 66.7% success on ball placement and 73.3% on peg insertion, compared with 10.0% and 20.0% for input-matched 3D visuotactile fusion and 20.0% and 43.3% for vision-only DP3. TACIT enters the 150 mm palm-to-object approach region within 12 seconds in all 30 trials per task; all remaining failures occur after arrival. Across three training seeds on real ball and simulated peg, TACIT outperforms input-matched fusion and an architecture-matched control without explicit attention supervision, supporting the contribution of supervision beyond branch capacity. Pre-contact and contact-time supervision show no consistent ordering. These results demonstrate that measured tactile contact provides effective spatial supervision for approach behavior from few demonstrations within the evaluated workspace.",
+      "authors": [
+        "Yanhou Lai",
+        "Fucai Zhu",
+        "Ruiqiang Wang",
+        "Koichi Hashimoto"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-09-21T12:47:16Z",
+      "updated": "2026-12-18T07:54:11Z",
+      "categories": [
+        "cs.RO"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2609.24507",
+      "html_url": "https://arxiv.org/html/2609.24507",
+      "relevance_score": 12,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "DoHeyYeah/arXiV-favor",
+          "url": "https://github.com/DoHeyYeah/arXiV-favor",
+          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
+          "stars": 1,
+          "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "Yuxiang-Ma/Awesome-Tactile-Hands",
+          "url": "https://github.com/Yuxiang-Ma/Awesome-Tactile-Hands",
+          "description": "Taxel Atlas: a filterable catalog of whole-hand tactile datasets (human gloves and dexterous robot hands), with a browser viewer",
+          "stars": 0,
+          "updated_at": "2026-11-03T13:59:15Z"
+        },
+        {
+          "name": "LAIYANHOU/TACIT-website",
+          "url": "https://github.com/LAIYANHOU/TACIT-website",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-11-11T16:37:33Z"
+        }
+      ]
     },
     {
       "arxiv_id": "2603.11383",
@@ -694,30 +774,7 @@
       "arxiv_url": "https://arxiv.org/abs/2612.22294",
       "html_url": "https://arxiv.org/html/2612.22294",
       "relevance_score": 12,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "BaiShuanghao/my_arXiv_daily",
-          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
-          "description": null,
-          "stars": 226,
-          "updated_at": "2026-12-19T07:48:36Z"
-        },
-        {
-          "name": "DoHeyYeah/arXiV-favor",
-          "url": "https://github.com/DoHeyYeah/arXiV-favor",
-          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
-          "stars": 1,
-          "updated_at": "2026-11-12T01:27:28Z"
-        },
-        {
-          "name": "Yuxiang-Ma/Awesome-Tactile-Hands",
-          "url": "https://github.com/Yuxiang-Ma/Awesome-Tactile-Hands",
-          "description": "Taxel Atlas: a filterable catalog of whole-hand tactile datasets (human gloves and dexterous robot hands), with a browser viewer",
-          "stars": 0,
-          "updated_at": "2026-11-03T13:59:15Z"
-        }
-      ]
+      "huggingface_signal": null
     },
     {
       "arxiv_id": "2612.21781",
@@ -741,16 +798,7 @@
       "arxiv_url": "https://arxiv.org/abs/2612.21781",
       "html_url": "https://arxiv.org/html/2612.21781",
       "relevance_score": 12,
-      "huggingface_signal": null,
-      "github_repositories": [
-        {
-          "name": "BaiShuanghao/my_arXiv_daily",
-          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
-          "description": null,
-          "stars": 226,
-          "updated_at": "2026-12-19T07:48:36Z"
-        }
-      ]
+      "huggingface_signal": null
     },
     {
       "arxiv_id": "2612.19197",
@@ -778,115 +826,52 @@
       "huggingface_signal": null
     },
     {
-      "arxiv_id": "2612.28344",
-      "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
-      "abstract": "Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating multiple fingers for stable manipulation requires physical knowledge of each dexterous hand, which varies across embodiments, and inference of contact states that vision alone cannot reliably reveal. To bridge this gap, we present GrimoDex, a physically grounded RUA framework for cross-embodiment dexterous manipulation that follows the code-as-policy (CaP) paradigm. Our key idea is to guide exploration across embodiments with physical knowledge while leveraging tactile feedback to refine policies. GrimoDex combines this knowledge with object-agnostic gestures and robot-agnostic primitives to discover object-centric grasps and accumulate reusable skills across tasks. At test time, the resulting policies run as standalone programs without demonstrations or language model calls. Across all 26 contact-rich bimanual tasks and 12 arm--hand configurations in Bench2Dex, GrimoDex achieves the state-of-the-art success rate of 80.3%, outperforming all the existing vision-language-action models, world action models, and RUA on the leaderboard. Our primary aim, however, is to understand what determines this performance. By tracing policy revisions across trials and conducting targeted ablations, we derive four insights into what enables and limits RUA in dexterous manipulation. At this early stage of RUA research, we hope our findings guide efforts to scale dexterous manipulation for agentic robots with fewer human demonstrations and that our programs can in turn generate demonstrations for cross-embodiment policy learning.",
+      "arxiv_id": "2612.29789",
+      "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+      "abstract": "World models enable sample-efficient policy learning by allowing agents to optimize action decisions through rollouts based on physical environment representation. In the offline-to-online reinforcement learning setting, the data distribution often shifts as the policy improves, requiring the world model to continuously adapt to on-policy data. In this work, we propose DiPA-WM (Diffusion Policy Adaptation with Continual World Modeling), which addresses this tension through a factorized two-stage design, outlined as follows. In Stage 1, the world model is pretrained on offline data and a 1-step Gaussian policy is learned over imagination; and the context encoder is frozen after Stage 1 training. In Stage 2, a diffusion policy is initialized via behavior cloning and then trained further over imagination while the adapter is updated on freshly collected on-policy data. The frozen context encoder provides stationary conditioning features, mitigating representation drift; the world model adapter enables continual adaptation of the world model dynamics to the evolving policy distribution. To address possible non-stationarity, we further develop a nested two-loop adaptation for the world model and diffusion policy, facilitated by periodic updates of context encoder on a larger timescale. DiPA-WM is modular and general: it consistently improves multiple diffusion policy optimization methods across continuous locomotion, robotic manipulation, and autonomous driving benchmarks, outperforming frozen-world-model and model-free baselines without modifying any core training objectives.",
       "authors": [
-        "Wenhui Huang",
-        "Tianyu Li",
-        "Yuman Gao",
-        "Daoyuan Zhu",
-        "Jianfei Yang"
+        "Imran Adham",
+        "Hang Wang",
+        "Boqi Zhao",
+        "Shatadal Mishra",
+        "Ahmadreza Moradipari",
+        "Nejib Ammar",
+        "Junshan Zhang"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-17T10:24:57Z",
-      "updated": "2026-12-17T10:24:57Z",
+      "published": "2026-12-17T23:44:36Z",
+      "updated": "2026-12-17T23:44:36Z",
       "categories": [
-        "cs.RO"
+        "cs.LG"
       ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.28344",
-      "html_url": "https://arxiv.org/html/2612.28344",
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2612.29789",
+      "html_url": "https://arxiv.org/html/2612.29789",
       "relevance_score": 11,
       "huggingface_signal": null
     },
     {
-      "arxiv_id": "2612.28251",
-      "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
-      "abstract": "Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruction fails at millimeter contact tolerances in cluttered environments. Building on the multimodal spatial reasoning and program-synthesis capabilities of GPT 6.3 Astra, we present Ego2Robot, an object-centric real-to-sim replay framework that recovers task outcomes, support surfaces, and contact constraints rather than copying human joint kinematics. Ego2Robot pairs GPT 6.3 Astra object programs with selective MuJoCo simulation strictly for active interacting bodies, while keeping static clutter in a camera-registered photographic layer (retaining 64.77% of observed pixels across 53 tabletop runs). Planned motions generalize across fixed arms, dual manipulators, and a 16-DoF Allegro hand under automated 960 Hz physics verification and source-frame synchronization. Across 64 manipulation trajectories from public human videos, replay cuts median object center error from 11.11% to 4.98% of the image diagonal across 3,005 visible pairs. On two arms fitted with an Allegro hand, opposition-frame fitting lifts motion passes from 13 to 45 of 128 and preload control achieves 10/10 strict free-object grasps. Recentering from initial displacement recovers strict passes from 71 to 130 of 145 paired perturbations (+40.69 pp), at a median 31.13 s local runtime and USD 13.97 total API cost.",
+      "arxiv_id": "2612.29539",
+      "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+      "abstract": "Vision-language-action models can perform diverse manipulation tasks but tend to forget previously learned skills when learning new behaviors. World-action models can rehearse these skills by generating observations and actions, but prediction errors accumulate over full-episode rollouts, degrading replay and introducing errors in task learning. We introduce STAGE-WAM, a hierarchical generative replay method that exploits the local structure of policy and world-model training. Given a task instruction and a stage description, the model synthesizes an anchor comprising multi-view images and the robot's proprioceptive state. A frozen copy of the model generates short rollouts from these anchors, allowing replay to start at any task stage without first generating the preceding trajectory. Only task instructions and stage descriptions are retained from earlier tasks. The updated model trains on these rollouts alongside new demonstrations, prioritizing stages where its action predictions diverge most from those of the frozen model. Across all four LIBERO suites, STAGE-WAM reduces forgetting relative to full-episode replay under the same training budget while achieving comparable success on new tasks. Our experiments demonstrate a significant increase in success rates for previously learned tasks, from 8.9% to 70.4% on LIBERO-Long and from 71.8% to 93.6% on LIBERO-Object. Experiments with a Franka robot arm confirm the transfer of these results to real-world tasks. Code and models are available at https://youssef-ghallab.github.io/STAGE-WAM.",
       "authors": [
-        "Jianli Sun",
-        "Yonglin Tian"
+        "Youssef Ghallab",
+        "Asif Hanif",
+        "Shreya Shukla",
+        "Liang Ma",
+        "Xiaodan Liang",
+        "Fakhri Karray",
+        "Ivan Laptev"
       ],
       "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-17T09:27:23Z",
-      "updated": "2026-12-17T09:27:23Z",
+      "published": "2026-12-17T19:00:53Z",
+      "updated": "2026-12-17T19:00:53Z",
       "categories": [
         "cs.RO"
       ],
       "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.28251",
-      "html_url": "https://arxiv.org/html/2612.28251",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.24999",
-      "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-      "abstract": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
-      "authors": [
-        "Yunsong Zhou",
-        "Kailin Li",
-        "Xiaosong Jia",
-        "Xuekun Jiang",
-        "Hangxu Liu",
-        "Chaojian Shi",
-        "Kaipeng Fang",
-        "Jinchuan Shi",
-        "Kaifeng Zhang",
-        "Yunzhe Pan",
-        "Guanqi He",
-        "Letian Wang",
-        "Jianyu Chen",
-        "Lixin Xu",
-        "Hongyang Li",
-        "Dong Wang",
-        "Lue Fan",
-        "Lixin Yang",
-        "Hongzi Zhu",
-        "Minyi Guo",
-        "Cewu Lu",
-        "Junchi Yan",
-        "Yugang Jiang",
-        "Zhaoxiang Zhang",
-        "Bin Zhao",
-        "Weinan Zhang"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-15T18:01:01Z",
-      "updated": "2026-12-17T08:32:07Z",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.24999",
-      "html_url": "https://arxiv.org/html/2612.24999",
-      "relevance_score": 11,
-      "huggingface_signal": null
-    },
-    {
-      "arxiv_id": "2612.28126",
-      "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
-      "abstract": "Almost all manipulation tasks involve occluded contact dynamics: it is inherently difficult to visually observe detailed surface contacts as they are created and changed. Consider grasping, assembly, or pushing -- even a planar task like \"Push T\" hides the contact between object and surface. In some cases, occluded contact generates perceptible vibroacoustic sound through friction and provides useful contact information. In this paper, we explore how a low-cost \"acoustic camera\" can perceive occluded contact dynamics to enhance robot manipulation. We use microphone array beamforming to localize sound over time onto the 2D image plane of an RGB camera, producing a spatially aligned representation we call Acoustic Video. We present two approaches, AV-Attention and AV-History, for training manipulation policies with Acoustic Video using an encoder-only Action Chunking Transformer. Across five contact-rich manipulation tasks, experiments suggest that acoustic video can improve task success rate by 21.0% and progress by 16.1% on average compared to a vision-only baseline and a conventional mono-channel audio approach. Video figures are available at https://daehwakim.com/av-robot.",
-      "authors": [
-        "Daehwa Kim",
-        "Yolanda X. Zhu",
-        "Shuangyu Xie",
-        "Uksang Yoo",
-        "Justin Kerr",
-        "Kaiyuan Chen",
-        "Ken Goldberg"
-      ],
-      "affiliations_from_arxiv_metadata": [],
-      "published": "2026-12-17T07:54:41Z",
-      "updated": "2026-12-17T07:54:41Z",
-      "categories": [
-        "cs.RO"
-      ],
-      "primary_category": "cs.RO",
-      "arxiv_url": "https://arxiv.org/abs/2612.28126",
-      "html_url": "https://arxiv.org/html/2612.28126",
+      "arxiv_url": "https://arxiv.org/abs/2612.29539",
+      "html_url": "https://arxiv.org/html/2612.29539",
       "relevance_score": 11,
       "huggingface_signal": null
     }
