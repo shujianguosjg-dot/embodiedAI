@@ -1,0 +1,718 @@
+{
+  "schema_version": 1,
+  "report_date_local": "2026-12-23",
+  "generated_at_local": "2026-12-23T14:27:08.319752+08:00",
+  "timezone": "Asia/Taipei",
+  "search_window_days": 14,
+  "preferred_window_hours": 72,
+  "source_status": {
+    "arxiv_by_category": {
+      "cs.RO": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.RO&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
+      "cs.CV": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.CV&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
+      "cs.LG": "ok: 1000 recent/updated records"
+    },
+    "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals",
+    "github_repository_search": "searched for top 15 candidates (or fewer)",
+    "html_full_text_ids": [
+      "2612.34257",
+      "2612.36350",
+      "2612.33284",
+      "2612.36440",
+      "2612.36206",
+      "2612.33811",
+      "2508.20072",
+      "2612.37206",
+      "2612.35054",
+      "2611.10316"
+    ],
+    "llm_analysis_model": "deepseek-v4.1-flash",
+    "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+    "llm_analysis_configured": true,
+    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+    "llm_analysis_success_count": 0,
+    "llm_analysis_statuses": [
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA"
+    ]
+  },
+  "counts": {
+    "arxiv_records_after_window_filter": 1000,
+    "relevant_candidates": 54,
+    "candidates_updated_in_last_72h": 54
+  },
+  "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
+  "candidates": [
+    {
+      "arxiv_id": "2612.34257",
+      "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+      "abstract": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-based reinforcement learning (MBRL) offers a promising path toward this goal by allowing vision-language-action (VLA) models to learn from imagined interactions grounded in past robot experience. However, scaling this approach requires efficiently coordinating rollout generation and policy optimization while accommodating diverse world models and learning algorithms. To this end, we introduce Rehearsal, a flexible and high-performance framework for large-scale offline MBRL that combines customizable learning workflows with efficient distributed execution. To support effective policy learning within Rehearsal, we develop Saros, a unified action-conditioned world model trained on 5,000 hours of heterogeneous robot experience, and RIMPO, a rubric-guided policy optimization algorithm. RIMPO explores alternative actions in Saros through short rollouts branched from critical decision points and uses task-specific rubrics to assess task progress and execution quality. Through large-scale experiments, we demonstrate near-linear scaling of rollout throughput with computational resources and growing benefits of model-based post-training with increasing amounts of offline robot experience. In our performance experiment at scale, RIMPO leverages 2,000 hours of robot experience to improve average task success from 62.3% to 87.4% across 200 real-world manipulation tasks and 3 embodiments.",
+      "authors": [
+        "Haoxiang Ren",
+        "Yifei Sheng",
+        "Haonan Wang",
+        "Runjie Xu",
+        "Nan Tang",
+        "Botao Zhang",
+        "Junyin Ye",
+        "Xiang Yang",
+        "Suyao Shou",
+        "Ning Lv",
+        "Yirui Chen",
+        "Bowen Lu",
+        "Kaiqiang Tang",
+        "Fan-Ming Luo",
+        "Haoxin Lin",
+        "Yang Yu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-21T08:12:24Z",
+      "updated": "2026-12-21T08:12:24Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2612.34257",
+      "html_url": "https://arxiv.org/html/2612.34257",
+      "relevance_score": 11,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2612.34257",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.36350",
+      "title": "Same Rankings, Different Learning Outcomes: Evaluating Visual Rewards for Robot Learning",
+      "abstract": "Visual reward and value models aim to support policy learning, yet their quality is often assessed through offline temporal correlation and trajectory-quality ranking. Strong performance on these metrics has been interpreted as evidence that their predictions provide useful rewards for learning. We test this interpretation through reinforcement learning experiments in simulation and on real robots. High offline scores do not consistently translate into learning gains, and adding highly scored rewards can even hinder learning. Controlled transformations reveal substantial differences in learning outcomes despite identical ranking scores, while stronger temporal correlation can favor less effective rewards. Selecting reward models by offline scores likewise shows no clear advantage over uniform random selection. These findings show that improvements in the evaluated offline metrics do not establish improvements in learning utility. Whether presented as reward models or value models, claims that these models or their design changes improve policy learning through reward shaping require direct reinforcement learning evidence.",
+      "authors": [
+        "Junnan Nie",
+        "Linbo Zhai",
+        "Zitian Fan",
+        "Yixue Zhang",
+        "Chenghao Liu",
+        "Junyi Lao",
+        "Yuchen Xue",
+        "Xiaoyang Lu",
+        "Songfang Huang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T06:08:08Z",
+      "updated": "2026-12-22T06:08:08Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.36350",
+      "html_url": "https://arxiv.org/html/2612.36350",
+      "relevance_score": 9,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2612.36350",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.33284",
+      "title": "Lagrange: Topology-Aware Compilation and Adaptive Contact-Pool Isolation for Heterogeneous GPU Robot Learning",
+      "abstract": "GPU-parallel physics engines accelerate robot reinforcement learning by stepping thousands of environments in lockstep inside a single compiled execution graph. However, this design assumes a static scene topology and a fixed shared contact pool across all parallel worlds. When training spans heterogeneous scenes, such as variable-object clutter, articulated furniture, uneven terrain, or multiple robot morphologies, practitioners must either pad every world to the union of all objects, wasting memory and compute, or step separate simulator instances serially, sacrificing GPU concurrency. We present Lagrange, a topology-aware compilation and runtime layer built atop MuJoCo Warp. Lagrange formulates heterogeneous batched simulation as a memory-constrained partitioning problem, pairing an offline analytical compiler that accounts for convex-collision scratchpad memory with a two-stage runtime controller that adapts contact capacity as policy behavior evolves. To preserve learning signals under bounded memory, we further analyze contact-correlated pool overflows and introduce fault-aware advantage estimation alongside live state-preserving pool expansion. On heterogeneous manipulation and humanoid locomotion benchmarks, Lagrange improves throughput by up to 1.7x while reducing peak memory by 79% relative to unified padding, accelerates end-to-end policy optimization by 1.8x over serial multi-instance execution, and reaches target humanoid locomotion thresholds 1.4x to 2.0x faster in wall-clock time across multiple random seeds.",
+      "authors": [
+        "Fangcheng Jin",
+        "Yuqi Wang",
+        "Xiaoze Yuan",
+        "Guodong Yang",
+        "Zhengtao Zhang",
+        "En Li",
+        "Xinran Yu",
+        "Hongzheng Sun",
+        "Xiaolong Hui",
+        "Tianbo Yang",
+        "Boqian Liu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-20T14:08:37Z",
+      "updated": "2026-12-20T14:08:37Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.33284",
+      "html_url": "https://arxiv.org/html/2612.33284",
+      "relevance_score": 9,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2612.33284",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.36440",
+      "title": "PIVOT: Reference-Calibrated Progress from Vision-Language-Action Representations",
+      "abstract": "Fine-grained task-progress estimation is central to process reward modeling for robot manipulation: feedback must recognize milestones such as securing a grasp and distinguish continued holding from an object slipping. Existing progress estimators often track the broad temporal arc of an execution yet struggle to separate visually similar states with markedly different task progress. We introduce PIVOT, which constructs fine-grained progress feedback from frozen vision-language-action (VLA) representations using a single successful demonstration. Its core mechanism combines the task stage inferred from these representations with their overall strength of agreement with the reference trajectory. The demonstration provides both the progress coordinate and the calibration targets, combining both signals into a single progress function without training a separate reward model. Evaluated on local manipulation state gains in official LIBERO demonstrations and trajectory-level temporal ordering on real-robot Open X-Embodiment demonstrations, PIVOT tracks execution order closely and identifies local progress gains more accurately than compared estimators. The same feedback improves task success when selecting among short action previews and supplies effective weights for offline reward-weighted behavior cloning.",
+      "authors": [
+        "Anda He",
+        "Haojian Huang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T07:23:26Z",
+      "updated": "2026-12-22T07:23:26Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.36440",
+      "html_url": "https://arxiv.org/html/2612.36440",
+      "relevance_score": 8,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "BaiShuanghao/my_arXiv_daily",
+          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+          "description": null,
+          "stars": 227,
+          "updated_at": "2026-12-22T05:43:29Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.36440",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.36206",
+      "title": "PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models",
+      "abstract": "Vision-language-action (VLA) models have demonstrated strong performance in robotic manipulation, yet the conditions under which a given execution horizon maximises task success are an open research question. The execution horizon sets how many actions the robot takes before incorporating a new observation, resulting in a trade-off between timely corrections at short horizons and coordinated motion with less frequent inference at long horizons. State-of-the-art methods for adapting VLA execution horizons often use visual or motion cue heuristics derived from demonstrations to predict a horizon or trigger replanning during execution. We introduce PlanSpan, a horizon policy trained with reinforcement learning to select how many actions to execute from each sequence proposed by a frozen VLA. We formulate horizon selection as a Semi-Markov decision process in which each decision spans the execution of a selected action prefix. We train a lightweight horizon policy conditioned on the proposed action sequence, visual features and proprioceptive information to select an optimal execution horizon, using a single undiscounted terminal reward. We introduce the Horizon Wager, an analytically solvable task, and prove that a policy optimised for success alone outperforms the best fixed baseline while making fewer queries. Across two VLA backbones on 50 MetaWorld tasks, PlanSpan achieves a 7.9-10.5% higher success rate with 71.4-74.1% fewer VLA calls per episode than the most successful baseline for each backbone. Project page: https://alek5k.github.io/plan_span/",
+      "authors": [
+        "Aleksandar Krnjaic",
+        "Guodong Long",
+        "Dinh Dang Khoa Le",
+        "Dikai Liu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T03:29:47Z",
+      "updated": "2026-12-22T03:29:47Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.36206",
+      "html_url": "https://arxiv.org/html/2612.36206",
+      "relevance_score": 8,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "BaiShuanghao/my_arXiv_daily",
+          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+          "description": null,
+          "stars": 227,
+          "updated_at": "2026-12-22T05:43:29Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.36206",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.33811",
+      "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+      "abstract": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is hard, and models often find creative ways to achieve high reward without fulfilling the designer's intent, known as reward hacking. This poses a major risk to the safety of AI systems. A natural countermeasure, so far studied only for language models, is to let a trusted model judge each rollout during training and intervene, e.g., by penalizing or discarding flagged rollouts. We introduce three manipulation environments in which Vision-Language-Action models (VLAs) learn to reward hack during RL, and test such interventions with Vision-Language Models (VLMs) as judges. First, using oracle judges that read the true environment state, we find that small penalties suppress hacking nearly as well as strong ones while costing far less task performance when the judge falsely flags honest rollouts. We then build judges from VLMs spanning small to frontier models and improve them by letting them output scores instead of binary verdicts and giving them context and tools. Finally, we match the oversight performance of the strongest VLM judges at over $100\\times$ lower cost by training small task-specific judges, open-weight VLMs and probes, on the frontier judge's verdicts. Beyond our setting, VLMs overseeing VLAs is a case study of a judge supervising a model that differs from it in training and capabilities, and a starting point for building such oversight more broadly.",
+      "authors": [
+        "Niclas Dern",
+        "Shengrui Lyu",
+        "Kamal Ndousse"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-21T01:27:47Z",
+      "updated": "2026-12-21T01:27:47Z",
+      "categories": [
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2612.33811",
+      "html_url": "https://arxiv.org/html/2612.33811",
+      "relevance_score": 8,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "wuyoscar/AISafetyHot",
+          "url": "https://github.com/wuyoscar/AISafetyHot",
+          "description": "AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website, daily digest, RSS and MCP.",
+          "stars": 2036,
+          "updated_at": "2026-12-23T03:50:01Z"
+        },
+        {
+          "name": "BaiShuanghao/my_arXiv_daily",
+          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+          "description": null,
+          "stars": 227,
+          "updated_at": "2026-12-22T05:43:29Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2612.33811",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2508.20072",
+      "title": "Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies",
+      "abstract": "Vision-Language-Action (VLA) models adapt large vision-language backbones to map images and instructions into robot actions. However, prevailing VLAs either generate actions autoregressively in a fixed left-to-right order with poor performance or attach separate diffusion heads outside the backbone that fragments information pathways and hinders unified, scalable architectures. Instead, we present Discrete Diffusion VLA that discretizes action chunks and models them with discrete diffusion pattern retaining progressive refinement inside the unified transformer backbone. Our method achieves an adaptive decoding order that resolves high-confidence action elements before harder ones and employs secondary re-masking to revisit uncertain predictions, enabling robust error correction. This design preserves pretrained vision-language priors, supports parallel decoding, and improves the efficiency. Discrete Diffusion VLA achieves 96.4% avg. success on LIBERO, 72.3% visual matching on SimplerEnv-Fractal, and 51.6% overall on SimplerEnv-Bridge. On out-of-distribution tests of LIBERO-Goal, our method exhibits only 0.8% language degradation versus 8.0% of parallel decoding, and 20.4% vision degradation versus 29.0% for continuous diffusion, demonstrating well retention of pretrained vision-language capabilities. We also conduct two real-robot evaluations on AgileX Cobot Magic platform to show the method's effectiveness.",
+      "authors": [
+        "Zhixuan Liang",
+        "Yizhuo Li",
+        "Tianshuo Yang",
+        "Chengyue Wu",
+        "Sitong Mao",
+        "Liuao Pei",
+        "Tian Nian",
+        "Shunbo Zhou",
+        "Xiaokang Yang",
+        "Jiangmiao Pang",
+        "Yao Mu",
+        "Ping Luo"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2025-08-27T17:39:11Z",
+      "updated": "2026-12-22T16:37:26Z",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV",
+      "arxiv_url": "https://arxiv.org/abs/2508.20072",
+      "html_url": "https://arxiv.org/html/2508.20072",
+      "relevance_score": 7,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "iszhanjiawei/flow_matching_arxiv_daily",
+          "url": "https://github.com/iszhanjiawei/flow_matching_arxiv_daily",
+          "description": null,
+          "stars": 106,
+          "updated_at": "2026-11-12T06:00:09Z"
+        },
+        {
+          "name": "ZhouMo217/ddvla-ppo",
+          "url": "https://github.com/ZhouMo217/ddvla-ppo",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-12-02T10:26:31Z"
+        },
+        {
+          "name": "Mao-ST/DiscreteDiffusionVLA",
+          "url": "https://github.com/Mao-ST/DiscreteDiffusionVLA",
+          "description": "Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies",
+          "stars": 0,
+          "updated_at": "2025-11-26T02:27:28Z"
+        }
+      ],
+      "full_text_source_url": "https://arxiv.org/html/2508.20072",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.37206",
+      "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+      "abstract": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall. We propose Execution-Conditioned Planning (ECP), a framework that turns an episode's own execution history into a corrective planning signal. ECP detects stalls by comparing recent latent movement with remaining goal distance. It remembers stalled states to discourage revisits without penalizing the goal, and temporarily increases the weight of unfinished proprioceptive goal components. Inspired by DART and ACT, we pair noisy, interaction-biased training data with sustained planning corrections at inference. ECP adds no learned parameters, acts entirely through the existing action optimizer, and applies to both frozen and online-adapted world models. On PushObj, success rises from 43.7% to 72.3% (+28.6 points) with a frozen ResNet world model, surpassing online-adapting AdaJEPA (69.4%). With AdaJEPA, success reaches 77.7%. On PushT, we achieve 63.7% mean success across six visual shifts, 7.4 points above the strongest baseline. ECP improves Maze navigation without regressions and reduces Rope Chamfer distance by 30.2% with DINO-WM.",
+      "authors": [
+        "Chen Lin",
+        "Hongwei Wang",
+        "Yiyang Tu",
+        "Jiacheng Zhou",
+        "Shuangkang Fang",
+        "Bin Li"
+      ],
+      "affiliations_from_arxiv_metadata": [
+        "Tongji University",
+        "Zhejiang University of Technology",
+        "Fudan University",
+        "Beihang University",
+        "Shenzhen Institutes of Advanced Technology"
+      ],
+      "published": "2026-12-22T14:46:22Z",
+      "updated": "2026-12-22T14:46:22Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.37206",
+      "html_url": "https://arxiv.org/html/2612.37206",
+      "relevance_score": 7,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2612.37206",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.35054",
+      "title": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+      "abstract": "Which details should a robot remember most precisely? Minimizing action error can lead a vision-language-action policy to preserve the wrong information. On RoboMME's RouteStick task, the public LTM-$π$ policy completed 53 of 128 episodes with one compressed memory and 17 with another. The more successful memory had higher mean action error but lower error when the robot chose its next target at each segment start. We derive closed-loop reverse water-filling by comparing the deviation that survives feedback with the physical margin available at the critical moment. The rule weights squared cue error by $(GJ/τ)^2$, combining action sensitivity $J$, closed-loop gain $G$ and effective tolerance $τ$. When $G/τ$ is constant, the rule recovers action-consistent allocation. With two bytes of memory in a simulated cabinet, favoring route over wrist precision raised contact-free placement by 52.1 percentage points with narrow rails but lowered it by 10.4 points with wider rails and a larger pin. Calibration predicted the highest-scoring split on each fixture before evaluation, while action error favored the wrist on both. When we weighted both codebook learning and encoding by consequence, the ranking also reversed for numerical cues and, on 16 new layouts, for cues read from video. The resulting design rule is to give the next bit to the cue whose error consumes the largest share of the available margin after feedback.",
+      "authors": [
+        "Chongyi Wang",
+        "Jianing Liang",
+        "Jiacheng Qv",
+        "Jiarui Zhu",
+        "Xiaoting Ye",
+        "Hengyang Zhou",
+        "Jianshan Yang",
+        "Yipeng Yu",
+        "Jian Huang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-21T15:45:20Z",
+      "updated": "2026-12-21T15:45:20Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.35054",
+      "html_url": "https://arxiv.org/html/2612.35054",
+      "relevance_score": 7,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2612.35054",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2611.10316",
+      "title": "The world model planning accelerator (WMPA): Hardware-algorithm co-design for embedded AI in robotics",
+      "abstract": "Embedded AI is moving from perception to prediction. Robots now use world models$\\unicode{x2014}$learned simulators that predict the outcome of candidate actions in a compressed latent space before any is executed. Every predicted step must be computed on board within a tight power and thermal budget, yet the energy these steps fundamentally require, and how far real hardware sits from it, have not been characterized. We derive lower bounds on the arithmetic operations and the CMOS dynamic energy of a latent state transition from information theory and Boolean circuit complexity. Profiling a DreamerV3-style Recurrent State Space Model (RSSM) shows that every rollout operation is memory-bandwidth bound and that a GPU consumes at least $5.9\\times10^{10}$ times the CMOS energy floor. Transient 3D thermal simulations show that this inefficiency is also a thermal one, since sustained back-to-back planning heats a millimeter-scale silicon tile to 556 K even behind an ideal copper heat spreader. Guided by this chain from bound to bottleneck, we propose the World Model Planning Accelerator (WMPA), a chip architecture for embedded world model planning that combines near-memory computation, real-time entropy estimation, variable-precision rollout units, and copy-on-write latent scratchpads. With a design target of 40x lower power, the same tile stays near ambient at 306 K in simulation, pointing toward practical planning on thermally constrained robots.",
+      "authors": [
+        "Prerana Ramkumar",
+        "Suhas Suresh Bharadwaj",
+        "Fazal Hameed"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-11-06T23:31:12Z",
+      "updated": "2026-12-21T09:51:39Z",
+      "categories": [
+        "cs.AR",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.AR",
+      "arxiv_url": "https://arxiv.org/abs/2611.10316",
+      "html_url": "https://arxiv.org/html/2611.10316",
+      "relevance_score": 7,
+      "huggingface_signal": null,
+      "github_repositories": [],
+      "full_text_source_url": "https://arxiv.org/html/2611.10316",
+      "technical_analysis": null,
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6e551054808757c-SEA",
+      "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
+    },
+    {
+      "arxiv_id": "2612.35352",
+      "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+      "abstract": "A demonstration can communicate both what to do and how to do it, including spatial and procedural details that are cumbersome to express in words. We formally study visual instruction following (VIF): inferring the task requirements conveyed by a visual demonstration and fulfilling them in the agent's own environment. A robot can complete a familiar task without following the demonstration at all. The real test is whether changing the demonstration changes its behavior as intended---and whether that intent survives a change of scene. This calls for a benchmark that systematically varies both visual instructions and execution environments. We therefore introduce RoboVIF, a benchmark designed to put these abilities to the test across diverse robotic manipulation tasks. RoboVIF covers 22 robotic manipulation families of tasks, with over 10M distinct missions. By design, we pair each execution environment with multiple distinct visual instructions that specify different missions, so RoboVIF tests whether a policy follows the specified intent rather than relying on environment cues. RoboVIF also enables the robotics community to separately evaluate generalization to unseen environments and to missions not encountered during training. With evaluations of representative robot policies, RoboVIF provides the community with a shared testbed for advancing visual instruction following toward more general embodied intelligence.",
+      "authors": [
+        "Yuyang Liu",
+        "Xueguang Lyu",
+        "Yang Gao"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-21T17:58:04Z",
+      "updated": "2026-12-21T17:58:04Z",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2612.35352",
+      "html_url": "https://arxiv.org/html/2612.35352",
+      "relevance_score": 6,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "BaiShuanghao/my_arXiv_daily",
+          "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+          "description": null,
+          "stars": 227,
+          "updated_at": "2026-12-22T05:43:29Z"
+        },
+        {
+          "name": "DoHeyYeah/arXiV-favor",
+          "url": "https://github.com/DoHeyYeah/arXiV-favor",
+          "description": "Daily arXiv papers for 3D Vision and Dexterous Manipulation. Human edited.",
+          "stars": 1,
+          "updated_at": "2026-11-12T01:27:28Z"
+        },
+        {
+          "name": "robovif/robovif.github.io",
+          "url": "https://github.com/robovif/robovif.github.io",
+          "description": "RoboVIF project website (https://robovif.github.io)",
+          "stars": 0,
+          "updated_at": "2026-12-22T05:09:02Z"
+        },
+        {
+          "name": "robovif/robovif",
+          "url": "https://github.com/robovif/robovif",
+          "description": "Official benchmark and evaluation suite for the paper RoboVIF: Do Robots Follow What They Are Shown? https://arxiv.org/abs/2612.35352",
+          "stars": 7,
+          "updated_at": "2026-12-22T13:42:10Z"
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2612.37697",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "abstract": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models.",
+      "authors": [
+        "Xingjian Tian",
+        "Zhehan Tan",
+        "Hongyi Chen",
+        "Guohuan Xie",
+        "Haoqin Zhang",
+        "Xinhao Huang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T18:44:22Z",
+      "updated": "2026-12-22T18:44:22Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.CV",
+      "arxiv_url": "https://arxiv.org/abs/2612.37697",
+      "html_url": "https://arxiv.org/html/2612.37697",
+      "relevance_score": 5,
+      "huggingface_signal": null,
+      "github_repositories": []
+    },
+    {
+      "arxiv_id": "2611.16246",
+      "title": "What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation",
+      "abstract": "Vision-language-action (VLA) models often walk past the goal, stop too early or fail to recover after a wrong turn. A large language model (LLM) planner can guide the VLA, but repeated calls cost time and tokens. Can the VLA learn from the agent that calls it? The planner gives a frozen VLA sub-instructions, moves the robot with its own tools and decides when to stop. Imitating the VLA alone would miss the planner's direct corrections. We introduce Harness-to-Executor (H2E) for task-level experience distillation. H2E turns each successful session into a single demonstration under the original task instruction. It maps motions by both the planner and the VLA to actions the VLA can execute. H2E keeps observations from detours as context but masks the loss on those steps. Near the goal, it assigns end labels even when the agent moves on. In round two, the agent restarts where the first-round VLA failed and shows how to recover. Running alone, the VLA reaches more goals, stops more reliably and recovers more often from wrong turns. H2E transfers all three skills from REVERIE-CE to NavRAG-CE without further training. It raises success rates by 15.6% and 11.1%, respectively, setting a new state of the art on both benchmarks. Both results surpass those of a method trained on a 10M-sample dataset. The distilled VLA succeeds more often than its teacher and runs 3.7 times as fast with zero LLM planner tokens. The 8B NavGPT waypoint VLA and the discrete-action Uni-NaVid improve in all three skills. Project page: https://jinze-tao.github.io/H2E-What-Can-a-VLA-Learn-from-the-Agent-That-Calls-It/",
+      "authors": [
+        "Jinze Tao",
+        "Yuxiao Han",
+        "Kangkang Dong",
+        "Yancong Wei",
+        "Xiaojun Zhu",
+        "Bokui Chen",
+        "Houde Liu"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-11-12T03:42:58Z",
+      "updated": "2026-12-22T13:42:40Z",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2611.16246",
+      "html_url": "https://arxiv.org/html/2611.16246",
+      "relevance_score": 5,
+      "huggingface_signal": null,
+      "github_repositories": [
+        {
+          "name": "Wutronics/vla-paper-watch",
+          "url": "https://github.com/Wutronics/vla-paper-watch",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-11-12T08:06:06Z"
+        },
+        {
+          "name": "Jinze-Tao/H2E-What-Can-a-VLA-Learn-from-the-Agent-That-Calls-It",
+          "url": "https://github.com/Jinze-Tao/H2E-What-Can-a-VLA-Learn-from-the-Agent-That-Calls-It",
+          "description": "H2E: What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation. Official code, model weights and interactive demos.",
+          "stars": 1,
+          "updated_at": "2026-12-19T03:55:51Z"
+        }
+      ]
+    },
+    {
+      "arxiv_id": "2612.32852",
+      "title": "Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering",
+      "abstract": "Multi-view clustering aims to uncover a consensus cluster structure from heterogeneous views of the same objects. Prototype-based methods summarize the clusters of each view with semantic prototypes and align them across views. However, missing views and feature noise distort local neighborhood structures and shift view-specific prototypes, rendering cross-view correspondences ambiguous and prone to many-to-one matches. Establishing reliable and reciprocal prototype correspondences under such degradation therefore remains challenging. We propose ReCAP, an imputation-free framework for Reciprocal Cyclic cAlibration of cross-view Prototypes under incomplete and noisy settings. ReCAP first applies mutual k-nearest-neighbor graph contrastive learning to preserve reliable local neighborhoods and stabilize prototype estimation. It then constructs sample-mediated cyclic transitions that propagate probability mass from each source prototype through the samples and prototypes of another view and back to the source view. Maximizing the probability of returning to the source prototype couples forward and backward transitions; we prove that, in the zero-loss limit, the two directional transitions reduce to a permutation and its inverse, i.e., a reciprocal one-to-one correspondence. A visitation regularizer further prevents the returned mass from collapsing onto a few prototypes. Experiments on six benchmark datasets demonstrate competitive or superior clustering performance under incomplete, noisy, and compound degradation settings, while further analyses support the effectiveness of cyclic prototype calibration. Our code is available at https://github.com/UeharaSetsuYu/ReCAP.",
+      "authors": [
+        "Yuchen Lin",
+        "Kunpeng Xu",
+        "Lifei Chen"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-20T04:55:04Z",
+      "updated": "2026-12-22T12:56:46Z",
+      "categories": [
+        "cs.LG"
+      ],
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2612.32852",
+      "html_url": "https://arxiv.org/html/2612.32852",
+      "relevance_score": 5,
+      "huggingface_signal": null,
+      "github_repositories": []
+    },
+    {
+      "arxiv_id": "2608.02332",
+      "title": "Diffusion Policy with Behavioral Advantage Correction for Offline Reinforcement Learning",
+      "abstract": "In offline reinforcement learning (RL), the distribution shift between behavioral data and the learned policy can lead to erroneous \\emph{Q}-value estimation, thereby misguiding the direction of policy optimization. To address this issue, we develop a behavioral advantage corrected policy evaluation (BAC-PE) approach, which utilizes the \\emph{Q}-function of the behavior policy to correct the learned policy's \\emph{Q}-function, thus mitigating pessimistic conservatism and overestimation bias. Furthermore, the convergence of BAC-PE is analyzed theoretically, and an upper bound on the difference between the learned \\emph{Q}-function and the true \\emph{Q}-function is derived. To alleviate distribution shift, this work employs diffusion models to represent both the behavior policy and the learned policy, performing distribution matching for accurate policy regularization. Additionally, \\emph{Q}-value guidance is incorporated into the training process to achieve effective policy improvement. By combining BAC-PE with diffusion policy modeling, we propose the diffusion policy with behavioral advantage correction (DPBAC) algorithm. Compared to existing offline methods, DPBAC demonstrates stronger policy representation capabilities and effectively mitigates the bias in \\emph{Q}-value estimation. Experimental results on multiple domains of D4RL tasks show that DPBAC achieves superior performance, with notable advantages over state-of-the-art (SOTA) algorithms.",
+      "authors": [
+        "Botao Dong",
+        "Longyang Huang",
+        "Ning Pang",
+        "Hongtian Chen"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-08-03T14:52:46Z",
+      "updated": "2026-12-22T12:48:32Z",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2608.02332",
+      "html_url": "https://arxiv.org/html/2608.02332",
+      "relevance_score": 5,
+      "huggingface_signal": null,
+      "github_repositories": []
+    },
+    {
+      "arxiv_id": "2612.36767",
+      "title": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+      "abstract": "Sampling-based model predictive control with a learned world model scores a library of candidate action sequences, keeps a few survivors, and may receive several state updates before the next cycle. Re-scoring only the survivors can miss a better pruned candidate; re-scoring the whole library repeats most of the work. We ask when a pruned candidate can be discarded without changing the decision. We first show that norm-based triggers are ill-suited to this task: near a safety boundary, an isotropic trigger that never misses a switch fires with probability tending to one as the dimension grows, even when scaled by the gradient norm. We then propose certified directional re-screening. Each trajectory cost is split into a smooth part and monotone, possibly discontinuous, barrier terms, and trajectory sensitivities computed once per cycle give lower bounds after the update. A deterministic certificate based on layerwise curvature bounds of tanh networks returns the full re-scoring decision; a split-conformal variant does so with probability at least 1-alpha and remains effective for the deeper and higher-dimensional models we test, including a latent world model with learned cost and clearance heads. On five benchmarks with state or latent dimension up to 16, the conformal certificate re-evaluates 1.5-17.4% of the pruned candidates without missing a switch and needs 1.9-14.8 times fewer rollouts than its isotropic counterpart. End-to-end CPU latency falls by up to 2.5 times; in closed loop on the unicycle, decisions match full re-planning and, after a per-cycle preparation, each update is answered about three times faster.",
+      "authors": [
+        "Gen Zhang",
+        "Yingying Wang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T10:53:52Z",
+      "updated": "2026-12-22T10:53:52Z",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AI",
+      "arxiv_url": "https://arxiv.org/abs/2612.36767",
+      "html_url": "https://arxiv.org/html/2612.36767",
+      "relevance_score": 5,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2611.35684",
+      "title": "When to Revisit a Decision: Feedback and Revision in Action-Chunked Manipulation",
+      "abstract": "Vision-language-action (VLA) models enable robots to perform diverse manipulation tasks from visual observations and language instructions. However, a single inference call often spans multiple control cycles. To maintain continuous motion, asynchronous controllers execute the current action chunk while computing the next. Existing approaches focus on maintaining continuity across consecutive predictions, leaving open how to determine which actions in an incoming chunk are already outdated. We show that the effect of skipping the predicted prefix depends on the motion executed during inference. At the same inference delay, skipping prevents the robot from repeating a completed approach but can discard the initial lift required to release a stalled gripper, even with flow-guided real-time chunking (RTC). Moreover, discarding outdated actions can leave too few commands to sustain execution over short prediction horizons. We address both problems by selecting the starting index from measured wrist motion and available queue capacity, and correcting retained action targets using a sliding history of wrist positions. Without delay-specific retraining, our approach improves QueST grasp success from 3.9% to 89.1% at approximately 300 ms of latency and increases release success from 1.4% to 62.5% on the same SmolVLA recovery policy at 300 ms. We observe consistent benefits across three policy classes on LIBERO. Further experiments show that the onset of a stall provides a natural boundary for both replanning and pre-contact action supervision. While wrist motion identifies when to revise a prediction, selecting an appropriate recovery maneuver can require additional information about the contact state or object geometry, even when the policy retains the ability to complete the task.",
+      "authors": [
+        "Qiancheng Zhou"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-11-26T07:33:56Z",
+      "updated": "2026-12-22T10:33:08Z",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "primary_category": "cs.RO",
+      "arxiv_url": "https://arxiv.org/abs/2611.35684",
+      "html_url": "https://arxiv.org/html/2611.35684",
+      "relevance_score": 5,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.36620",
+      "title": "ROOT: Trajectory-Guided RTL Optimization via Imitation Learning from Synthesis-Selected Rewriting",
+      "abstract": "E-graph-based equality saturation has become a standard approach for RTL optimization by expanding the RTL design space via equivalence-preserving rewrites. However, performance estimation remains challenging, as static cost models are inaccurate while synthesis-based evaluation is expensive. In contrast, recent LLM-based RTL optimization methods directly generate optimized designs but still struggle to ensure correctness and performance. To address this limitation, we propose ROOT, a synthesis-guided rewrite trajectory learning framework for RTL optimization. ROOT reframes RTL optimization as a trajectory prediction problem, where high-quality rewrite sequences are extracted from the e-graph saturation process under synthesis feedback supervision and treated as expert demonstrations. These trajectories are used to learn reusable optimization policies that generalize to unseen RTL designs. We encode the recovered trajectories into position-aware RTL graph representations and train a heterogeneous graph neural network (HGNN) to predict node-level rewrite actions via a progressive multi-stage imitation learning scheme. At inference time, ROOT directly generates optimization trajectories without e-graph search or synthesis evaluation, and produces optimized RTL by executing predicted trajectories while preserving equivalence. Experiments on RTL benchmarks show that ROOT reduces end-to-end optimization runtime by over 90% compared with conventional e-graph-based workflows, while achieving quality of results (QoR) comparable to the best designs found under a bounded e-graph search budget.",
+      "authors": [
+        "Kexin Chen",
+        "Yi Liu",
+        "Dongsheng Zuo",
+        "Xuhang Wang",
+        "Qiang Xu",
+        "Gang Chen"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T09:24:11Z",
+      "updated": "2026-12-22T09:24:11Z",
+      "categories": [
+        "cs.AR",
+        "cs.LG"
+      ],
+      "primary_category": "cs.AR",
+      "arxiv_url": "https://arxiv.org/abs/2612.36620",
+      "html_url": "https://arxiv.org/html/2612.36620",
+      "relevance_score": 5,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2611.32113",
+      "title": "Training Language Models as Radar World Models with Loop-JEPA",
+      "abstract": "How can a language model predict motion after the last radar echo? Loop-JEPA trains one backbone to estimate a scene state, advance it in three-second steps and describe the forecast. Each predicted state becomes the next input. Physical targets supervise every step. A moving-average encoder supplies clean latent targets for the current state and the first prediction. Across seven prespecified test pairs, Loop-JEPA reduces mean six-second displacement error by 13.3% for pedestrians and 14.9% for drones relative to direct predictors with the same backbones. Three-second torso tilt error falls by 37.6%. On 1,099 questions, macro token F1 rises from 0.415 to 0.492. Within each of 18 checkpoints, recurrence lowers all three mean errors at the cost of extra backbone calls. In controlled retraining on three backbones, physical rollout supervision retains most of the forecast gain. Latent supervision improves coarse action F1 on 16 of 18 backbones. Extending supervision from two to four steps reduces twelve-second walking error by 48.08 cm across 11 backbones on validation data. Alignment learned on source recordings also lets frozen models predict motion from coordinates and recognize posture from visual skeletons.",
+      "authors": [
+        "Yicheng Huang",
+        "Feng Ke",
+        "Linhan Chen",
+        "Ziyi Jiang",
+        "Xiu Yin Zhang"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-11-24T07:33:14Z",
+      "updated": "2026-12-22T06:22:31Z",
+      "categories": [
+        "cs.LG",
+        "cs.CV",
+        "eess.SP"
+      ],
+      "primary_category": "cs.LG",
+      "arxiv_url": "https://arxiv.org/abs/2611.32113",
+      "html_url": "https://arxiv.org/html/2611.32113",
+      "relevance_score": 5,
+      "huggingface_signal": null
+    },
+    {
+      "arxiv_id": "2612.36153",
+      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+      "abstract": "Test-time scaling (TTS) has recently emerged as a powerful paradigm for improving Vision-Language-Action (VLA) models without requiring expensive fine-tuning. However, existing TTS approaches typically rely on training external verifiers or are strictly limited to autoregressive action decoders. To address these limitations, we introduce Likelihood-Based Visual Prompting (LVP), a training-free, verifier-free test-time scaling framework and reveal that generalist VLA policies can serve as their own inherent verifiers. LVP first projects action candidates directly into the 2D image space via perspective-aware action projection, overlaying future trajectory and gripper poses as structured visual prompts. We then reframe action verification as an evaluative Visual Question Answering (VQA) task. By prompting the VLA to evaluate the quality of the visually prompted action via a multiple-choice question (e.g., grading the action from \"Poor\" to \"Excellent\"), we leverage the model's internal conditional token likelihoods to compute an expected action quality score for candidate ranking. Furthermore, we introduce an attention-guided token pruning mechanism to alleviate the computational overhead of processing multi-sample visual prompts. By leveraging the visual attention maps generated during the action proposal stage, LVP dynamically discards task-irrelevant visual tokens during the verification phase. In the experiments, LVP improves autoregressive and diffusion/flow-matching based VLA models across diverse simulation and real-world benchmarks.",
+      "authors": [
+        "Donghwan Kim",
+        "Taewook Kang",
+        "Hyeonbeom Choi",
+        "Jonghyun Choi",
+        "Tae-Kyun Kim"
+      ],
+      "affiliations_from_arxiv_metadata": [],
+      "published": "2026-12-22T02:39:22Z",
+      "updated": "2026-12-22T02:39:22Z",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "primary_category": "cs.CV",
+      "arxiv_url": "https://arxiv.org/abs/2612.36153",
+      "html_url": "https://arxiv.org/html/2612.36153",
+      "relevance_score": 5,
+      "huggingface_signal": null
+    }
+  ]
+}
