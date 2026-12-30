@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "report_date_local": "2026-12-30",
+  "generated_at_local": "2026-12-30T15:04:52.495921+08:00",
+  "timezone": "Asia/Taipei",
+  "search_window_days": 14,
+  "preferred_window_hours": 72,
+  "source_status": {
+    "arxiv_by_category": {
+      "cs.RO": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.RO&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
+      "cs.CV": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.CV&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))",
+      "cs.LG": "error: RetryError: HTTPSConnectionPool(host='export.arxiv.org', port=443): Max retries exceeded with url: /api/query?search_query=cat%3Acs.LG&start=0&max_results=1000&sortBy=lastUpdatedDate&sortOrder=descending (Caused by ResponseError('too many 429 error responses'))"
+    },
+    "huggingface_daily_papers": "ok: 100 papers with HF daily-paper signals",
+    "github_repository_search": "no relevant arXiv candidates",
+    "html_full_text_ids": [],
+    "llm_analysis_model": "deepseek-v4.1-flash",
+    "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+    "llm_analysis_configured": true,
+    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a71f36018a5422ed-IAD",
+    "llm_analysis_success_count": 0,
+    "llm_analysis_statuses": []
+  },
+  "counts": {
+    "arxiv_records_after_window_filter": 0,
+    "relevant_candidates": 0,
+    "candidates_updated_in_last_72h": 0
+  },
+  "selection_note": "This is an evidence bundle, not a quality ranking. Select 1-5 papers only after checking scientific contribution, evidence, author affiliations, and community signals. Do not treat popularity or institutional prestige as proof of quality.",
+  "candidates": []
+}
