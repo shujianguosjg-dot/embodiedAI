@@ -3,6 +3,10 @@
 
 This script gathers evidence; it does not pretend to rank scientific quality.
 ChatGPT reads the resulting bundle and writes the human-facing analysis.
+
+The scheduled GitHub Actions workflow that used to run this script has been
+removed. The file is kept only as historical reference and is not invoked by
+any remaining workflow.
 """
 from __future__ import annotations
 
