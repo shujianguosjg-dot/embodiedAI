@@ -4,6 +4,10 @@
 
 > **重要约定**：规划 ≠ 已实测；实际命令输出、依赖版本、失败原因和验证结果会记录到实操随笔中。仓库目前含搭建指南，尚不表示所有仿真已经在个人设备跑通。
 
+## 每日论文搜集（已停止）
+
+原先由 GitHub Actions 每日抓取 arXiv 论文并做模型分析的流程已停止，不再自动运行。历史结果仍保留在 `data/paper-digests/`。说明见 [DAILY-ARXIV-DIGEST-SETUP.md](DAILY-ARXIV-DIGEST-SETUP.md)。
+
 ## 📒 学习笔记目录
 
 1. [WSL2 具身智能开发环境完整搭建指南](学习笔记/WSL2%20%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%8C%E6%95%B4%E6%90%AD%E5%BB%BA%E6%8C%87%E5%8D%97.md) — 总体架构、国内镜像、GPU、ROS 2、LeRobot、PushT、Isaac Sim、Codex。

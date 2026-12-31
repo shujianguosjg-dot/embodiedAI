@@ -28,19 +28,19 @@
     "llm_analysis_model": "deepseek-v4.1-flash",
     "llm_analysis_endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
     "llm_analysis_configured": true,
-    "llm_preflight_status": "error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+    "llm_preflight_status": "error: HTTP 403: model API unavailable",
     "llm_analysis_success_count": 0,
     "llm_analysis_statuses": [
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
-      "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW"
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable",
+      "skipped after previous API failure: error: HTTP 403: model API unavailable"
     ]
   },
   "counts": {
@@ -91,7 +91,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2607.04652",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -166,7 +166,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.24933",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -213,7 +213,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.22349",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -268,7 +268,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.13192",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -315,7 +315,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.23210",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -341,7 +341,7 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2612.21340",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -381,7 +381,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.17748",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -421,7 +421,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2609.10506",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -452,7 +452,7 @@
       "github_repositories": [],
       "full_text_source_url": "https://arxiv.org/html/2606.09499",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
@@ -501,7 +501,7 @@
       ],
       "full_text_source_url": "https://arxiv.org/html/2612.09639",
       "technical_analysis": null,
-      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: Your OpenCode Go subscription ended because its payment method needs to be authorized again. Get it back at https://opencode.ai/console/org_01M7CFR06YRRE44VQCCQN8BENN/go.; request_id=a6ad85d55cc91463-DFW",
+      "technical_analysis_status": "skipped after previous API failure: error: HTTP 403: model API unavailable",
       "reading_scope": "HTML full text fetched; model analysis skipped after API failure"
     },
     {
